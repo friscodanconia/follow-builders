@@ -1,8 +1,144 @@
 {
-  "generatedAt": "2026-11-20T08:42:27.236Z",
+  "generatedAt": "2026-12-14T14:37:52.069Z",
   "slug": "open-source",
   "label": "Open Source",
   "items": [
+    {
+      "id": "d0c8da15b7185784",
+      "date": "2026-12-14",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:garrytan",
+      "builderOrOrg": "Garry Tan",
+      "title": "https://t.co/ahmNbtJwb0 is hosted or you can self-host the open source: https://t.co/yFpFU4pn5b",
+      "url": "https://x.com/garrytan/status/2132175574269607979",
+      "publishedAt": "2026-12-13T18:07:25.000Z",
+      "content": "https://t.co/ahmNbtJwb0 is hosted or you can self-host the open source: https://t.co/yFpFU4pn5b",
+      "summary": "https://t.co/ahmNbtJwb0 is hosted or you can self-host the open source: https://t.co/yFpFU4pn5b",
+      "regionTags": [],
+      "metrics": {
+        "likes": 56,
+        "retweets": 1,
+        "replies": 9
+      },
+      "topics": [
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "open source"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.8,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "e7052fb204a768dd",
+      "date": "2026-12-14",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:garrytan",
+      "builderOrOrg": "Garry Tan",
+      "title": "Here is the self hostable open source that works with your existing agents whatever it is https…",
+      "url": "https://x.com/garrytan/status/2132154384587100174",
+      "publishedAt": "2026-12-13T16:43:13.000Z",
+      "content": "Here is the self hostable open source that works with your existing agents whatever it is https://t.co/yFpFU4pn5b",
+      "summary": "Here is the self hostable open source that works with your existing agents whatever it is https://t.co/yFpFU4pn5b",
+      "regionTags": [],
+      "metrics": {
+        "likes": 43,
+        "retweets": 1,
+        "replies": 4
+      },
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "open source"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.83,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.89,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "d132d8340b79a362",
+      "date": "2026-12-14",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "publishedAt": "2026-12-12T01:57:00.000Z",
+      "content": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday . It’s on page 2, under uploader . An individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts . The most consequential word on page 8 is and . The foundation model would have to come from a foreign entity of concern or be derived from one of its models, and clear a parameter threshold, be specifically designated by Commerce, or have an uploader declare a covered use. Commerce would set the cutoff. It’s based on total parameters. Quantizing to four bits shrinks the file, and routing activates just 3B parameters per token. Neither shrinks the parameter count. Even the 35B in the name leaves something out. Qwen lists another 20B in n-gram embeddings and 2B for multi-token prediction . The separate SAFE AI discussion draft also follows the weights back to the original checkpoint. A quant of a frontier model is presumed to be a frontier model too, though its maker can rebut that. The $10M test on the next page concerns the developer’s spending on the derivative. Neither proposal is law yet, but enough people are taking it seriously. AI Twitter Recap Congress Moves Against Open-Weight Models TRACE Act : Reps. Josh Gottheimer and John Moolenaar introduced a bipartisan bill that, per Semafor, would require Hugging Face and GitHub to verify the identity of anyone who uploads or downloads powerful AI models from foreign adversaries ( summary ). Scope : Chinese models are the main target. The bill would also cover any model above a size or capability bar that Commerce sets ( summary ). Penalties : Fines reach $50,000 for platforms and $10,000 for users. Timing : The bill landed less than…",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "developer",
+            "repo"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.69,
+          "rationale": [
+            "weights",
+            "github"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "china-models",
+          "label": "Chinese AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "qwen"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Chinese Models",
+      "importanceScore": 0.55,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.71,
+      "whyThisMatters": ""
+    },
     {
       "id": "ef05e6a5aa8567c4",
       "date": "2026-11-20",
@@ -2330,132 +2466,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "956688e1657d451f",
-      "date": "2026-10-02",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:swyx",
-      "builderOrOrg": "Swyx",
-      "title": "Flow is doing for hardware engineering what Git+GitHub did for software engineering. It's enabl…",
-      "url": "https://x.com/swyx/status/2105348724331606411",
-      "publishedAt": "2026-09-30T17:27:06.000Z",
-      "content": "Flow is doing for hardware engineering what Git+GitHub did for software engineering. It's enabled so much acceleration due to aligning thousands of stakeholders for complex, irreversible, high value pipelines from cars to rockets. You cannot go back to spreadsheet_final_FINAL_v23 once you've been in Flow. proud to be a friend first, and smol investor second.",
-      "summary": "Flow is doing for hardware engineering what Git+GitHub did for software engineering. It's enabled so much acceleration due to aligning thousands of stakeholders for complex, irreversible, high value pipelines from cars…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 67,
-        "retweets": 2,
-        "replies": 45
-      },
-      "topics": [
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "github"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "a1331b725d6e14b4",
-      "date": "2026-10-02",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:steipete",
-      "builderOrOrg": "Peter Steinberger",
-      "title": "It’s a fierce fight between CI and GitHub on what slows me down. Time to rethink how we work. (…",
-      "url": "https://x.com/steipete/status/2105341288958869952",
-      "publishedAt": "2026-09-30T16:57:33.000Z",
-      "content": "It’s a fierce fight between CI and GitHub on what slows me down. Time to rethink how we work. (love GH tho and fully see their struggles!) https://t.co/b7huPchFxg",
-      "summary": "It’s a fierce fight between CI and GitHub on what slows me down. Time to rethink how we work. (love GH tho and fully see their struggles!) https://t.co/b7huPchFxg",
-      "regionTags": [],
-      "metrics": {
-        "likes": 370,
-        "retweets": 6,
-        "replies": 88
-      },
-      "topics": [
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "github"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "ef5f1180eba714ab",
-      "date": "2026-09-30",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "[AINews] The Future of Latent Space",
-      "url": "https://www.latent.space/p/ainews-the-future-of-latent-space",
-      "publishedAt": "2026-09-25T05:37:00.000Z",
-      "content": "It&#8217;s been an absolutely MONSTER week already, from new Chinese Open Weight Frontier Lab claiming the throne for the first time, to new SOTA LLM and price cuts from Anthropic and OpenAI , to Meta Connect , to TypeSafe AI&#8217;s $10B fundraise after our exclusive podcast this weekend (already one of our top of all time, with two pods on genomic language models and AI scientists sending us above heavyweights like TBPN and MKBHD in Apple Podcasts , and helping cross 200K on YouTube ). Today is the calm before the DevDay storm, so we&#8217;re taking some time to share some long overdue changes we are making to Latent Space in the coming week: Plans for AINews v3: This op-ed you are reading has always been human-authored by swyx (hi!!) every weekday for the last 3 years, and what started as a simple way to solve Discord fatigue eventually became LS&#8217;s newspaper : an awkward hybrid of Money Stuff mixed with engineer-tuned TechMeme mixed with AI writing evals that somehow grew to over 200k subscribers . Meanwhile, the Latent Space Discord is now tens of thousands of members and yet quieter than ever with increasing amounts of self promotional spammers. The solution is obvious: merge the &#8220;job to be done&#8221; of the LS Discord and AINews. Plans for a new home: with the success of our AI for Science pod and writing , and new podcasts from food to FDE rising, we&#8217;re slowly becoming a multi-show, multi-newsletter network of the best technical news, analysis and edutainment in AI. We&#8217;ll be exploring a migration to Beehiiv and a new homepage . Open for business: with a new Business/Ops Manager and Head of Editorial, we are once again reopening for sponsorships ( business@latent.space ) and PR/ tips ! That said, join us next week at Supabase Select in SF !!! Supabase is the universally preferred integrated backend by every frontier model and we&#8217;re excited to interview their founders on their incredible journey building a fully remote open sourc…",
-      "summary": "A quiet day lets us discuss the work behind the scenes - now open for business!",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.69,
-          "rationale": [
-            "paper",
-            "science"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "weights"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "eval"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.36,
       "whyThisMatters": ""
     }
   ]
