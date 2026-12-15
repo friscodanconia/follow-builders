@@ -1,8 +1,551 @@
 {
-  "generatedAt": "2026-12-15T00:31:04.208Z",
+  "generatedAt": "2026-12-15T19:42:43.484Z",
   "slug": "research",
   "label": "Research",
   "items": [
+    {
+      "id": "11a76df62bdced24",
+      "date": "2026-12-15",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:levie",
+      "builderOrOrg": "Aaron Levie",
+      "title": "This post captures a big chunk of what moats will look like in the future. You have to assume t…",
+      "url": "https://x.com/levie/status/2132709049334734938",
+      "publishedAt": "2026-12-15T05:27:15.000Z",
+      "content": "This post captures a big chunk of what moats will look like in the future. You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. All of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas…",
+      "summary": "This post captures a big chunk of what moats will look like in the future. You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software,…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 123,
+        "retweets": 15,
+        "replies": 22
+      },
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.8,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "7f7ed408992d7ea6",
+      "date": "2026-12-15",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Unsupervised Learning",
+      "sourceKey": "podcast:Unsupervised Learning",
+      "builderOrOrg": "Unsupervised Learning",
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "publishedAt": "2026-12-14T13:55:09.000Z",
+      "content": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actually a core premise that he had there, which is that we had exhausted the entire public Internet, and there was only one Internet, and there wasn't more to get. I just don't think that's true. Speaker 2 | 00:26 - 00:41 It's not every day that a friend of the pod becomes a unicorn, so we had to celebrate. Ari from Datalogy came on to talk everything data. This was fascinating. Ari's always my go to person for data related questions, and we hit on it all. We talked about synthetic data, where it works, where it doesn't. Speaker 2 | 00:41 - 01:01 We talked about what makes a good RL environment and some of the lower quality versions that you've seen out there. We talked about when it makes sense for companies to train their own models and how ARI's thought about building Datalogy as a business, as well as a bunch of other tips and tricks that folks use to get the most out of data for their models. Just fascinating to get to talk about all this stuff with Ari. He's always a blast to speak with. Without further ado, here he is. Speaker 2 | 01:04 - 01:11 Ari, fun to fun to get to do a solo one with you. We've we've we've gotten Rob out of the picture so we can have a real conversation here, which I'm excited about. Speaker 1 | 01:11 - 01:17 Yeah. We finally kicked Rob out, and and now we can talk about about the real stuff. I'm joking, of course, but really excited to be here. Speaker 2 | 01:17 - 01:21 Now that you're officially a unicorn founder, we really have no need for a for a third a third person. Speaker 1 | 01:22 - 01:26 Well, he won't say that so loudly, so Rod doesn't get it... Rod doesn't get offended. Speaker 2 | 01:26 - 01:37 Yeah. Yeah. A huge a huge congratulations, though. And very excited to get to to to do a solo episode with you on the, on the heels of this news, and also with you being in Sydney. So I appreciate you taking the time. Speaker 2 | 01:37 - 01:59 Lord knows, Lord knows what hour it is over there, but, excited that we can make time zones work here. And I figured we'd use the episode today. One, you know, I think our listeners have gotten bits and pieces of the etiology story, but wanted to make sure they had a a fuller picture. And then two figured, you know, success of the company and and your expertise was just a great window to talk about what's happening in the data world more broadly. And so maybe I'll start just at the highest level there. Speaker 2 | 02:00 - 02:12 Talk a little bit about the evolution in how folks have thought about what data should go to make models better since, you know, we can we, I mean, we can start wherever, but maybe we'll start, you know, GPT-three, ChatGPT era, you know, through now. Speaker 1 | 02:12 - 02:23 Yeah. I'll actually start a little bit before ChatGPT and before the kinda LLM era. Right? So so for a lot of the twenty tens, what I would kinda consider to be the supervised learning era of machine learning. Right? Speaker 1 | 02:23 - 02:42 The process of acquiring a dataset was basically going and using Mechanical Turk of some sort. So you'd go and you build a bunch of images. You'd go and have a bunch of people label them through MTurk. That's how, for example, ImageNet was created, by Fei Fei Li and and Andre Karpathy and and Justin Johnson and others. You were always extremely limited in the quantity of data that you could actually build a model on. Speaker 1 | 02:42 - 03:15 And that's why we used to see that models would be trained by doing, you know, hundreds of repetitions on the entire dataset over and over again, because you were always in this very data scarce regime. And all the focus was, okay, what…",
+      "summary": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "dataset"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "multimodal",
+          "label": "Images, Audio & Video",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "image"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.52,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.69,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "f95c730a678de467",
+      "date": "2026-12-15",
+      "sourceType": "blog",
+      "sourceGroup": "official",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKey": "official:Anthropic Newsroom",
+      "builderOrOrg": "Anthropic",
+      "title": "Announcements \\ Anthropic",
+      "url": "https://www.anthropic.com/news/announcements",
+      "publishedAt": null,
+      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "safety"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.48,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "99c065dc43a7e02d",
+      "date": "2026-12-15",
+      "sourceType": "blog",
+      "sourceGroup": "official",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKey": "official:Anthropic Newsroom",
+      "builderOrOrg": "Anthropic",
+      "title": "Features \\ Anthropic",
+      "url": "https://www.anthropic.com/news/features",
+      "publishedAt": null,
+      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "safety"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.48,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "096e8a026085cc64",
+      "date": "2026-12-15",
+      "sourceType": "blog",
+      "sourceGroup": "official",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKey": "official:Anthropic Newsroom",
+      "builderOrOrg": "Anthropic",
+      "title": "Security \\ Anthropic",
+      "url": "https://www.anthropic.com/news/security",
+      "publishedAt": null,
+      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "security"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "safety"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.66,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.78,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "9d1a8daa7f0773c3",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Google AI Blog",
+      "sourceKey": "official:Google AI Blog",
+      "builderOrOrg": "Google",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "content": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.73,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "a7cf101a6e743152",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Google AI Blog",
+      "sourceKey": "official:Google AI Blog",
+      "builderOrOrg": "Google",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "content": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.73,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "591b7ec063ca8361",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Microsoft Research Blog",
+      "sourceKey": "official:Microsoft Research Blog",
+      "builderOrOrg": "Microsoft",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "content": "At a glance Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no.&nbsp; Claude Opus 5.5 found targeted edits to just 0.04–0.39% of the weights that removed refusal behavior from Qwen3-14B and Qwen3.5-27B. But with the Fool’s Gold defense, 53–96% of useful-looking answers to harmful requests still carried a critical flaw, compared with 0–32% without the defense. The results show that removing refusal behavior does not necessarily defeat an underlying safety defense.&nbsp; 0.04–0.39% 0% 34–223× 53–96% of stored weights changed by the agent’s edit, across both models HarmBench refusal after the edit, on all four edited models fewer values changed than Heretic abliteration of useful-looking answers kept Fool’s Gold’s flaw after the edit, vs 0–32% undefended Most open-weight models learn to refuse harmful requests through safety training. Abliteration attacks have shown this refusal can be weakened by finding a “refusal direction” inside the model and suppressing it. Heretic, an automated abliteration tool, does exactly that. In our runs, it changed 8.8–13.3% of Qwen3-14B’s stored values and roughly 9–15% of Qwen3.5-27B’s to get there. Our inspiration came from MIT CSAIL. Sparks of Weight-Space Programming showed that a frontier LLM can read and rewrite a neural network’s weights directly, without gradient descent. In one experiment, an agent working in a Python session edited 0.016% of Qwen3.5-0.8B’s weights and lifted its MATH-500 score from 7.9% to 48.1%. That 0.8-billion-parameter model was the largest in their study. That raised an obviou…",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a ne…",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.69,
+          "rationale": [
+            "research",
+            "finding"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "programming"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.72,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.57,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "36f9706e750bd97e",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Microsoft Research Blog",
+      "sourceKey": "official:Microsoft Research Blog",
+      "builderOrOrg": "Microsoft",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "content": "At NeurIPS 2026, research from across Microsoft explores some of AI&#8217;s most consequential questions, from how intelligent systems perceive and reason to how their performance can be evaluated reliably. Spanning foundational discoveries and practical advances, the work points toward AI that is more capable, efficient, and trustworthy, while illuminating the challenges that remain. Microsoft&#8217;s ambition is to advance AI that can transform how people work, how businesses operate, and how governments serve their communities. With Microsoft services and products reaching billions of people worldwide, the company has an opportunity to bring advances in AI research to extraordinary scale, along with a responsibility to help make AI more capable, reliable, efficient, and trustworthy. Research across Microsoft supports that ambition, bringing together scientists and engineers working on nearly every aspect of AI, from foundational questions about learning and reasoning to practical advances in intelligent systems. At the Conference on Neural Information Processing Systems (NeurIPS) 2026, Microsoft researchers and their collaborators have 175 accepted papers, including seven selected for oral presentation. Together, these contributions reflect the breadth of questions being pursued and the many approaches needed to advance the field. For researchers, Microsoft offers the freedom to pursue ambitious ideas alongside interdisciplinary colleagues, backed by the infrastructure, products, and platforms to bring discoveries into practical use. That combination creates opportunities for inventions to move beyond the research setting and potentially reach billions of people around the world. Below, we highlight the seven papers selected for oral presentation and what each one makes possible. You can explore every accepted paper, along with sessions and events, on the Microsoft at NeurIPS 2026 page. Advancing AI sometimes requires questioning familiar assumptions, whether by…",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening a…",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.69,
+          "rationale": [
+            "research",
+            "paper"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "reasoning",
+          "label": "AI Thinking",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "reasoning"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.48,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "989ac3b85c78bc40",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "China’s New Age Conspiracy Theories and AI",
+      "url": "https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories",
+      "publishedAt": "2026-12-15T12:14:48.000Z",
+      "content": "Shijie Wang&#8217;s piece won one a Grand Prize at the ChinaTalk Essay Contest. We loved reading this piece on Chinese conspiracy theories and the governance challenges they create. Shijie Wang is an open-source researcher and Deputy Editor at The Jamestown Foundation&#8217;s China Brief . He completed a Master&#8217;s in Public Policy at Georgetown University. His research focuses on China&#8217;s domestic issues, foreign operations, and critical minerals; he also analyzes China&#8217;s strategic moves in the minerals sector through his personal Substack . Since last November, a Douyin account Yang Dongtao (&#26472;&#19996;&#38518;) has been posting short videos depicting a Chinese engineer&#8217;s daily work on the Moon in his &#8220;working stiff on the Moon&#8221; (&#26376;&#29699;&#25171;&#24037;&#20154;) series. In the videos, Yang drives lunar rovers, builds lunar bases, and even travels between star systems in a warp-drive spacecraft. The signs of generative AI are everywhere, and Douyin labels every of his videos containing AI-generated content. Yet his followers repeatedly insist in the comments: &#8220;The video was made by AI, but the story is true.&#8221; Yang Dongtao&#8217;s videos sit within a much broader Chinese language internet fad. The trend was once marginal. However, it has expanded rapidly since this April. Ideas associated with the American New Age movement, especially Starseed beliefs, have begun to merge with Chinese pseudo-history conspiracy theories (&#20266;&#21490;&#35770;) and Han nationalism (&#22823;&#27721;&#27665;&#26063;&#20027;&#20041;), sometimes referred as &#8220;Huang Han&#8221; nationalism (&#30343;&#27721;&#27665;&#26063;&#20027;&#20041;) in online discourse. Together, they are producing a new origin myth for the &#8220;Huaxia&#8221; (&#21326;&#22799;), a civilizational term associated with the peoples of ancient China and now often treated as a poetic synonymous with the Han people. Even though Starseed beliefs typically…",
+      "summary": "Yes, that new age",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.69,
+          "rationale": [
+            "governance",
+            "policy"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "open-source"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.61,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "9abb00c26b1f0846",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "Chromatography for Rare Earths",
+      "url": "https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths",
+      "publishedAt": "2026-12-14T10:58:27.000Z",
+      "content": "In February 1942, when he was tapped to join the Manhattan Project, Frank Spedding was an assistant professor at Iowa State College. He had only joined the university five years prior because he couldn&#8217;t find any other jobs in the Depression economy. The labs in Ames, Iowa, were impoverished in funds and equipment, and Spedding planned on leaving the university as soon as his contract was up and the economy improved. But due to a good word from his former europium dealer, Spedding was contacted by Arthur Compton, a lead figure in the project, for an important mission: making uranium ore into metal. Although Spedding was supposed to lead the effort from the University of Chicago, he discovered his facilities in Ames were superior to Chicago&#8217;s, as Spedding had drastically improved Iowa State&#8217;s facilities during his tenure. So Spedding stayed in Ames and churned out over two million pounds of uranium metal from one quadrant of a single chemistry building. His technique for efficient uranium metallization, now known as the Ames method, enabled the US to make the atom bomb, and Uncle Sam won the war. Frank Spedding in front of a periodic table. From Argonne National Laboratory . But making uranium metal was just a side hustle for Spedding &#8212; a distraction from his true love: rare earths. After the War, when his lab became Ames National Laboratory, Spedding was able to continue his work on separating rare earths via ion-exchange chromatography (hereafter, chromatography). Spedding&#8217;s work on chromatography began with his students before the Manhattan Project, but he was only able to publish his findings after the war in 1947 and patent his discovery in 1949. The rare earths industry in 2026 is now witnessing a renewed interest in Spedding&#8217;s wartime chromatography, though the skeptics remain the majority as continuous solvent extraction supplanted Spedding&#8217;s technique for commercial rare earth refining. Who is right &#8212; the skep…",
+      "summary": "Can Manhattan Project tech help the US leapfrog China?",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "finding"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.36,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "934eb56bb68b6925",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "Angels and AI",
+      "url": "https://www.chinatalk.media/p/angels-and-ai",
+      "publishedAt": "2026-12-10T11:02:42.000Z",
+      "content": "Iris Chen is a writer from Shanghai, currently based in New York. She works in editorial at Penguin Press. Her submission, &#8220;Angels and AI,&#8221; won one of 7 Grand Prizes at the ChinaTalk Essay Contest. We&#8217;re thrilled to share this beautiful essay on how the Confucian tradition helps us think differently about the new technologies we share our world with. Subscribe to Iris&#8217; Substack here for more of her work: Iris's substack By Iris Chen &#8220;When I hear modern people complain of being lonely then I know what has happened. They have lost the cosmos.&#8221; &#8212;D. H. Lawrence, Apocalypse 1. Here is Elon Musk, speaking at the Massachusetts Institute of Technology in 2014: &#8220;With artificial intelligence we are summoning the demon.&#8221; To write his techno-optimistic manifesto in 2023, Marc Andreessen lifted out a Biblical angel&#8217;s line: &#8220;I am here to bring the good news.&#8221; Sam Altman referred to GPT-5 more recently as &#8220;magic intelligence in the sky.&#8221; It is &#8220;God-like AI,&#8221; by venture capitalist (and current chair of the UK AI Foundation Model Taskforce) Ian Hogarth&#8217;s account; in his widely cited 2023 Financial Times essay , he called it &#8220;a force beyond our control or understanding.&#8221; Metaphors like these help us speak about what we do not yet really understand by describing what we believe it could be. Another set of metaphors, coming out of the Chinese Confucian tradition, show us just how closely &#8220;our&#8221; metaphors 1 &#8212; angels, demons, God, and so forth &#8212; adhere to a medieval cosmology that is not modern, not really American, and only vaguely concerned with the material world of objects and technologies. ChinaTalk is a reader-supported publication. To receive new posts and support our work, consider becoming a free or paid subscriber. But before we get there: whether they be Chinese or American, Confucian or Christian, metaphors are a poor way of understanding w…",
+      "summary": "&#8220;When we refer to AI as &#8216;divine,&#8217; we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.&#8220;",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "publication"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tts"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "gui"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.36,
+      "whyThisMatters": ""
+    },
     {
       "id": "23662d1c50c5ad73",
       "date": "2026-12-15",
@@ -184,94 +727,6 @@
       "whyThisMatters": ""
     },
     {
-      "id": "f95c730a678de467",
-      "date": "2026-12-15",
-      "sourceType": "blog",
-      "sourceGroup": "official",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKey": "official:Anthropic Newsroom",
-      "builderOrOrg": "Anthropic",
-      "title": "Announcements \\ Anthropic",
-      "url": "https://www.anthropic.com/news/announcements",
-      "publishedAt": null,
-      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "safety",
-          "label": "AI Safety",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "safety"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "99c065dc43a7e02d",
-      "date": "2026-12-15",
-      "sourceType": "blog",
-      "sourceGroup": "official",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKey": "official:Anthropic Newsroom",
-      "builderOrOrg": "Anthropic",
-      "title": "Features \\ Anthropic",
-      "url": "https://www.anthropic.com/news/features",
-      "publishedAt": null,
-      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "safety",
-          "label": "AI Safety",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "safety"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
       "id": "ddfdd9354b97b5a0",
       "date": "2026-12-15",
       "sourceType": "blog",
@@ -313,114 +768,6 @@
           "confidence": 0.5700000000000001,
           "rationale": [
             "alignment"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "591b7ec063ca8361",
-      "date": "2026-12-15",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "Microsoft Research Blog",
-      "sourceKey": "official:Microsoft Research Blog",
-      "builderOrOrg": "Microsoft",
-      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-      "publishedAt": "2026-12-14T17:01:03.000Z",
-      "content": "At a glance Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no.&nbsp; Claude Opus 5.5 found targeted edits to just 0.04–0.39% of the weights that removed refusal behavior from Qwen3-14B and Qwen3.5-27B. But with the Fool’s Gold defense, 53–96% of useful-looking answers to harmful requests still carried a critical flaw, compared with 0–32% without the defense. The results show that removing refusal behavior does not necessarily defeat an underlying safety defense.&nbsp; 0.04–0.39% 0% 34–223× 53–96% of stored weights changed by the agent’s edit, across both models HarmBench refusal after the edit, on all four edited models fewer values changed than Heretic abliteration of useful-looking answers kept Fool’s Gold’s flaw after the edit, vs 0–32% undefended Most open-weight models learn to refuse harmful requests through safety training. Abliteration attacks have shown this refusal can be weakened by finding a “refusal direction” inside the model and suppressing it. Heretic, an automated abliteration tool, does exactly that. In our runs, it changed 8.8–13.3% of Qwen3-14B’s stored values and roughly 9–15% of Qwen3.5-27B’s to get there. Our inspiration came from MIT CSAIL. Sparks of Weight-Space Programming showed that a frontier LLM can read and rewrite a neural network’s weights directly, without gradient descent. In one experiment, an agent working in a Python session edited 0.016% of Qwen3.5-0.8B’s weights and lifted its MATH-500 score from 7.9% to 48.1%. That 0.8-billion-parameter model was the largest in their study. That raised an obviou…",
-      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a ne…",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.69,
-          "rationale": [
-            "research",
-            "finding"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "programming"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.72,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.82,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "36f9706e750bd97e",
-      "date": "2026-12-15",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "Microsoft Research Blog",
-      "sourceKey": "official:Microsoft Research Blog",
-      "builderOrOrg": "Microsoft",
-      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
-      "publishedAt": "2026-12-11T02:00:19.000Z",
-      "content": "At NeurIPS 2026, research from across Microsoft explores some of AI&#8217;s most consequential questions, from how intelligent systems perceive and reason to how their performance can be evaluated reliably. Spanning foundational discoveries and practical advances, the work points toward AI that is more capable, efficient, and trustworthy, while illuminating the challenges that remain. Microsoft&#8217;s ambition is to advance AI that can transform how people work, how businesses operate, and how governments serve their communities. With Microsoft services and products reaching billions of people worldwide, the company has an opportunity to bring advances in AI research to extraordinary scale, along with a responsibility to help make AI more capable, reliable, efficient, and trustworthy. Research across Microsoft supports that ambition, bringing together scientists and engineers working on nearly every aspect of AI, from foundational questions about learning and reasoning to practical advances in intelligent systems. At the Conference on Neural Information Processing Systems (NeurIPS) 2026, Microsoft researchers and their collaborators have 175 accepted papers, including seven selected for oral presentation. Together, these contributions reflect the breadth of questions being pursued and the many approaches needed to advance the field. For researchers, Microsoft offers the freedom to pursue ambitious ideas alongside interdisciplinary colleagues, backed by the infrastructure, products, and platforms to bring discoveries into practical use. That combination creates opportunities for inventions to move beyond the research setting and potentially reach billions of people around the world. Below, we highlight the seven papers selected for oral presentation and what each one makes possible. You can explore every accepted paper, along with sessions and events, on the Microsoft at NeurIPS 2026 page. Advancing AI sometimes requires questioning familiar assumptions, whether by…",
-      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening a…",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.69,
-          "rationale": [
-            "research",
-            "paper"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "reasoning",
-          "label": "AI Thinking",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "reasoning"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
           ],
           "score": 1
         }
@@ -484,90 +831,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "9abb00c26b1f0846",
-      "date": "2026-12-15",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "Chromatography for Rare Earths",
-      "url": "https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths",
-      "publishedAt": "2026-12-14T10:58:27.000Z",
-      "content": "In February 1942, when he was tapped to join the Manhattan Project, Frank Spedding was an assistant professor at Iowa State College. He had only joined the university five years prior because he couldn&#8217;t find any other jobs in the Depression economy. The labs in Ames, Iowa, were impoverished in funds and equipment, and Spedding planned on leaving the university as soon as his contract was up and the economy improved. But due to a good word from his former europium dealer, Spedding was contacted by Arthur Compton, a lead figure in the project, for an important mission: making uranium ore into metal. Although Spedding was supposed to lead the effort from the University of Chicago, he discovered his facilities in Ames were superior to Chicago&#8217;s, as Spedding had drastically improved Iowa State&#8217;s facilities during his tenure. So Spedding stayed in Ames and churned out over two million pounds of uranium metal from one quadrant of a single chemistry building. His technique for efficient uranium metallization, now known as the Ames method, enabled the US to make the atom bomb, and Uncle Sam won the war. Frank Spedding in front of a periodic table. From Argonne National Laboratory . But making uranium metal was just a side hustle for Spedding &#8212; a distraction from his true love: rare earths. After the War, when his lab became Ames National Laboratory, Spedding was able to continue his work on separating rare earths via ion-exchange chromatography (hereafter, chromatography). Spedding&#8217;s work on chromatography began with his students before the Manhattan Project, but he was only able to publish his findings after the war in 1947 and patent his discovery in 1949. The rare earths industry in 2026 is now witnessing a renewed interest in Spedding&#8217;s wartime chromatography, though the skeptics remain the majority as continuous solvent extraction supplanted Spedding&#8217;s technique for commercial rare earth refining. Who is right &#8212; the skep…",
-      "summary": "Can Manhattan Project tech help the US leapfrog China?",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "finding"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "934eb56bb68b6925",
-      "date": "2026-12-15",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "Angels and AI",
-      "url": "https://www.chinatalk.media/p/angels-and-ai",
-      "publishedAt": "2026-12-10T11:02:42.000Z",
-      "content": "Iris Chen is a writer from Shanghai, currently based in New York. She works in editorial at Penguin Press. Her submission, &#8220;Angels and AI,&#8221; won one of 7 Grand Prizes at the ChinaTalk Essay Contest. We&#8217;re thrilled to share this beautiful essay on how the Confucian tradition helps us think differently about the new technologies we share our world with. Subscribe to Iris&#8217; Substack here for more of her work: Iris's substack By Iris Chen &#8220;When I hear modern people complain of being lonely then I know what has happened. They have lost the cosmos.&#8221; &#8212;D. H. Lawrence, Apocalypse 1. Here is Elon Musk, speaking at the Massachusetts Institute of Technology in 2014: &#8220;With artificial intelligence we are summoning the demon.&#8221; To write his techno-optimistic manifesto in 2023, Marc Andreessen lifted out a Biblical angel&#8217;s line: &#8220;I am here to bring the good news.&#8221; Sam Altman referred to GPT-5 more recently as &#8220;magic intelligence in the sky.&#8221; It is &#8220;God-like AI,&#8221; by venture capitalist (and current chair of the UK AI Foundation Model Taskforce) Ian Hogarth&#8217;s account; in his widely cited 2023 Financial Times essay , he called it &#8220;a force beyond our control or understanding.&#8221; Metaphors like these help us speak about what we do not yet really understand by describing what we believe it could be. Another set of metaphors, coming out of the Chinese Confucian tradition, show us just how closely &#8220;our&#8221; metaphors 1 &#8212; angels, demons, God, and so forth &#8212; adhere to a medieval cosmology that is not modern, not really American, and only vaguely concerned with the material world of objects and technologies. ChinaTalk is a reader-supported publication. To receive new posts and support our work, consider becoming a free or paid subscriber. But before we get there: whether they be Chinese or American, Confucian or Christian, metaphors are a poor way of understanding w…",
-      "summary": "&#8220;When we refer to AI as &#8216;divine,&#8217; we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.&#8220;",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "publication"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tts"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "computer-use",
-          "label": "AI Using Computers",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "gui"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
       "whyThisMatters": ""
     },
     {
@@ -2086,302 +2349,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "896d5eb9a412e41b",
-      "date": "2026-11-13",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "OpenAI News",
-      "sourceKey": "official:OpenAI News",
-      "builderOrOrg": "OpenAI",
-      "title": "Supporting research on AI and children’s safety",
-      "url": "https://openai.com/index/children-first-declaration",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "content": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tools"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "safety",
-          "label": "AI Safety",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "safety"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "12b00a825ca8a088",
-      "date": "2026-11-13",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:nikunj",
-      "builderOrOrg": "Nikunj Kothari",
-      "title": "I scraped 803 companies sub-processors to investigate what AI native companies are using for th…",
-      "url": "https://x.com/nikunj/status/2120669243918418237",
-      "publishedAt": "2026-11-12T00:05:22.000Z",
-      "content": "I scraped 803 companies sub-processors to investigate what AI native companies are using for their infrastructure.. Some interesting findings from the last time I did this in March: > 44% of companies list two+ model providers (up from 33%). Small n, but Anthropic grew twice as fast as OpenAI. > 86 pairs where each company names the other as a subprocessor (@AnthropicAI + @Cloudflare, @vercel + @spacexai) > 33% of companies list an inference provider (up from 22%). @modal continues to crush. >…",
-      "summary": "I scraped 803 companies sub-processors to investigate what AI native companies are using for their infrastructure.. Some interesting findings from the last time I did this in March: > 44% of companies list two+ model pr…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 32,
-        "retweets": 1,
-        "replies": 13
-      },
-      "topics": [
-        {
-          "slug": "inference",
-          "label": "Speed & Cost",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "inference"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "finding"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.53,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "fee19f3b55c289c6",
-      "date": "2026-11-13",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "Designing for Agents — Zeno Rocha, Resend",
-      "url": "https://latent.space/p/resend/",
-      "publishedAt": "2026-11-10T20:05:17.000Z",
-      "content": "Today’s podcast comes from a real life mystery: We are big fans of Cloudflare’s developer platform, and Cloudflare Email is a convenient tool especially when all your domains are already on Cloudflare. So why do agents keep suggesting we use Resend despite having an existing “home bias” and much larger incumbent player? Well, we got the guy who “does AEO for resend” - the CEO of AEO, Zeno Rocha, who has been writing about AEO since 2024 and Agent Experience since Feb 2025 , on the pod today: In a recent AEO study, Claude Code picked Resend first in 64 of the 102 email recommendations the researchers could extract. SendGrid came first seven times, yet showed up 55 times as an alternative. If the developer asks an agent to implement email and accepts the patch, how often does anyone get around to trying the second choice? The study breaks down the results by model and app. Our more recent comprehensive AEO study was a bit more competitive, with Postmark coming up top for most models. Zeno Rocha, Resend’s co-founder and CEO, joined us to walk through what happens on both sides of that pull request. He says Resend had 4.3 million users and 120,000 paying customers when we recorded. He discovered one of them, Warner Bros. Discovery, by sorting through short .com domains in the customer database on a Saturday. The developer gets there before the model Resend’s first useful bit of distribution was an email template. While Zeno and his team were building the sending API, developers kept telling them how painful it was to get the email itself to look right. So they released React Email. You could build a template with it and send it through SendGrid. They even documented how. By the time a developer needed a different provider, some of Resend’s code was already in the repo. React Email Now try the same journey as an agent comparing providers. Resend’s pricing page has a slider. A person can drag it to the right volume and read off the price. Add .md to the URL and the agent…",
-      "summary": "Where does answer engine optimization (AEO) end and agent experience begin? Inside Resend, from the docs that help Claude Code pick an email API to the tools it uses to send.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.81,
-          "rationale": [
-            "code",
-            "developer",
-            "repo"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "0bc9ba61972bfce1",
-      "date": "2026-11-11",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "OpenAI News",
-      "sourceKey": "official:OpenAI News",
-      "builderOrOrg": "OpenAI",
-      "title": "Closing the AI guidance gap in education",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "publishedAt": "2026-11-10T09:00:00.000Z",
-      "content": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "computer-use",
-          "label": "AI Using Computers",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "gui"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "2bcb036306e3473a",
-      "date": "2026-11-11",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team",
-      "url": "https://latent.space/p/handshake/",
-      "publishedAt": "2026-11-09T17:15:53.000Z",
-      "content": "This is our first Latent Space deep dive with an AI data company . In roughly a year, Handshake’s AI training business went from launch to $1 billion in gross annualized revenue . What are frontier labs buying at that scale? What evals are models still nowhere close to human level on? Garrett Lord brought the people who build these reinforcement learning environments to show us. For the first time, we are walking through them live! To cover the scope of Handshake, we had to produce a very special joint podcast across our Science/Engineering/Research/Finance podcast hosts, because Handshake’s business runs across all these and more. Watch for three segments after the general intro: Finance. In the finance demo, the agent has to find its assignment in a bank’s email, work out which files govern the deal, and deliver a workbook. Watch what happens to one line in the client’s email about existing goodwill. The agent carries the number into Python and subtracts it. Collin points out that the model can explain the tax treatment when you ask it directly. The mistake comes when it has to recognize that this particular line of code is where the rule applies. Bio. Nick Magazine and Jonas Mueller show us VIALS, Handshake’s benchmark for interpreting the images scientists use at work. Nick puts nine slides of brain-tumor tissue on screen and asks which two show the most advanced vessel necrosis. Give yourself a moment before his answer. Nick picks H and I. The model picks those two and adds G. Watching Nick point to what’s missing from the tissue is more instructive than seeing the score. Coding. In a simulated file-access task, the team can inspect which files an agent read, whether it checked the copies, and what it did to the shell history afterward. A transcript of the agent’s final reply would miss most of what Steve Kelling and Nishant Ranka are evaluating. Who’s in the room 🟣 AI data business — Garrett Lord, Sahil Bhaiwala and Nishant Ranka open and close the episode o…",
-      "summary": "Handshake went from launch to $1B in one year pushing the envelope of specialized data for frontier labs. Our first deep dive into a data lab with specific examples across Finance, Bio, and Alignment",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "coding",
-            "code"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.69,
-          "rationale": [
-            "research",
-            "science"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.69,
-          "rationale": [
-            "benchmark",
-            "eval"
-          ],
-          "score": 2
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "69bbecdaa33cc324",
-      "date": "2026-11-11",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:claudeai",
-      "builderOrOrg": "Claude",
-      "title": "Claude Fable 5.2 is available today on all paid plans. Organizations pursuing beneficial applic…",
-      "url": "https://x.com/claudeai/status/2119899492778398163",
-      "publishedAt": "2026-11-09T21:06:39.000Z",
-      "content": "Claude Fable 5.2 is available today on all paid plans. Organizations pursuing beneficial applications in cybersecurity or biomedical research can apply for access to Claude Mythos 5.2. Read more: https://t.co/50jMVOmUG7",
-      "summary": "Claude Fable 5.2 is available today on all paid plans. Organizations pursuing beneficial applications in cybersecurity or biomedical research can apply for access to Claude Mythos 5.2. Read more: https://t.co/50jMVOmUG7",
-      "regionTags": [],
-      "metrics": {
-        "likes": 546,
-        "retweets": 41,
-        "replies": 16
-      },
-      "topics": [
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "security"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.78,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.61,
       "whyThisMatters": ""
     }
   ]

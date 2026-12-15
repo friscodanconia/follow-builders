@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-15T00:31:04.208Z",
+  "generatedAt": "2026-12-15T19:42:43.484Z",
   "slug": "fine-tuning",
   "label": "Custom AI",
   "items": [
     {
-      "id": "681867eed9dd0163",
+      "id": "69c719ab21eb1b0d",
       "date": "2026-12-15",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
-      "sourceKey": "x:amasad",
-      "builderOrOrg": "Amjad Masad",
-      "title": "Much of the world's critical infrastructure runs on aging software because modernizing it was e…",
-      "url": "https://x.com/amasad/status/2132195021084610570",
-      "publishedAt": "2026-12-13T19:24:41.000Z",
-      "content": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible. AI is changing software economics, ultimately tilting the balance of power toward cyber defenders. I wrote about the era of \"self-healing\" software in Semafor: https://t.co/XGZUFNSOLZ",
-      "summary": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible. AI is changing software economics, ultimately tilting the balance of power toward cyber defenders. I…",
+      "sourceKey": "x:mattturck",
+      "builderOrOrg": "Matt Turck",
+      "title": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every sin…",
+      "url": "https://x.com/mattturck/status/2132569245603045706",
+      "publishedAt": "2026-12-14T20:11:44.000Z",
+      "content": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capital could just abuse unknowing labor <sigh>",
+      "summary": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capit…",
       "regionTags": [],
       "metrics": {
-        "likes": 207,
-        "retweets": 27,
-        "replies": 61
+        "likes": 37,
+        "retweets": 0,
+        "replies": 15
       },
       "topics": [
         {
@@ -34,47 +34,43 @@
         }
       ],
       "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
+      "importanceScore": 0.67,
+      "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.56,
+      "digestScore": 0.79,
       "whyThisMatters": ""
     },
     {
-      "id": "23662d1c50c5ad73",
+      "id": "7f7ed408992d7ea6",
       "date": "2026-12-15",
-      "sourceType": "x",
+      "sourceType": "podcast",
       "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:rauchg",
-      "builderOrOrg": "Guillermo Rauch",
-      "title": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly except…",
-      "url": "https://x.com/rauchg/status/2132268668138688620",
-      "publishedAt": "2026-12-14T00:17:20.000Z",
-      "content": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past.",
-      "summary": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past.",
+      "sourceName": "Unsupervised Learning",
+      "sourceKey": "podcast:Unsupervised Learning",
+      "builderOrOrg": "Unsupervised Learning",
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "publishedAt": "2026-12-14T13:55:09.000Z",
+      "content": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actually a core premise that he had there, which is that we had exhausted the entire public Internet, and there was only one Internet, and there wasn't more to get. I just don't think that's true. Speaker 2 | 00:26 - 00:41 It's not every day that a friend of the pod becomes a unicorn, so we had to celebrate. Ari from Datalogy came on to talk everything data. This was fascinating. Ari's always my go to person for data related questions, and we hit on it all. We talked about synthetic data, where it works, where it doesn't. Speaker 2 | 00:41 - 01:01 We talked about what makes a good RL environment and some of the lower quality versions that you've seen out there. We talked about when it makes sense for companies to train their own models and how ARI's thought about building Datalogy as a business, as well as a bunch of other tips and tricks that folks use to get the most out of data for their models. Just fascinating to get to talk about all this stuff with Ari. He's always a blast to speak with. Without further ado, here he is. Speaker 2 | 01:04 - 01:11 Ari, fun to fun to get to do a solo one with you. We've we've we've gotten Rob out of the picture so we can have a real conversation here, which I'm excited about. Speaker 1 | 01:11 - 01:17 Yeah. We finally kicked Rob out, and and now we can talk about about the real stuff. I'm joking, of course, but really excited to be here. Speaker 2 | 01:17 - 01:21 Now that you're officially a unicorn founder, we really have no need for a for a third a third person. Speaker 1 | 01:22 - 01:26 Well, he won't say that so loudly, so Rod doesn't get it... Rod doesn't get offended. Speaker 2 | 01:26 - 01:37 Yeah. Yeah. A huge a huge congratulations, though. And very excited to get to to to do a solo episode with you on the, on the heels of this news, and also with you being in Sydney. So I appreciate you taking the time. Speaker 2 | 01:37 - 01:59 Lord knows, Lord knows what hour it is over there, but, excited that we can make time zones work here. And I figured we'd use the episode today. One, you know, I think our listeners have gotten bits and pieces of the etiology story, but wanted to make sure they had a a fuller picture. And then two figured, you know, success of the company and and your expertise was just a great window to talk about what's happening in the data world more broadly. And so maybe I'll start just at the highest level there. Speaker 2 | 02:00 - 02:12 Talk a little bit about the evolution in how folks have thought about what data should go to make models better since, you know, we can we, I mean, we can start wherever, but maybe we'll start, you know, GPT-three, ChatGPT era, you know, through now. Speaker 1 | 02:12 - 02:23 Yeah. I'll actually start a little bit before ChatGPT and before the kinda LLM era. Right? So so for a lot of the twenty tens, what I would kinda consider to be the supervised learning era of machine learning. Right? Speaker 1 | 02:23 - 02:42 The process of acquiring a dataset was basically going and using Mechanical Turk of some sort. So you'd go and you build a bunch of images. You'd go and have a bunch of people label them through MTurk. That's how, for example, ImageNet was created, by Fei Fei Li and and Andre Karpathy and and Justin Johnson and others. You were always extremely limited in the quantity of data that you could actually build a model on. Speaker 1 | 02:42 - 03:15 And that's why we used to see that models would be trained by doing, you know, hundreds of repetitions on the entire dataset over and over again, because you were always in this very data scarce regime. And all the focus was, okay, what…",
+      "summary": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's…",
       "regionTags": [],
-      "metrics": {
-        "likes": 1394,
-        "retweets": 41,
-        "replies": 104
-      },
+      "metrics": {},
       "topics": [
         {
           "slug": "research",
           "label": "Research",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "finding"
+            "dataset"
           ],
           "score": 1
         },
         {
-          "slug": "computer-use",
-          "label": "AI Using Computers",
+          "slug": "multimodal",
+          "label": "Images, Audio & Video",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "gui"
+            "image"
           ],
           "score": 1
         },
@@ -88,49 +84,31 @@
           "score": 1
         }
       ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.52,
+      "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.56,
+      "digestScore": 0.69,
       "whyThisMatters": ""
     },
     {
-      "id": "e461173ef4320b64",
+      "id": "ab6710edba107802",
       "date": "2026-12-15",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Google AI Blog",
       "sourceKey": "official:Google AI Blog",
       "builderOrOrg": "Google",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "content": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "content": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "regionTags": [
         "us-model-labs"
       ],
       "metrics": {},
       "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "code"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "browser"
-          ],
-          "score": 1
-        },
         {
           "slug": "fine-tuning",
           "label": "Custom AI",
@@ -143,9 +121,9 @@
       ],
       "section": "Official Sources",
       "importanceScore": 0.58,
-      "noveltyScore": 0.3,
+      "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.48,
+      "digestScore": 0.73,
       "whyThisMatters": ""
     },
     {
@@ -293,6 +271,151 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.42,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "681867eed9dd0163",
+      "date": "2026-12-15",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:amasad",
+      "builderOrOrg": "Amjad Masad",
+      "title": "Much of the world's critical infrastructure runs on aging software because modernizing it was e…",
+      "url": "https://x.com/amasad/status/2132195021084610570",
+      "publishedAt": "2026-12-13T19:24:41.000Z",
+      "content": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible. AI is changing software economics, ultimately tilting the balance of power toward cyber defenders. I wrote about the era of \"self-healing\" software in Semafor: https://t.co/XGZUFNSOLZ",
+      "summary": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible. AI is changing software economics, ultimately tilting the balance of power toward cyber defenders. I…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 207,
+        "retweets": 27,
+        "replies": 61
+      },
+      "topics": [
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.56,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "23662d1c50c5ad73",
+      "date": "2026-12-15",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:rauchg",
+      "builderOrOrg": "Guillermo Rauch",
+      "title": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly except…",
+      "url": "https://x.com/rauchg/status/2132268668138688620",
+      "publishedAt": "2026-12-14T00:17:20.000Z",
+      "content": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past.",
+      "summary": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past.",
+      "regionTags": [],
+      "metrics": {
+        "likes": 1394,
+        "retweets": 41,
+        "replies": 104
+      },
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "finding"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "gui"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.56,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "e461173ef4320b64",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Google AI Blog",
+      "sourceKey": "official:Google AI Blog",
+      "builderOrOrg": "Google",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "content": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "code"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "browser"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.48,
       "whyThisMatters": ""
     },
     {
@@ -2099,142 +2222,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "f3d1fad307290eab",
-      "date": "2026-11-10",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:mattturck",
-      "builderOrOrg": "Matt Turck",
-      "title": "ok lol trolls coming out in full force - Elon is a business genius, a visionary and and the ric…",
-      "url": "https://x.com/mattturck/status/2119525416780361766",
-      "publishedAt": "2026-11-08T20:20:12.000Z",
-      "content": "ok lol trolls coming out in full force - Elon is a business genius, a visionary and and the richest man in the world, it’s ok for comedians to attempt to poke some fun, relax!",
-      "summary": "ok lol trolls coming out in full force - Elon is a business genius, a visionary and and the richest man in the world, it’s ok for comedians to attempt to poke some fun, relax!",
-      "regionTags": [],
-      "metrics": {
-        "likes": 21,
-        "retweets": 0,
-        "replies": 2
-      },
-      "topics": [
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "vision"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.62,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.51,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "f3c0d6db7cb5011f",
-      "date": "2026-11-10",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:mattturck",
-      "builderOrOrg": "Matt Turck",
-      "title": "Lol not Elon now, after nailing the Tucker Carlson impersonation 😂Absolutely epic run from Jer…",
-      "url": "https://x.com/mattturck/status/2119457959625498698",
-      "publishedAt": "2026-11-08T15:52:09.000Z",
-      "content": "Lol not Elon now, after nailing the Tucker Carlson impersonation 😂Absolutely epic run from Jeremy Culhane https://t.co/m26EQ0PBC0",
-      "summary": "Lol not Elon now, after nailing the Tucker Carlson impersonation 😂Absolutely epic run from Jeremy Culhane https://t.co/m26EQ0PBC0",
-      "regionTags": [],
-      "metrics": {
-        "likes": 2018,
-        "retweets": 138,
-        "replies": 53
-      },
-      "topics": [
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "ebf49fa9966d3c70",
-      "date": "2026-11-10",
-      "sourceType": "podcast",
-      "sourceGroup": "mirrored",
-      "sourceName": "Latent Space",
-      "sourceKey": "podcast:Latent Space",
-      "builderOrOrg": "Latent Space",
-      "title": "[One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco",
-      "url": "https://www.youtube.com/watch?v=dpY7YzZo4kE",
-      "publishedAt": "2026-11-08T21:23:29.000Z",
-      "content": "Okay, this is a pretty special episode because we're celebrating one million subscribers on the AIU Code, uh, AI, AI Engineer YouTube channel. So go over there and subscribe if you haven't heard about it already. The guest is Mihail Eric, who is not only teaching the Modern Software Developer at Stanford, which is going viral right now for basically covering all the AI-native development pract- best practices, uh, but also he is head of AI at Monaco. So he's not only a teacher, but he's a practitioner. Um, and those of you coming to AIU Code Summit next week, um, it's gonna be the celebration of all the extreme progress that you've seen in coding in the last year. I'm excited about all the themes of fighting slop, of system one models, and of increasing your ambition for major rewrites of basically everything that you've seen in code. Um, there's never been a more exciting time to be an AI engineer, and with one million AI engineers, I think it's just getting started. So let's get into the interview. Okay, we're in the studio with Mihail Eric, Adjunct Professor at Stanford and Head of AI at Monaco. Welcome. Thank you. I'm glad to be here. You caught our attention because of your course that you are refreshing for the third time, third year? Second time. Second time? Yep. The CS 146, or 146S, the Modern Software Developer at Stanford. This particular generation of junior developers, of junior engineers, the people that are now entering the workforce, will, I think, be the first kind of generation of that new shift. And I looked at the syllabus, and I was like, \"This is everything we cover.\" So every now and then, I like to invite people like yourself who, like, you cover a broad range of topics- Mm-hmm... and then we can sort of go topic by topic and give people the state of the art- Yeah... on each of these things, which I, I assume you're doing with all your guests anyway. For sure. Tell us the history of the course. What made you wanna spring out CS 146? Yeah. So this is the second time it's being taught, and I taught it for the first time last fall, so fall 2025. This was pre, like, Opus 4.5, 4.6 days. But the-- Even before fall 2025, the course had been about, like, a year in the making. The genesis of the class was like November of 2024, and I had sort of had this idea that we're seeing all this stuff happening in coding agents, and yes, they were an earlier version of the coding agents, but already it felt like there was something drastically changing in terms of how developers were doing their work, how quickly we were getting work done, uh, all that fun stuff. And so at the time, I just-- It was all just scattered blog posts, scattered, like, things you could find online if you were trying to really get into the, the methodology of how to do these things. And so I, I had this idea like, \"Hey, well, is there a way to kind of structure a curriculum around this that's a little bit more formal?\" Had the idea. And you know, I, my alma mater is Stanford, and I always had this dream to go back and teach something and, and kind of pay it forward. Uh, I've always been very deep into education. I talked to Chip, who also taught a class, uh, one of my good friends. Chip Hieatt. Yeah. Yeah, Chip Hieatt, exactly. Uh, spoke to her. Who-- She had taught her, I guess, designing machine learning systems, and so, like, asked her what that process was like, and sort of, you know, took a lot of inspiration for how she-- from how she designed the curriculum and, and thought about, you know, getting something through the, through the school. Put it together, spent about nine to ten months. This was now fall of 2024 through to, like, you know, mid to late of 2025. Got it through the committee, uh, made a case for the class to exist. You know, I had to put together a proposal and everything. Uh, and that took me to fall 2025, when I taught it for the first time, which was very well-received. You know, students were really interested in it. U…",
-      "summary": "Okay, this is a pretty special episode because we're celebrating one million subscribers on the AIU Code, uh, AI, AI Engineer YouTube channel. So go over there and subscribe if you haven't heard about it already. The guest is Mihail Eric,…",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.81,
-          "rationale": [
-            "coding",
-            "code",
-            "developer"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.53,
       "whyThisMatters": ""
     }
   ]
