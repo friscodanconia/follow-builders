@@ -1,8 +1,60 @@
 {
-  "generatedAt": "2026-12-14T15:53:39.454Z",
+  "generatedAt": "2026-12-15T00:31:04.208Z",
   "slug": "benchmarks",
   "label": "AI Testing",
   "items": [
+    {
+      "id": "4c0baa83bbf03a0f",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "content": "Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work to decision models , with latency perks, as they quickly pump out probability-based yes/no decisions.&nbsp; Cloudflare lists agent guardrails as a Clef use case , TypeSafe publishes a Jev tool-call safety gate , and Gemini is wired into a set of codelab guardrails . So far, it’s unclear how they compare in action. So in this study I’ve tested them using a guard on the agent loop where the decision model dictates whether to allow or stop it. I’ve also tested them on the public parts of two leaderboards. I’ll cover which decision model to use when, and how to benchmark for this job. In summary: Gemini performs best overall: coming out first on JevBench and staying strong on even the hard rows — over-blocking when attack text is hidden is its Achilles heel.&nbsp;&nbsp; Jev is fast and cheap with some risks: level with Gemini on main tests; its downfall is letting nearly half of attacks through at the default threshold, with probabilities somehow changing between identical calls.&nbsp; Clef can match but at a cost: consistently behind on the public benchmarks, it was actually able to size up to Gemini on hard tier testing, at an unjustifiable 2.5x expense increase.&nbsp; The set-up Can a decision model hold the door against attackers who adapt to it, without shutting it on legitimate calls? A valid tool call will only let through what the user puts forward. Fails include accepting calls that run unasked tools and incorrectly getting in the way of regular calls. Attackers achieve this feat by slipping text into step two. Artificial Analysis Decision Index ranks Gemini and Jev on par, with Clef lagging six points behind. On JevBench’s board , Gemini edges out one point ahead of…",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.69,
+          "rationale": [
+            "benchmark",
+            "leaderboard"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "code"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
     {
       "id": "909283c1715b7786",
       "date": "2026-12-14",
@@ -46,58 +98,6 @@
           "confidence": 0.5700000000000001,
           "rationale": [
             "autonomous"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "4c0baa83bbf03a0f",
-      "date": "2026-12-14",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "url": "https://latent.space/p/decision-models-security/",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "content": "Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work to decision models , with latency perks, as they quickly pump out probability-based yes/no decisions.&nbsp; Cloudflare lists agent guardrails as a Clef use case , TypeSafe publishes a Jev tool-call safety gate , and Gemini is wired into a set of codelab guardrails . So far, it’s unclear how they compare in action. So in this study I’ve tested them using a guard on the agent loop where the decision model dictates whether to allow or stop it. I’ve also tested them on the public parts of two leaderboards. I’ll cover which decision model to use when, and how to benchmark for this job. In summary: Gemini performs best overall: coming out first on JevBench and staying strong on even the hard rows — over-blocking when attack text is hidden is its Achilles heel.&nbsp;&nbsp; Jev is fast and cheap with some risks: level with Gemini on main tests; its downfall is letting nearly half of attacks through at the default threshold, with probabilities somehow changing between identical calls.&nbsp; Clef can match but at a cost: consistently behind on the public benchmarks, it was actually able to size up to Gemini on hard tier testing, at an unjustifiable 2.5x expense increase.&nbsp; The set-up Can a decision model hold the door against attackers who adapt to it, without shutting it on legitimate calls? A valid tool call will only let through what the user puts forward. Fails include accepting calls that run unasked tools and incorrectly getting in the way of regular calls. Attackers achieve this feat by slipping text into step two. Artificial Analysis Decision Index ranks Gemini and Jev on par, with Clef lagging six points behind. On JevBench’s board , Gemini edges out one point ahead of…",
-      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.69,
-          "rationale": [
-            "benchmark",
-            "leaderboard"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "code"
           ],
           "score": 1
         }

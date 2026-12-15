@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T15:53:39.454Z",
+  "generatedAt": "2026-12-15T00:31:04.208Z",
   "slug": "voice",
   "label": "Voice",
   "items": [
     {
       "id": "0e42a9b008f66cf2",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -45,13 +45,13 @@
       "section": "Builders",
       "importanceScore": 0.7,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.56,
       "whyThisMatters": ""
     },
     {
       "id": "c0650f0f611c39b0",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -87,8 +87,52 @@
       "whyThisMatters": ""
     },
     {
+      "id": "b9e791fe74a022f0",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "OpenAI News",
+      "sourceKey": "official:OpenAI News",
+      "builderOrOrg": "OpenAI",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "content": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "voice"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "gui"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.73,
+      "whyThisMatters": ""
+    },
+    {
       "id": "463d7ca4f27f59fd",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Google AI Blog",
@@ -119,6 +163,57 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.48,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "934eb56bb68b6925",
+      "date": "2026-12-15",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "Angels and AI",
+      "url": "https://www.chinatalk.media/p/angels-and-ai",
+      "publishedAt": "2026-12-10T11:02:42.000Z",
+      "content": "Iris Chen is a writer from Shanghai, currently based in New York. She works in editorial at Penguin Press. Her submission, &#8220;Angels and AI,&#8221; won one of 7 Grand Prizes at the ChinaTalk Essay Contest. We&#8217;re thrilled to share this beautiful essay on how the Confucian tradition helps us think differently about the new technologies we share our world with. Subscribe to Iris&#8217; Substack here for more of her work: Iris's substack By Iris Chen &#8220;When I hear modern people complain of being lonely then I know what has happened. They have lost the cosmos.&#8221; &#8212;D. H. Lawrence, Apocalypse 1. Here is Elon Musk, speaking at the Massachusetts Institute of Technology in 2014: &#8220;With artificial intelligence we are summoning the demon.&#8221; To write his techno-optimistic manifesto in 2023, Marc Andreessen lifted out a Biblical angel&#8217;s line: &#8220;I am here to bring the good news.&#8221; Sam Altman referred to GPT-5 more recently as &#8220;magic intelligence in the sky.&#8221; It is &#8220;God-like AI,&#8221; by venture capitalist (and current chair of the UK AI Foundation Model Taskforce) Ian Hogarth&#8217;s account; in his widely cited 2023 Financial Times essay , he called it &#8220;a force beyond our control or understanding.&#8221; Metaphors like these help us speak about what we do not yet really understand by describing what we believe it could be. Another set of metaphors, coming out of the Chinese Confucian tradition, show us just how closely &#8220;our&#8221; metaphors 1 &#8212; angels, demons, God, and so forth &#8212; adhere to a medieval cosmology that is not modern, not really American, and only vaguely concerned with the material world of objects and technologies. ChinaTalk is a reader-supported publication. To receive new posts and support our work, consider becoming a free or paid subscriber. But before we get there: whether they be Chinese or American, Confucian or Christian, metaphors are a poor way of understanding w…",
+      "summary": "&#8220;When we refer to AI as &#8216;divine,&#8217; we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.&#8220;",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "publication"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tts"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "gui"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.36,
       "whyThisMatters": ""
     },
     {
@@ -173,57 +268,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "934eb56bb68b6925",
-      "date": "2026-12-14",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "Angels and AI",
-      "url": "https://www.chinatalk.media/p/angels-and-ai",
-      "publishedAt": "2026-12-10T11:02:42.000Z",
-      "content": "Iris Chen is a writer from Shanghai, currently based in New York. She works in editorial at Penguin Press. Her submission, &#8220;Angels and AI,&#8221; won one of 7 Grand Prizes at the ChinaTalk Essay Contest. We&#8217;re thrilled to share this beautiful essay on how the Confucian tradition helps us think differently about the new technologies we share our world with. Subscribe to Iris&#8217; Substack here for more of her work: Iris's substack By Iris Chen &#8220;When I hear modern people complain of being lonely then I know what has happened. They have lost the cosmos.&#8221; &#8212;D. H. Lawrence, Apocalypse 1. Here is Elon Musk, speaking at the Massachusetts Institute of Technology in 2014: &#8220;With artificial intelligence we are summoning the demon.&#8221; To write his techno-optimistic manifesto in 2023, Marc Andreessen lifted out a Biblical angel&#8217;s line: &#8220;I am here to bring the good news.&#8221; Sam Altman referred to GPT-5 more recently as &#8220;magic intelligence in the sky.&#8221; It is &#8220;God-like AI,&#8221; by venture capitalist (and current chair of the UK AI Foundation Model Taskforce) Ian Hogarth&#8217;s account; in his widely cited 2023 Financial Times essay , he called it &#8220;a force beyond our control or understanding.&#8221; Metaphors like these help us speak about what we do not yet really understand by describing what we believe it could be. Another set of metaphors, coming out of the Chinese Confucian tradition, show us just how closely &#8220;our&#8221; metaphors 1 &#8212; angels, demons, God, and so forth &#8212; adhere to a medieval cosmology that is not modern, not really American, and only vaguely concerned with the material world of objects and technologies. ChinaTalk is a reader-supported publication. To receive new posts and support our work, consider becoming a free or paid subscriber. But before we get there: whether they be Chinese or American, Confucian or Christian, metaphors are a poor way of understanding w…",
-      "summary": "&#8220;When we refer to AI as &#8216;divine,&#8217; we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.&#8220;",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "publication"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tts"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "computer-use",
-          "label": "AI Using Computers",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "gui"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
       "whyThisMatters": ""
     },
     {
@@ -2199,52 +2243,6 @@
         "replies": 33
       },
       "topics": [
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "voice"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "e04dfa33a243c832",
-      "date": "2026-08-19",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:nikunj",
-      "builderOrOrg": "Nikunj Kothari",
-      "title": "the models have no moat (OpenAI, Anthropic, XAI) the IDEs have no moat (Cursor, Windsurf) the h…",
-      "url": "https://x.com/nikunj/status/2089486802356961364",
-      "publishedAt": "2026-08-17T22:57:29.000Z",
-      "content": "the models have no moat (OpenAI, Anthropic, XAI) the IDEs have no moat (Cursor, Windsurf) the harnesses have no moat (Cognition, Factory, LangChain) the app builders have no moat (Replit, Lovable, Bolt) the wrappers have no moat (Harvey, Abridge, OpenEvidence) the inference providers have no moat (Together, Fireworks, Groq) the voice layer has no moat (Sierra, Decagon, ElevenLabs) the data labeling companies have no moat (Scale, Surge, Mercor) the AI infrastructure has no moat (Baseten, Modal,…",
-      "summary": "the models have no moat (OpenAI, Anthropic, XAI) the IDEs have no moat (Cursor, Windsurf) the harnesses have no moat (Cognition, Factory, LangChain) the app builders have no moat (Replit, Lovable, Bolt) the wrappers hav…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 1483,
-        "retweets": 84,
-        "replies": 154
-      },
-      "topics": [
-        {
-          "slug": "inference",
-          "label": "Speed & Cost",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "inference"
-          ],
-          "score": 1
-        },
         {
           "slug": "voice",
           "label": "Voice",
