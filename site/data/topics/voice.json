@@ -1,8 +1,167 @@
 {
-  "generatedAt": "2026-12-16T00:31:00.844Z",
+  "generatedAt": "2026-12-16T11:50:20.878Z",
   "slug": "voice",
   "label": "Voice",
   "items": [
+    {
+      "id": "73db02431a6f05f7",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:joshwoodward",
+      "builderOrOrg": "Josh Woodward",
+      "title": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to…",
+      "url": "https://x.com/joshwoodward/status/2132967719947633087",
+      "publishedAt": "2026-12-15T22:35:07.000Z",
+      "content": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2. What’s new: - SOTA decision model - much faster (143 ms median) - better accuracy",
+      "summary": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificia…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 427,
+        "retweets": 15,
+        "replies": 22
+      },
+      "topics": [
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "audio"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "multimodal",
+          "label": "Images, Audio & Video",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "multimodal"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "imo"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.8,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "8acfeac80cf836bc",
+      "date": "2026-12-16",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "publishedAt": "2026-12-15T07:03:53.000Z",
+      "content": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage , interviewing Ari Weinstein . Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram . The model keeps watching while it acts. &nbsp; The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed. So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2 , at similar accuracy. A brief history of codex Computer Use: AI Twitter Recap Top Story: OpenAI Skydive launch, real-time voice-driven computer use What happened On Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature. Teaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream ( @gdb , @BorisMPower ) tagged \"Use your computer at the speed of thought\" . @kimmonismus noted the \"instant computer use\" rumors were confirmed. Official launch post ( @OpenAI , ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\" How to use it ( @OpenAI ): Update the desktop app and click the new icon bottom-left, next to your profile. It can start acting while you are still talking. You can switch between voice and text at any time. Codex integration ( @OpenAIDevs ):…",
+      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.69,
+          "rationale": [
+            "voice",
+            "audio"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.69,
+          "rationale": [
+            "computer use",
+            "desktop"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "934eb56bb68b6925",
+      "date": "2026-12-16",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "Angels and AI",
+      "url": "https://www.chinatalk.media/p/angels-and-ai",
+      "publishedAt": "2026-12-10T11:02:42.000Z",
+      "content": "Iris Chen is a writer from Shanghai, currently based in New York. She works in editorial at Penguin Press. Her submission, &#8220;Angels and AI,&#8221; won one of 7 Grand Prizes at the ChinaTalk Essay Contest. We&#8217;re thrilled to share this beautiful essay on how the Confucian tradition helps us think differently about the new technologies we share our world with. Subscribe to Iris&#8217; Substack here for more of her work: Iris's substack By Iris Chen &#8220;When I hear modern people complain of being lonely then I know what has happened. They have lost the cosmos.&#8221; &#8212;D. H. Lawrence, Apocalypse 1. Here is Elon Musk, speaking at the Massachusetts Institute of Technology in 2014: &#8220;With artificial intelligence we are summoning the demon.&#8221; To write his techno-optimistic manifesto in 2023, Marc Andreessen lifted out a Biblical angel&#8217;s line: &#8220;I am here to bring the good news.&#8221; Sam Altman referred to GPT-5 more recently as &#8220;magic intelligence in the sky.&#8221; It is &#8220;God-like AI,&#8221; by venture capitalist (and current chair of the UK AI Foundation Model Taskforce) Ian Hogarth&#8217;s account; in his widely cited 2023 Financial Times essay , he called it &#8220;a force beyond our control or understanding.&#8221; Metaphors like these help us speak about what we do not yet really understand by describing what we believe it could be. Another set of metaphors, coming out of the Chinese Confucian tradition, show us just how closely &#8220;our&#8221; metaphors 1 &#8212; angels, demons, God, and so forth &#8212; adhere to a medieval cosmology that is not modern, not really American, and only vaguely concerned with the material world of objects and technologies. ChinaTalk is a reader-supported publication. To receive new posts and support our work, consider becoming a free or paid subscriber. But before we get there: whether they be Chinese or American, Confucian or Christian, metaphors are a poor way of understanding w…",
+      "summary": "&#8220;When we refer to AI as &#8216;divine,&#8217; we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.&#8220;",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "publication"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tts"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "gui"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.36,
+      "whyThisMatters": ""
+    },
     {
       "id": "aec4e4219e84450d",
       "date": "2026-12-16",
@@ -139,110 +298,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "8acfeac80cf836bc",
-      "date": "2026-12-16",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "publishedAt": "2026-12-15T07:03:53.000Z",
-      "content": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage , interviewing Ari Weinstein . Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram . The model keeps watching while it acts. &nbsp; The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed. So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2 , at similar accuracy. A brief history of codex Computer Use: AI Twitter Recap Top Story: OpenAI Skydive launch, real-time voice-driven computer use What happened On Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature. Teaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream ( @gdb , @BorisMPower ) tagged \"Use your computer at the speed of thought\" . @kimmonismus noted the \"instant computer use\" rumors were confirmed. Official launch post ( @OpenAI , ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\" How to use it ( @OpenAI ): Update the desktop app and click the new icon bottom-left, next to your profile. It can start acting while you are still talking. You can switch between voice and text at any time. Codex integration ( @OpenAIDevs ):…",
-      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.69,
-          "rationale": [
-            "voice",
-            "audio"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "computer-use",
-          "label": "AI Using Computers",
-          "confidence": 0.69,
-          "rationale": [
-            "computer use",
-            "desktop"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "934eb56bb68b6925",
-      "date": "2026-12-16",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "Angels and AI",
-      "url": "https://www.chinatalk.media/p/angels-and-ai",
-      "publishedAt": "2026-12-10T11:02:42.000Z",
-      "content": "Iris Chen is a writer from Shanghai, currently based in New York. She works in editorial at Penguin Press. Her submission, &#8220;Angels and AI,&#8221; won one of 7 Grand Prizes at the ChinaTalk Essay Contest. We&#8217;re thrilled to share this beautiful essay on how the Confucian tradition helps us think differently about the new technologies we share our world with. Subscribe to Iris&#8217; Substack here for more of her work: Iris's substack By Iris Chen &#8220;When I hear modern people complain of being lonely then I know what has happened. They have lost the cosmos.&#8221; &#8212;D. H. Lawrence, Apocalypse 1. Here is Elon Musk, speaking at the Massachusetts Institute of Technology in 2014: &#8220;With artificial intelligence we are summoning the demon.&#8221; To write his techno-optimistic manifesto in 2023, Marc Andreessen lifted out a Biblical angel&#8217;s line: &#8220;I am here to bring the good news.&#8221; Sam Altman referred to GPT-5 more recently as &#8220;magic intelligence in the sky.&#8221; It is &#8220;God-like AI,&#8221; by venture capitalist (and current chair of the UK AI Foundation Model Taskforce) Ian Hogarth&#8217;s account; in his widely cited 2023 Financial Times essay , he called it &#8220;a force beyond our control or understanding.&#8221; Metaphors like these help us speak about what we do not yet really understand by describing what we believe it could be. Another set of metaphors, coming out of the Chinese Confucian tradition, show us just how closely &#8220;our&#8221; metaphors 1 &#8212; angels, demons, God, and so forth &#8212; adhere to a medieval cosmology that is not modern, not really American, and only vaguely concerned with the material world of objects and technologies. ChinaTalk is a reader-supported publication. To receive new posts and support our work, consider becoming a free or paid subscriber. But before we get there: whether they be Chinese or American, Confucian or Christian, metaphors are a poor way of understanding w…",
-      "summary": "&#8220;When we refer to AI as &#8216;divine,&#8217; we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.&#8220;",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "publication"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tts"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "computer-use",
-          "label": "AI Using Computers",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "gui"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
       "whyThisMatters": ""
     },
     {
@@ -2210,61 +2265,6 @@
         "replies": 12
       },
       "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "code"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "voice"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "06bfcdc2db47e3bd",
-      "date": "2026-09-05",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:nikunj",
-      "builderOrOrg": "Nikunj Kothari",
-      "title": "A little behind the scenes of how I made this - it was mostly autonomous, with me spending <20…",
-      "url": "https://x.com/nikunj/status/2095640247392759871",
-      "publishedAt": "2026-09-03T22:29:04.000Z",
-      "content": "A little behind the scenes of how I made this - it was mostly autonomous, with me spending <20 minutes of active time: 1) On my drive this morning, I voice memo-ed to Claude this idea and asked it to generate a spec (image 1). I made some visual changes, but the spec was pretty good in one shot. 2) I gave that spec Codex /goal with 5.6 Sol High and two API keys (reactor and gemini - and yes I rotated them) 3) It mostly ran autonomously for a few hours and created a pretty good first draft (imag…",
-      "summary": "A little behind the scenes of how I made this - it was mostly autonomous, with me spending <20 minutes of active time: 1) On my drive this morning, I voice memo-ed to Claude this idea and asked it to generate a spec (im…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 4,
-        "retweets": 0,
-        "replies": 0
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "autonomous"
-          ],
-          "score": 1
-        },
         {
           "slug": "coding",
           "label": "Coding",

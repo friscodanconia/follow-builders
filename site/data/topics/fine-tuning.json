@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-16T00:31:00.844Z",
+  "generatedAt": "2026-12-16T11:50:20.878Z",
   "slug": "fine-tuning",
   "label": "Custom AI",
   "items": [
     {
-      "id": "69c719ab21eb1b0d",
+      "id": "543fdc0170633cd0",
       "date": "2026-12-16",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
-      "sourceKey": "x:mattturck",
-      "builderOrOrg": "Matt Turck",
-      "title": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every sin…",
-      "url": "https://x.com/mattturck/status/2132569245603045706",
-      "publishedAt": "2026-12-14T20:11:44.000Z",
-      "content": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capital could just abuse unknowing labor <sigh>",
-      "summary": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capit…",
+      "sourceKey": "x:amasad",
+      "builderOrOrg": "Amjad Masad",
+      "title": "The number one question I get since starting Replit: Is Replit built with Replit? It's even mor…",
+      "url": "https://x.com/amasad/status/2132897122131612024",
+      "publishedAt": "2026-12-15T17:54:35.000Z",
+      "content": "The number one question I get since starting Replit: Is Replit built with Replit? It's even more radical now: Nearly all work at Replit is done in Replit. Mega-bootstrapping. https://t.co/uvtJPgl7ct",
+      "summary": "The number one question I get since starting Replit: Is Replit built with Replit? It's even more radical now: Nearly all work at Replit is done in Replit. Mega-bootstrapping. https://t.co/uvtJPgl7ct",
       "regionTags": [],
       "metrics": {
-        "likes": 37,
-        "retweets": 0,
-        "replies": 15
+        "likes": 314,
+        "retweets": 23,
+        "replies": 64
       },
       "topics": [
         {
@@ -34,43 +34,47 @@
         }
       ],
       "section": "Builders",
-      "importanceScore": 0.67,
-      "noveltyScore": 0.3,
+      "importanceScore": 0.7,
+      "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.54,
+      "digestScore": 0.8,
       "whyThisMatters": ""
     },
     {
-      "id": "7f7ed408992d7ea6",
+      "id": "ac08d378b027fb20",
       "date": "2026-12-16",
-      "sourceType": "podcast",
+      "sourceType": "x",
       "sourceGroup": "mirrored",
-      "sourceName": "Unsupervised Learning",
-      "sourceKey": "podcast:Unsupervised Learning",
-      "builderOrOrg": "Unsupervised Learning",
-      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
-      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
-      "publishedAt": "2026-12-14T13:55:09.000Z",
-      "content": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actually a core premise that he had there, which is that we had exhausted the entire public Internet, and there was only one Internet, and there wasn't more to get. I just don't think that's true. Speaker 2 | 00:26 - 00:41 It's not every day that a friend of the pod becomes a unicorn, so we had to celebrate. Ari from Datalogy came on to talk everything data. This was fascinating. Ari's always my go to person for data related questions, and we hit on it all. We talked about synthetic data, where it works, where it doesn't. Speaker 2 | 00:41 - 01:01 We talked about what makes a good RL environment and some of the lower quality versions that you've seen out there. We talked about when it makes sense for companies to train their own models and how ARI's thought about building Datalogy as a business, as well as a bunch of other tips and tricks that folks use to get the most out of data for their models. Just fascinating to get to talk about all this stuff with Ari. He's always a blast to speak with. Without further ado, here he is. Speaker 2 | 01:04 - 01:11 Ari, fun to fun to get to do a solo one with you. We've we've we've gotten Rob out of the picture so we can have a real conversation here, which I'm excited about. Speaker 1 | 01:11 - 01:17 Yeah. We finally kicked Rob out, and and now we can talk about about the real stuff. I'm joking, of course, but really excited to be here. Speaker 2 | 01:17 - 01:21 Now that you're officially a unicorn founder, we really have no need for a for a third a third person. Speaker 1 | 01:22 - 01:26 Well, he won't say that so loudly, so Rod doesn't get it... Rod doesn't get offended. Speaker 2 | 01:26 - 01:37 Yeah. Yeah. A huge a huge congratulations, though. And very excited to get to to to do a solo episode with you on the, on the heels of this news, and also with you being in Sydney. So I appreciate you taking the time. Speaker 2 | 01:37 - 01:59 Lord knows, Lord knows what hour it is over there, but, excited that we can make time zones work here. And I figured we'd use the episode today. One, you know, I think our listeners have gotten bits and pieces of the etiology story, but wanted to make sure they had a a fuller picture. And then two figured, you know, success of the company and and your expertise was just a great window to talk about what's happening in the data world more broadly. And so maybe I'll start just at the highest level there. Speaker 2 | 02:00 - 02:12 Talk a little bit about the evolution in how folks have thought about what data should go to make models better since, you know, we can we, I mean, we can start wherever, but maybe we'll start, you know, GPT-three, ChatGPT era, you know, through now. Speaker 1 | 02:12 - 02:23 Yeah. I'll actually start a little bit before ChatGPT and before the kinda LLM era. Right? So so for a lot of the twenty tens, what I would kinda consider to be the supervised learning era of machine learning. Right? Speaker 1 | 02:23 - 02:42 The process of acquiring a dataset was basically going and using Mechanical Turk of some sort. So you'd go and you build a bunch of images. You'd go and have a bunch of people label them through MTurk. That's how, for example, ImageNet was created, by Fei Fei Li and and Andre Karpathy and and Justin Johnson and others. You were always extremely limited in the quantity of data that you could actually build a model on. Speaker 1 | 02:42 - 03:15 And that's why we used to see that models would be trained by doing, you know, hundreds of repetitions on the entire dataset over and over again, because you were always in this very data scarce regime. And all the focus was, okay, what…",
-      "summary": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's…",
+      "sourceName": "X",
+      "sourceKey": "x:levie",
+      "builderOrOrg": "Aaron Levie",
+      "title": "Key point here. Literally almost everything we’re seeing with AI right now is still about agent…",
+      "url": "https://x.com/levie/status/2133084083085312409",
+      "publishedAt": "2026-12-16T06:17:30.000Z",
+      "content": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies. Things will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms…",
+      "summary": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns…",
       "regionTags": [],
-      "metrics": {},
+      "metrics": {
+        "likes": 11,
+        "retweets": 0,
+        "replies": 5
+      },
       "topics": [
         {
-          "slug": "research",
-          "label": "Research",
+          "slug": "agents",
+          "label": "AI Assistants",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "dataset"
+            "agent"
           ],
           "score": 1
         },
         {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
+          "slug": "tool-use",
+          "label": "AI Using Tools",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "image"
+            "tools"
           ],
           "score": 1
         },
@@ -84,11 +88,48 @@
           "score": 1
         }
       ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.52,
-      "noveltyScore": 0.3,
+      "section": "Builders",
+      "importanceScore": 0.73,
+      "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.44,
+      "digestScore": 0.82,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "bf6dd185224d796b",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:nikunj",
+      "builderOrOrg": "Nikunj Kothari",
+      "title": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inb…",
+      "url": "https://x.com/nikunj/status/2133047400021565891",
+      "publishedAt": "2026-12-16T03:51:44.000Z",
+      "content": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. But what’s the joy of simply being a hit job for a megaphone? Too many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!",
+      "summary": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. But what’s the joy of simply being a hit job for a megaphone? Too many playing short term games especi…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 38,
+        "retweets": 0,
+        "replies": 5
+      },
+      "topics": [
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.68,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.79,
       "whyThisMatters": ""
     },
     {
@@ -231,9 +272,9 @@
       ],
       "section": "Podcasts & Newsletters",
       "importanceScore": 0.4,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.61,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.36,
       "whyThisMatters": ""
     },
     {
@@ -327,6 +368,94 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.42,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "69c719ab21eb1b0d",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:mattturck",
+      "builderOrOrg": "Matt Turck",
+      "title": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every sin…",
+      "url": "https://x.com/mattturck/status/2132569245603045706",
+      "publishedAt": "2026-12-14T20:11:44.000Z",
+      "content": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capital could just abuse unknowing labor <sigh>",
+      "summary": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capit…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 37,
+        "retweets": 0,
+        "replies": 15
+      },
+      "topics": [
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.67,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.54,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "7f7ed408992d7ea6",
+      "date": "2026-12-16",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Unsupervised Learning",
+      "sourceKey": "podcast:Unsupervised Learning",
+      "builderOrOrg": "Unsupervised Learning",
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "publishedAt": "2026-12-14T13:55:09.000Z",
+      "content": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actually a core premise that he had there, which is that we had exhausted the entire public Internet, and there was only one Internet, and there wasn't more to get. I just don't think that's true. Speaker 2 | 00:26 - 00:41 It's not every day that a friend of the pod becomes a unicorn, so we had to celebrate. Ari from Datalogy came on to talk everything data. This was fascinating. Ari's always my go to person for data related questions, and we hit on it all. We talked about synthetic data, where it works, where it doesn't. Speaker 2 | 00:41 - 01:01 We talked about what makes a good RL environment and some of the lower quality versions that you've seen out there. We talked about when it makes sense for companies to train their own models and how ARI's thought about building Datalogy as a business, as well as a bunch of other tips and tricks that folks use to get the most out of data for their models. Just fascinating to get to talk about all this stuff with Ari. He's always a blast to speak with. Without further ado, here he is. Speaker 2 | 01:04 - 01:11 Ari, fun to fun to get to do a solo one with you. We've we've we've gotten Rob out of the picture so we can have a real conversation here, which I'm excited about. Speaker 1 | 01:11 - 01:17 Yeah. We finally kicked Rob out, and and now we can talk about about the real stuff. I'm joking, of course, but really excited to be here. Speaker 2 | 01:17 - 01:21 Now that you're officially a unicorn founder, we really have no need for a for a third a third person. Speaker 1 | 01:22 - 01:26 Well, he won't say that so loudly, so Rod doesn't get it... Rod doesn't get offended. Speaker 2 | 01:26 - 01:37 Yeah. Yeah. A huge a huge congratulations, though. And very excited to get to to to do a solo episode with you on the, on the heels of this news, and also with you being in Sydney. So I appreciate you taking the time. Speaker 2 | 01:37 - 01:59 Lord knows, Lord knows what hour it is over there, but, excited that we can make time zones work here. And I figured we'd use the episode today. One, you know, I think our listeners have gotten bits and pieces of the etiology story, but wanted to make sure they had a a fuller picture. And then two figured, you know, success of the company and and your expertise was just a great window to talk about what's happening in the data world more broadly. And so maybe I'll start just at the highest level there. Speaker 2 | 02:00 - 02:12 Talk a little bit about the evolution in how folks have thought about what data should go to make models better since, you know, we can we, I mean, we can start wherever, but maybe we'll start, you know, GPT-three, ChatGPT era, you know, through now. Speaker 1 | 02:12 - 02:23 Yeah. I'll actually start a little bit before ChatGPT and before the kinda LLM era. Right? So so for a lot of the twenty tens, what I would kinda consider to be the supervised learning era of machine learning. Right? Speaker 1 | 02:23 - 02:42 The process of acquiring a dataset was basically going and using Mechanical Turk of some sort. So you'd go and you build a bunch of images. You'd go and have a bunch of people label them through MTurk. That's how, for example, ImageNet was created, by Fei Fei Li and and Andre Karpathy and and Justin Johnson and others. You were always extremely limited in the quantity of data that you could actually build a model on. Speaker 1 | 02:42 - 03:15 And that's why we used to see that models would be trained by doing, you know, hundreds of repetitions on the entire dataset over and over again, because you were always in this very data scarce regime. And all the focus was, okay, what…",
+      "summary": "Speaker 1 | 00:00 - 00:22 I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "dataset"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "multimodal",
+          "label": "Images, Audio & Video",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "image"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.52,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.44,
       "whyThisMatters": ""
     },
     {
@@ -2115,126 +2244,6 @@
           ],
           "score": 1
         },
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "video"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "510a6698c884f6f6",
-      "date": "2026-11-12",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:joshwoodward",
-      "builderOrOrg": "Josh Woodward",
-      "title": "Right now, Gemini 4 Carbon is in the @GeminiApp for Ultra subscribers worldwide https://t.co/Sl…",
-      "url": "https://x.com/joshwoodward/status/2120186249281778135",
-      "publishedAt": "2026-11-10T16:06:07.000Z",
-      "content": "Right now, Gemini 4 Carbon is in the @GeminiApp for Ultra subscribers worldwide https://t.co/Sl0Jujhqu7",
-      "summary": "Right now, Gemini 4 Carbon is in the @GeminiApp for Ultra subscribers worldwide https://t.co/Sl0Jujhqu7",
-      "regionTags": [],
-      "metrics": {
-        "likes": 689,
-        "retweets": 30,
-        "replies": 107
-      },
-      "topics": [
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "b6f731c6c52e48da",
-      "date": "2026-11-12",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:ryolu_",
-      "builderOrOrg": "Ryo Lu",
-      "title": "we build software not just to optimize, complete tasks or impose our own constraints – but to b…",
-      "url": "https://x.com/ryolu_/status/2120380317429350654",
-      "publishedAt": "2026-11-11T04:57:17.000Z",
-      "content": "we build software not just to optimize, complete tasks or impose our own constraints – but to build a world where we let people in, aspire to things they couldn’t do before, to create, and find ourselves – just like filmmakers and musicians a great read: https://t.co/XXDYY4eYdP",
-      "summary": "we build software not just to optimize, complete tasks or impose our own constraints – but to build a world where we let people in, aspire to things they couldn’t do before, to create, and find ourselves – just like fil…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 91,
-        "retweets": 6,
-        "replies": 7
-      },
-      "topics": [
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "e7eb0aa6722b1252",
-      "date": "2026-11-12",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:claudeai",
-      "builderOrOrg": "Claude",
-      "title": "Claude Data (formerly Dashboards) is now generally available on paid plans. Along with dashboar…",
-      "url": "https://x.com/claudeai/status/2120206372478566799",
-      "publishedAt": "2026-11-10T17:26:05.000Z",
-      "content": "Claude Data (formerly Dashboards) is now generally available on paid plans. Along with dashboards, Claude can draft data stories and narrated videos from your metrics, for you to review before sharing. Certified queries and live sharing are in beta. https://t.co/f5p3yZ2N9X",
-      "summary": "Claude Data (formerly Dashboards) is now generally available on paid plans. Along with dashboards, Claude can draft data stories and narrated videos from your metrics, for you to review before sharing. Certified queries…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 1683,
-        "retweets": 47,
-        "replies": 18
-      },
-      "topics": [
         {
           "slug": "multimodal",
           "label": "Images, Audio & Video",
