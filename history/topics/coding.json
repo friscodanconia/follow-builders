@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T20:28:17.040Z",
+  "generatedAt": "2026-12-16T00:31:00.844Z",
   "slug": "coding",
   "label": "Coding",
   "items": [
     {
       "id": "a47838db40241ecf",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "OpenAI News",
@@ -40,7 +40,7 @@
     },
     {
       "id": "e52f6d0c2eb2292c",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "OpenAI News",
@@ -75,7 +75,7 @@
     },
     {
       "id": "ae0aa796b4d3d5e3",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sourceType": "blog",
       "sourceGroup": "official",
       "sourceName": "Anthropic Newsroom",
@@ -110,7 +110,7 @@
     },
     {
       "id": "591b7ec063ca8361",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Microsoft Research Blog",
@@ -158,13 +158,69 @@
       "section": "Official Sources",
       "importanceScore": 0.72,
       "noveltyScore": 0.3,
-      "previouslySelected": false,
+      "previouslySelected": true,
       "digestScore": 0.57,
       "whyThisMatters": ""
     },
     {
+      "id": "e3f1aa7b9e323c8a",
+      "date": "2026-12-16",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest ’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira . Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters…",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.81,
+          "rationale": [
+            "coding",
+            "swe-bench",
+            "terminal-bench"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.81,
+          "rationale": [
+            "benchmark",
+            "swe-bench",
+            "eval"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.69,
+          "rationale": [
+            "post-training",
+            "rl"
+          ],
+          "score": 2
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.61,
+      "whyThisMatters": ""
+    },
+    {
       "id": "0c5abec735e3a58d",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "Latent Space Newsletter",
@@ -215,7 +271,7 @@
     },
     {
       "id": "d132d8340b79a362",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "Latent Space Newsletter",
@@ -268,7 +324,7 @@
     },
     {
       "id": "e34c368a1c7b085f",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "Latent Space Newsletter",
@@ -308,6 +364,57 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "da9ac7bf4a2aac06",
+      "date": "2026-12-16",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "Why are more of China’s sharpest teens choosing the PLA?",
+      "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens",
+      "publishedAt": "2026-12-11T11:47:28.000Z",
+      "content": "Tom is currently studying Mandarin in Taipei. He was previously a Fulbright Scholar in Taiwan and a Hertog War Studies Fellow, where his interests in Taiwan, technology, and civil-military affairs emerged. He received his B.A. from Amherst College in math and polysci. His submission, &#8220;Why are more of China&#8217;s smartest teenagers choosing the PLA?&#8221; won one of 8 Editors&#8217; Choice Awards for the ChinaTalk Essay Contest. This year, China&#8217;s Ministry of National Defense reported record-high Gaokao scores among high school admits to top military universities and police academies: these students scored in the top 6% in their respective provinces. Total military academy enrollment in 2026 has also reached an all-time high of 17,500 students (a 35% increase over 2019), despite competitive admission rates. Given that higher military enrollment coincided with 2020&#8217;s spike in youth unemployment, many assume that a weak economy led to greater PLA participation. Indeed, some students have reported turning down China&#8217;s most prestigious universities&#8212;Tsinghua and Peking&#8212;in favor of any university that offers prospects for stable government jobs. One high school graduate from Henan, who chose to attend the newly established Fuyao University , received criticism for &#8220;wasting&#8221; his high Gaokao score, but the self-described &#8220;young gambler&#8221; says he is willing to risk an educational alternative to increase his post-grad employment prospects. But to what degree have students&#8212;particularly China&#8217;s top students&#8212;become more willing to overlook traditional university prestige in favor of job security? This piece specifically analyzes the behavior of China&#8217;s &#8220;smartest teenagers&#8221; (those with the highest Gaokao scores), by coordinating student testimony with quantitative admissions data for students enrolling in the National University of Defense Technology (NUDT), widely considered China&#…",
+      "summary": "Essay contest winner!",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "repo"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "security"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.48,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.42,
       "whyThisMatters": ""
     },
     {
@@ -360,57 +467,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "da9ac7bf4a2aac06",
-      "date": "2026-12-15",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "Why are more of China’s sharpest teens choosing the PLA?",
-      "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens",
-      "publishedAt": "2026-12-11T11:47:28.000Z",
-      "content": "Tom is currently studying Mandarin in Taipei. He was previously a Fulbright Scholar in Taiwan and a Hertog War Studies Fellow, where his interests in Taiwan, technology, and civil-military affairs emerged. He received his B.A. from Amherst College in math and polysci. His submission, &#8220;Why are more of China&#8217;s smartest teenagers choosing the PLA?&#8221; won one of 8 Editors&#8217; Choice Awards for the ChinaTalk Essay Contest. This year, China&#8217;s Ministry of National Defense reported record-high Gaokao scores among high school admits to top military universities and police academies: these students scored in the top 6% in their respective provinces. Total military academy enrollment in 2026 has also reached an all-time high of 17,500 students (a 35% increase over 2019), despite competitive admission rates. Given that higher military enrollment coincided with 2020&#8217;s spike in youth unemployment, many assume that a weak economy led to greater PLA participation. Indeed, some students have reported turning down China&#8217;s most prestigious universities&#8212;Tsinghua and Peking&#8212;in favor of any university that offers prospects for stable government jobs. One high school graduate from Henan, who chose to attend the newly established Fuyao University , received criticism for &#8220;wasting&#8221; his high Gaokao score, but the self-described &#8220;young gambler&#8221; says he is willing to risk an educational alternative to increase his post-grad employment prospects. But to what degree have students&#8212;particularly China&#8217;s top students&#8212;become more willing to overlook traditional university prestige in favor of job security? This piece specifically analyzes the behavior of China&#8217;s &#8220;smartest teenagers&#8221; (those with the highest Gaokao scores), by coordinating student testimony with quantitative admissions data for students enrolling in the National University of Defense Technology (NUDT), widely considered China&#…",
-      "summary": "Essay contest winner!",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "repo"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "security"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.48,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.42,
       "whyThisMatters": ""
     },
     {
@@ -2299,60 +2355,6 @@
           "confidence": 0.5700000000000001,
           "rationale": [
             "serving"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "511d6bf3154d09aa",
-      "date": "2026-11-18",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "Piggybacking to the Frontier",
-      "url": "https://www.chinatalk.media/p/the-us-is-selling-rl-environments",
-      "publishedAt": "2026-11-11T11:07:30.000Z",
-      "content": "American data companies like Mercor, Surge AI, AfterQuery, and Turing are selling roughly half a billion dollars worth of data to Chinese AI labs. A chunk of that data comes in the form of reinforcement learning (RL) environments, which labs use to post-train their models to make them excel at specific domains like coding, cyber, finance, law, and bio. Post-training, and especially RL, is one of the most important indicators of the final performance of a model. Whenever a new model within a single generation drops, the advances from the previous release are entirely due to post-training. The difference between Opus 5 to Opus 5.5, or from GPT 5.5 to GPT 5.6, is not due to a new pre-training run. Since they have the same base model, the capability gains come from researchers teaching the model to get better at specific domains. The phenomenon of American companies arming Chinese labs with the data that enables this RL should set off alarms for policymakers and those invested in the U.S.-China AI race: American companies are helping Chinese labs develop better models, and we were able to find at least nine who do so. But the business relationships between data vendors and Chinese labs are more complicated than that single hawkish line, and today, we&#8217;re diving into what&#8217;s going on. We&#8217;ll cover: What it means to sell an RL environment and how it differs from distillation The current ecosystem of China-tied data vendors To what extent American companies are selling RL environments to China Whether this is a problem that needs fixing What RL Does and Doesn&#8217;t Look Like Example RL Flows RL environments are essentially simulated worlds in which a model can train to improve its performance at specific tasks or environments. As an example, a model developer may want their model to get better at creating PowerPoint slides with pleasant aesthetics and clear text. To achieve that capability, the model developer may go to a data vendor and ask them to make…",
-      "summary": "The Data Industry is a Complete Mess",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.9299999999999999,
-          "rationale": [
-            "post-training",
-            "rl",
-            "reinforcement learning"
-          ],
-          "score": 4
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "coding",
-            "developer"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
           ],
           "score": 1
         }

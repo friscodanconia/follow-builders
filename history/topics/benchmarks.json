@@ -1,8 +1,64 @@
 {
-  "generatedAt": "2026-12-15T20:28:17.040Z",
+  "generatedAt": "2026-12-16T00:31:00.844Z",
   "slug": "benchmarks",
   "label": "AI Testing",
   "items": [
+    {
+      "id": "e3f1aa7b9e323c8a",
+      "date": "2026-12-16",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest ’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira . Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters…",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.81,
+          "rationale": [
+            "coding",
+            "swe-bench",
+            "terminal-bench"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.81,
+          "rationale": [
+            "benchmark",
+            "swe-bench",
+            "eval"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.69,
+          "rationale": [
+            "post-training",
+            "rl"
+          ],
+          "score": 2
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.61,
+      "whyThisMatters": ""
+    },
     {
       "id": "4c0baa83bbf03a0f",
       "date": "2026-12-15",
@@ -2398,61 +2454,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.36,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "e22a94d703ee7395",
-      "date": "2026-10-21",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:nikunj",
-      "builderOrOrg": "Nikunj Kothari",
-      "title": "A few weeks ago, I was ranting about multiplayer AI experiences and that's when @ekuyda shared…",
-      "url": "https://x.com/nikunj/status/2112219327881761008",
-      "publishedAt": "2026-10-19T16:28:25.000Z",
-      "content": "A few weeks ago, I was ranting about multiplayer AI experiences and that's when @ekuyda shared an early preview of Wabi 2.0.. Truth be told, I was one of the early users of Wabi 1.0 and while the design was gorgeous, it frankly never \"stuck\" with me. But, in moments of downloading this edition, I was immediately hooked. It just gets the \"paradigm\" right imo. There are two types of personal agents today: 1) Singleplayer iMessage or Muse types - while useful it's hard to compartmentalize them whe…",
-      "summary": "A few weeks ago, I was ranting about multiplayer AI experiences and that's when @ekuyda shared an early preview of Wabi 2.0.. Truth be told, I was one of the early users of Wabi 1.0 and while the design was gorgeous, it…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 46,
-        "retweets": 6,
-        "replies": 7
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "imo"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.65,
       "whyThisMatters": ""
     }
   ]
