@@ -8,5 +8,8 @@
     "verify:feeds": "node scripts/validate-feeds.js",
     "build:structured": "node scripts/build-structured-history.js",
     "verify": "npm run verify:feeds && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "next": "^15.1.0"
   }
 }
