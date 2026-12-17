@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T12:35:01.546Z",
+  "generatedAt": "2026-12-17T00:31:08.789Z",
   "slug": "agents",
   "label": "AI Assistants",
   "items": [
     {
       "id": "ac08d378b027fb20",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -54,13 +54,13 @@
       "section": "Builders",
       "importanceScore": 0.73,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.58,
       "whyThisMatters": ""
     },
     {
       "id": "a57caa3c4aed1237",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "sourceType": "podcast",
       "sourceGroup": "mirrored",
       "sourceName": "Latent Space",
@@ -114,7 +114,7 @@
     },
     {
       "id": "c17d4d2c6ce19c60",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "OpenAI News",
@@ -158,8 +158,43 @@
       "whyThisMatters": ""
     },
     {
+      "id": "5719cf2fa9cbfa34",
+      "date": "2026-12-17",
+      "sourceType": "blog",
+      "sourceGroup": "official",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKey": "official:Anthropic Newsroom",
+      "builderOrOrg": "Anthropic",
+      "title": "Advancing the Model Hardware Standard with Arm \\ Anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "content": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.72,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.82,
+      "whyThisMatters": ""
+    },
+    {
       "id": "b8b0aed187bcd41c",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Google AI Blog",
@@ -203,7 +238,7 @@
     },
     {
       "id": "591b7ec063ca8361",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Microsoft Research Blog",
@@ -257,7 +292,7 @@
     },
     {
       "id": "8acfeac80cf836bc",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "Latent Space Newsletter",
@@ -2227,52 +2262,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "ec5af6b18715664b",
-      "date": "2026-11-18",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:danshipper",
-      "builderOrOrg": "Dan Shipper",
-      "title": "musing: what if the best way to rank a feed in the AI age is proof of work. allow agents to rep…",
-      "url": "https://x.com/danshipper/status/2122541401804054826",
-      "publishedAt": "2026-11-17T04:04:39.000Z",
-      "content": "musing: what if the best way to rank a feed in the AI age is proof of work. allow agents to report how many tokens they’ve used based on a piece of content, and use that to rank it on a feed that humans and agents read https://t.co/HoJvzKELBP https://t.co/ZJe1gZMFbM",
-      "summary": "musing: what if the best way to rank a feed in the AI age is proof of work. allow agents to report how many tokens they’ve used based on a piece of content, and use that to rank it on a feed that humans and agents read…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 13,
-        "retweets": 0,
-        "replies": 14
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "repo"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.73,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.58,
       "whyThisMatters": ""
     }
   ]

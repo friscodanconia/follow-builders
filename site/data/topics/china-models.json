@@ -1,11 +1,65 @@
 {
-  "generatedAt": "2026-12-16T12:35:01.546Z",
+  "generatedAt": "2026-12-17T00:31:08.789Z",
   "slug": "china-models",
   "label": "Chinese AI",
   "items": [
     {
+      "id": "c479d0b8c3a428c5",
+      "date": "2026-12-17",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Together AI Blog",
+      "sourceKey": "official:Together AI Blog",
+      "builderOrOrg": "Together AI",
+      "title": "Multi-teacher on-policy distillation (MOPD)",
+      "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "content": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, for about $122 of GPU time.",
+      "summary": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, for about $122 of GPU time.",
+      "regionTags": [
+        "open-models"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.69,
+          "rationale": [
+            "post-training",
+            "distillation"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "policy"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "china-models",
+          "label": "Chinese AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "qwen"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Chinese Models",
+      "importanceScore": 0.73,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.82,
+      "whyThisMatters": ""
+    },
+    {
       "id": "d132d8340b79a362",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "Latent Space Newsletter",
@@ -2448,60 +2502,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.66,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "4a827c29aa24640e",
-      "date": "2026-05-31",
-      "sourceType": "blog",
-      "sourceGroup": "china",
-      "sourceName": "MiniMax News",
-      "sourceKey": "china:MiniMax News",
-      "builderOrOrg": "MiniMax",
-      "title": "MiniMax Hailuo 02, World-Class Quality, Record-Breaking Cost Efficiency - MiniMax News | MiniMax",
-      "url": "https://www.minimax.io/news/minimax-hailuo-02",
-      "publishedAt": null,
-      "content": "MiniMax Hailuo 02 launches with NCR architecture innovation. Native 1080p generation, SOTA instruction following, extreme physics mastery. 370M videos generated, ranked #2 globally on Artificial Analy",
-      "summary": "MiniMax Hailuo 02 launches with NCR architecture innovation. Native 1080p generation, SOTA instruction following, extreme physics mastery. 370M videos generated, ranked #2 globally on Artificial Analy",
-      "regionTags": [
-        "china-models"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "china-models",
-          "label": "Chinese AI",
-          "confidence": 0.81,
-          "rationale": [
-            "minimax",
-            "china-models"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "video"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Chinese Models",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.56,
       "whyThisMatters": ""
     }
   ]
