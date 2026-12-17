@@ -1,26 +1,63 @@
 {
-  "generatedAt": "2026-12-17T06:16:36.841Z",
+  "generatedAt": "2026-12-17T07:26:24.769Z",
   "slug": "agents",
   "label": "AI Assistants",
   "items": [
     {
-      "id": "ac08d378b027fb20",
+      "id": "92a02a0f581ade6f",
       "date": "2026-12-17",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
-      "sourceKey": "x:levie",
-      "builderOrOrg": "Aaron Levie",
-      "title": "Key point here. Literally almost everything we’re seeing with AI right now is still about agent…",
-      "url": "https://x.com/levie/status/2133084083085312409",
-      "publishedAt": "2026-12-16T06:17:30.000Z",
-      "content": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies. Things will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms…",
-      "summary": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns…",
+      "sourceKey": "x:joshwoodward",
+      "builderOrOrg": "Josh Woodward",
+      "title": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to se…",
+      "url": "https://x.com/joshwoodward/status/2133435077417943283",
+      "publishedAt": "2026-12-17T05:32:14.000Z",
+      "content": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA",
+      "summary": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA1…",
       "regionTags": [],
       "metrics": {
-        "likes": 11,
-        "retweets": 0,
-        "replies": 5
+        "likes": 272,
+        "retweets": 11,
+        "replies": 56
+      },
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.84,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.9,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "3d9bd7fc8c9a5d43",
+      "date": "2026-12-17",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:trq212",
+      "builderOrOrg": "Thariq",
+      "title": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative pro…",
+      "url": "https://x.com/trq212/status/2133367730829152601",
+      "publishedAt": "2026-12-17T01:04:37.000Z",
+      "content": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes you can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc it doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them codex will enable people to make truly original art faster and better",
+      "summary": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes you can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d ar…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 1683,
+        "retweets": 80,
+        "replies": 231
       },
       "topics": [
         {
@@ -33,83 +70,177 @@
           "score": 1
         },
         {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
+          "slug": "coding",
+          "label": "Coding",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "tools"
+            "code"
           ],
           "score": 1
         },
         {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
+          "slug": "multimodal",
+          "label": "Images, Audio & Video",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "rl"
+            "video"
           ],
           "score": 1
         }
       ],
       "section": "Builders",
-      "importanceScore": 0.73,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.58,
+      "importanceScore": 0.84,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.9,
       "whyThisMatters": ""
     },
     {
-      "id": "a57caa3c4aed1237",
+      "id": "093fc96410d6ca2b",
       "date": "2026-12-17",
-      "sourceType": "podcast",
+      "sourceType": "x",
       "sourceGroup": "mirrored",
-      "sourceName": "Latent Space",
-      "sourceKey": "podcast:Latent Space",
-      "builderOrOrg": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "url": "https://www.youtube.com/@LatentSpacePod",
-      "publishedAt": "2026-12-15T21:51:03.000Z",
-      "content": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year. You've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedback. One of the big takeaways is something I'm showing on screen now, that people are taking away that Harbor is the de facto standard for agent evals. This is for someone who doesn't work for Harbor, and you know if you've been listening to the pod for a while, we've been very close to the Harbor team internal bench because we also called this out in February. And s- this is something that, uh, when we actually did the podcast with them, I called out as something that's probably going to be a company someday, and today they're announcing that company. It's called Manifest, and it's basically hosted Harbor. There's all the production infrastructure around it, uh, but also they're announcing some pretty shocking statistics. Harbor now processes over six hundred trillion tokens and over four hundred million dollars in token spend per week, and that just shows the sheer amount of eval infrastructure that is needed to work with today's models, but also build evals and train, uh, the next gen-generation of models. Um, they're also launching Harbor Hub, which we talk about in the episode, which basically makes managing RL environments, rollouts, and results simple. And I think that's something that is interesting to both model makers and agent makers. That's also something that's like a little bit underappreciated about where all this is going. Agentic evals are definitely very different. We covered this a little bit in a very, very early on Evals 101 episode, and then there was Evals 201 episode. You could sort of view this as Evals 301, the twenty twenty-six update of our evals coverage. And so, uh, we're excited to bring you this episode. We recorded this remotely while in Sydney talking about Harbor. The other thing I really enjoyed doing while in Sydney was meeting Atlassian because that's where they're headquartered, and they had a bunch of execs talking about, uh, the future of AI down there. And we're actually releasing an episode with Mike Cannon-Brookes, their CEO, uh, in the coming days. And in Sydney, I saw a lot about how they're being forward-thinking in their AI product philosophy and how both enterprises and AI native teams are using them, uh, using Jira specifically in their process. So I'm very happy to work with Atlassian to bring you today's episode. Nobody's waiting on code anymore. The hard part is context and knowing what your agents did and why, especially when you're running ten at once, and so is everyone on your team. With Jira by Atlassian, agents like CloudCode, Cursor, and Codex start with the spec and your team's decisions, whether you assign the work yourself or it's part of a loop. Every session is tracked, so you see what e-each agent did and why. Manage your agent swarm, but keep the receipts. Learn more at jira.dev. Now on to the episode. [upbeat music] Hello, everyone. We are in the remote studio today recording a special episode for a special company. Alex Shaw, welcome back. Thanks for having me. What are we announcing today? Yeah, we are announcing our new company that we're starting around a lot of the work that we've done with Harbor, our open source framework for building RL environments and running them for training and evaluation. The company is named Manifest, and Manifest exists to help turn companies' challenges into problems that AI can solve and hill climb. So more specifically, we're building tools and infrastructure to help measure and shape and direct intelligence to be used throughout all sorts of different economic use cases. Congrats on the progress and the-- I mean, I knew that this is gonna be a company. We covered you guys in, you know, when we, when we covered Terminal Bench, and we've been there for Terminal Bench two. Now you're at four p…",
-      "summary": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year. You've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedbac…",
+      "sourceName": "X",
+      "sourceKey": "x:amasad",
+      "builderOrOrg": "Amjad Masad",
+      "title": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the wo…",
+      "url": "https://x.com/amasad/status/2133238550019653859",
+      "publishedAt": "2026-12-16T16:31:18.000Z",
+      "content": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open. We’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace. Welcome to Replit!",
+      "summary": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open. We’ve been focused on bringing software dev to everyone in the…",
       "regionTags": [],
-      "metrics": {},
+      "metrics": {
+        "likes": 178,
+        "retweets": 16,
+        "replies": 51
+      },
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "coding",
+            "developer"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "enterprise"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.92,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.95,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "b80ccc81d13944a5",
+      "date": "2026-12-17",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:rauchg",
+      "builderOrOrg": "Guillermo Rauch",
+      "title": "We're expanding our collaboration with the leading SI companies on the open standard for agent…",
+      "url": "https://x.com/rauchg/status/2133315860152631532",
+      "publishedAt": "2026-12-16T21:38:30.000Z",
+      "content": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
+      "summary": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
+      "regionTags": [],
+      "metrics": {
+        "likes": 174,
+        "retweets": 4,
+        "replies": 37
+      },
       "topics": [
         {
           "slug": "agents",
           "label": "AI Assistants",
-          "confidence": 0.69,
+          "confidence": 0.5700000000000001,
           "rationale": [
-            "agent",
-            "agentic"
+            "agent"
           ],
-          "score": 2
+          "score": 1
         },
         {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.69,
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
           "rationale": [
-            "research",
-            "paper"
+            "gui"
           ],
-          "score": 2
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.69,
-          "rationale": [
-            "eval",
-            "evaluation"
-          ],
-          "score": 2
+          "score": 1
         }
       ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.53,
+      "section": "Builders",
+      "importanceScore": 0.84,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.9,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "32219b506b0f82d4",
+      "date": "2026-12-17",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:garrytan",
+      "builderOrOrg": "Garry Tan",
+      "title": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and i…",
+      "url": "https://x.com/garrytan/status/2133334907284070621",
+      "publishedAt": "2026-12-16T22:54:11.000Z",
+      "content": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. Some days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd",
+      "summary": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. Some days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3K…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 298,
+        "retweets": 8,
+        "replies": 63
+      },
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "voice"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.84,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.9,
       "whyThisMatters": ""
     },
     {
@@ -188,7 +319,7 @@
       "section": "Official Sources",
       "importanceScore": 0.72,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.57,
       "whyThisMatters": ""
     },
@@ -337,9 +468,9 @@
       ],
       "section": "Podcasts & Newsletters",
       "importanceScore": 0.54,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.7,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.46,
       "whyThisMatters": ""
     },
     {
@@ -393,6 +524,115 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "ac08d378b027fb20",
+      "date": "2026-12-17",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:levie",
+      "builderOrOrg": "Aaron Levie",
+      "title": "Key point here. Literally almost everything we’re seeing with AI right now is still about agent…",
+      "url": "https://x.com/levie/status/2133084083085312409",
+      "publishedAt": "2026-12-16T06:17:30.000Z",
+      "content": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies. Things will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms…",
+      "summary": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 11,
+        "retweets": 0,
+        "replies": 5
+      },
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tools"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.73,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.58,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "a57caa3c4aed1237",
+      "date": "2026-12-17",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Latent Space",
+      "sourceKey": "podcast:Latent Space",
+      "builderOrOrg": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "content": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year. You've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedback. One of the big takeaways is something I'm showing on screen now, that people are taking away that Harbor is the de facto standard for agent evals. This is for someone who doesn't work for Harbor, and you know if you've been listening to the pod for a while, we've been very close to the Harbor team internal bench because we also called this out in February. And s- this is something that, uh, when we actually did the podcast with them, I called out as something that's probably going to be a company someday, and today they're announcing that company. It's called Manifest, and it's basically hosted Harbor. There's all the production infrastructure around it, uh, but also they're announcing some pretty shocking statistics. Harbor now processes over six hundred trillion tokens and over four hundred million dollars in token spend per week, and that just shows the sheer amount of eval infrastructure that is needed to work with today's models, but also build evals and train, uh, the next gen-generation of models. Um, they're also launching Harbor Hub, which we talk about in the episode, which basically makes managing RL environments, rollouts, and results simple. And I think that's something that is interesting to both model makers and agent makers. That's also something that's like a little bit underappreciated about where all this is going. Agentic evals are definitely very different. We covered this a little bit in a very, very early on Evals 101 episode, and then there was Evals 201 episode. You could sort of view this as Evals 301, the twenty twenty-six update of our evals coverage. And so, uh, we're excited to bring you this episode. We recorded this remotely while in Sydney talking about Harbor. The other thing I really enjoyed doing while in Sydney was meeting Atlassian because that's where they're headquartered, and they had a bunch of execs talking about, uh, the future of AI down there. And we're actually releasing an episode with Mike Cannon-Brookes, their CEO, uh, in the coming days. And in Sydney, I saw a lot about how they're being forward-thinking in their AI product philosophy and how both enterprises and AI native teams are using them, uh, using Jira specifically in their process. So I'm very happy to work with Atlassian to bring you today's episode. Nobody's waiting on code anymore. The hard part is context and knowing what your agents did and why, especially when you're running ten at once, and so is everyone on your team. With Jira by Atlassian, agents like CloudCode, Cursor, and Codex start with the spec and your team's decisions, whether you assign the work yourself or it's part of a loop. Every session is tracked, so you see what e-each agent did and why. Manage your agent swarm, but keep the receipts. Learn more at jira.dev. Now on to the episode. [upbeat music] Hello, everyone. We are in the remote studio today recording a special episode for a special company. Alex Shaw, welcome back. Thanks for having me. What are we announcing today? Yeah, we are announcing our new company that we're starting around a lot of the work that we've done with Harbor, our open source framework for building RL environments and running them for training and evaluation. The company is named Manifest, and Manifest exists to help turn companies' challenges into problems that AI can solve and hill climb. So more specifically, we're building tools and infrastructure to help measure and shape and direct intelligence to be used throughout all sorts of different economic use cases. Congrats on the progress and the-- I mean, I knew that this is gonna be a company. We covered you guys in, you know, when we, when we covered Terminal Bench, and we've been there for Terminal Bench two. Now you're at four p…",
+      "summary": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year. You've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedbac…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.69,
+          "rationale": [
+            "agent",
+            "agentic"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.69,
+          "rationale": [
+            "research",
+            "paper"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.69,
+          "rationale": [
+            "eval",
+            "evaluation"
+          ],
+          "score": 2
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.66,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.53,
       "whyThisMatters": ""
     },
     {
@@ -2048,235 +2288,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": true,
       "digestScore": 0.61,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "2e13d8a6cee61386",
-      "date": "2026-11-19",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "[AINews] The No AI Slop Manifesto",
-      "url": "https://latent.space/p/ainews-the-no-ai-slop-manifesto/",
-      "publishedAt": "2026-11-14T08:31:02.000Z",
-      "content": "Congrats to both llama.ccp and ggml for reaching 1.0 (declaring stability and removing 35 deprecated functions from llama.cpp’s public header) and with SGLang also announcing 1.0 at the recent SGLang Summit . However, today’s title story goes to the No AI Slop manifesto , which arose out of the conference discussions at AIE CODE and which Dex introduced in the closing keynote after cosignatures by many of the speakers at the conference. It seems Hacker News also liked it , voting it up to the front page today. We started this manifesto to offer a useful tool for discussion at work, and hope it gets used that way. Full manifesto, with cosignatures and edits and discussions open at https://www.slopmanifesto.com/ Sponsored by Deepgram Deepgram is the voice AI infrastructure behind natural conversation—bringing speech-to-text, text-to-speech, voice-focused LLMs, and agents to teams building with voice AI. For any stack and any tools you already love building with, Deepgram slots in as your foundational voice AI technology. So you have control. And we have the context to listen, understand, and speak like a human. Learn more about the Real-time Context Standard . Sponsored by Backblaze B2 Growth shouldn’t make you sweat. Backblaze B2 delivers capacity storage that scales with your business and keeps flash and GPUs fed with terabit-scale throughput. Put B2 to the test ! contact business@latent.space for further enquiries. Thank to Deepgram and Backblaze for supporting AINews! AI Twitter Recap Local inference and agent infrastructure llama.cpp 1.0. Users running mixture-of-experts models larger than their GPU memory can now set aside a cache for frequently used experts. Georgi Gerganov · Daniel Han Chen’s example LangChain’s Series C. CapitalG led the round. LangSmith lets teams trace and evaluate production agents across frameworks. The company plans to announce new LangSmith features on November 20. LangChain · CapitalG Frontier and Open Model Launches Gemini 4 Hydrogen…",
-      "summary": "November 13, 2026 — AIE speakers unite to lay out how to fight slop.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "inference",
-          "label": "Speed & Cost",
-          "confidence": 0.69,
-          "rationale": [
-            "inference",
-            "throughput"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.69,
-          "rationale": [
-            "voice",
-            "speech"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "3e108c918a5e0d29",
-      "date": "2026-11-18",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:trq212",
-      "builderOrOrg": "Thariq",
-      "title": "for example, this is me working with agents on a new character for my game https://t.co/jfWNcsz…",
-      "url": "https://x.com/trq212/status/2122438328079524159",
-      "publishedAt": "2026-11-16T21:15:05.000Z",
-      "content": "for example, this is me working with agents on a new character for my game https://t.co/jfWNcszyin",
-      "summary": "for example, this is me working with agents on a new character for my game https://t.co/jfWNcszyin",
-      "regionTags": [],
-      "metrics": {
-        "likes": 1329,
-        "retweets": 34,
-        "replies": 69
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "6d889d8190a03d97",
-      "date": "2026-11-18",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:trq212",
-      "builderOrOrg": "Thariq",
-      "title": "software factories feel like a temporary problem. the models will learn to build them for you t…",
-      "url": "https://x.com/trq212/status/2122438326431154210",
-      "publishedAt": "2026-11-16T21:15:04.000Z",
-      "content": "software factories feel like a temporary problem. the models will learn to build them for you the more interesting question to me is how to build a workspace where agents can collaborate with you",
-      "summary": "software factories feel like a temporary problem. the models will learn to build them for you the more interesting question to me is how to build a workspace where agents can collaborate with you",
-      "regionTags": [],
-      "metrics": {
-        "likes": 4841,
-        "retweets": 200,
-        "replies": 374
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "73d3b68b69928b0d",
-      "date": "2026-11-18",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:rauchg",
-      "builderOrOrg": "Guillermo Rauch",
-      "title": "The old way: users are human, you run user interviews, get inspired, mock up user journeys. The…",
-      "url": "https://x.com/rauchg/status/2122415506451841215",
-      "publishedAt": "2026-11-16T19:44:23.000Z",
-      "content": "The old way: users are human, you run user interviews, get inspired, mock up user journeys. The new way: users are agents, you run evals, evals inform the software engineering loop. Good read on how we do evals at Vercel. https://t.co/zkre5Qbohe",
-      "summary": "The old way: users are human, you run user interviews, get inspired, mock up user journeys. The new way: users are agents, you run evals, evals inform the software engineering loop. Good read on how we do evals at Verce…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 585,
-        "retweets": 23,
-        "replies": 89
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "computer-use",
-          "label": "AI Using Computers",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "gui"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "eval"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "d2c4540e4965517a",
-      "date": "2026-11-18",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:nikunj",
-      "builderOrOrg": "Nikunj Kothari",
-      "title": "2026 infra wars in a nutshell.. Vibe coding in Q1 Harnesses in Q2 Sandboxes in Q3 Agentic CI in…",
-      "url": "https://x.com/nikunj/status/2122543500814336281",
-      "publishedAt": "2026-11-17T04:13:00.000Z",
-      "content": "2026 infra wars in a nutshell.. Vibe coding in Q1 Harnesses in Q2 Sandboxes in Q3 Agentic CI in Q4 More providers than I can keep track of. Any guesses for what comes next?",
-      "summary": "2026 infra wars in a nutshell.. Vibe coding in Q1 Harnesses in Q2 Sandboxes in Q3 Agentic CI in Q4 More providers than I can keep track of. Any guesses for what comes next?",
-      "regionTags": [],
-      "metrics": {
-        "likes": 109,
-        "retweets": 0,
-        "replies": 59
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.69,
-          "rationale": [
-            "agent",
-            "agentic"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "coding"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.65,
       "whyThisMatters": ""
     }
   ]

@@ -1,8 +1,50 @@
 {
-  "generatedAt": "2026-12-15T00:31:04.208Z",
+  "generatedAt": "2026-12-17T07:26:24.769Z",
   "slug": "inference",
   "label": "Speed & Cost",
   "items": [
+    {
+      "id": "db4b283e3898bcd0",
+      "date": "2026-12-17",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Latent Space",
+      "sourceKey": "podcast:Latent Space",
+      "builderOrOrg": "Latent Space",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-17T02:22:56.000Z",
+      "content": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]... seven hundred letters to, to cure every brain disease. That's why we're doing this. Our bread-and-butter experiment is if you test these one at a time, good luck. But what we do is we do an experiment where we inject a mixture, like hundreds of thousands of these. Mm-hmm. They all do their thing in the body. At the end of the experiment, we dissect out the whole body, but you dissect out every organ and then measure how much did each protein shell go to every organ. And that becomes an amazing AI problem because you have this sequence and you have this map, this very multidimensional thing of, did it go to the brain, to the liver, to the lung, the kidney, everywhere? You should picture many, many protein shells. They're all different. They all have a barcode, and this lets you do a parallel experiment. The analogy here is, uh, it's like, it's really like a GPU. We often hear about biology as data bottlenecked. Absolutely true. One approach to resolve that bottleneck is robots automate, just do many, many things in parallel. That's kind of like CPUs. I kind of like the fact that, you know, one talented lab staff at Dyno, just with their own hands, can do, like, an experiment that it would take, like, a massive warehouse full of robots to compete with in terms of the data generation bandwidth, but that's the power of multiplexing. Yeah. It's, uh, great to have, uh, Adrian Veres and Sam Sinayei from Dyno Therapeutics, co-founders, CSO, and head of machine learning. Uh, we'll hear a lot about your personal background in a bit. A quick background, Dyno is, uh, was founded to solve the platform and distribution problem of genetic medicines, which we'll hear more about, um, extensively. And I think i- one thing which I really like about Dyno is how much you love multiplexing crazy high throughput assays and then training very unconventional machine learning models on top of these. So anyway, uh, thanks for, uh, coming. Many of our guests talk about building models for bio. You guys build model for bio-- models for bio at a very high level. The thesis is, as I understand it, you can eliminate experiments by building good models and so that you can get faster to results. So can you tell me about a experiment that you were able to eliminate using your models? Yeah. Doing an experiment in a monkey takes a long time, and it's very expensive. What we have been able to do after multiple years of working on this problem, specifically at Dyno Therapeutics, is that we can design specific vehicles to deliver genes to go into a particular part of the body, and we can do that without having to do an experiment that used to take a year and up to a million dollars per, basically, attempt. And the purpose of this experiment is to be able to test whether you have successfully-- or first experiment is to discover candidate capsids to... That, basic capsids are protein shells that carry genes into different parts of the body. The purpose of this experiment is to discover which ones can go where you want them to go in the body. Uh, what we have managed to do is to take that discovery experiment entirely into a machine learning system, and that machine learning system directly proposes candidates that when you test them, they work better than anything a human could do using the same data and anything that we would have found in an equivalent discovery experiment. That is sort of a, a key example of what we've managed to do. This is a system we call Leap. Uh, we talked about it a couple of years ago, but is a very clean case of how this is possible with ML. So you completely eliminated that experiment, or you have fewer iterations? Like, how did that, how did that work? The, the way to think about it is you move forward in time. So for us, type of engineering…",
+      "summary": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]... seven hundred letters to, to cure every…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "code"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "inference",
+          "label": "Speed & Cost",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "throughput"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.52,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.44,
+      "whyThisMatters": ""
+    },
     {
       "id": "8d6c695e39d665e2",
       "date": "2026-12-15",
@@ -2347,59 +2389,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "8802fc0f35bde246",
-      "date": "2026-09-25",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "Together AI Blog",
-      "sourceKey": "official:Together AI Blog",
-      "builderOrOrg": "Together AI",
-      "title": "How a global fintech scaled coding agent traffic with Dedicated Model Inference",
-      "url": "https://www.together.ai/blog/global-fintech-scales-coding-agent-traffic-with-dedicated-model-inference",
-      "publishedAt": "2026-09-18T00:00:00.000Z",
-      "content": "Inside a global bank's shift to self-serve dedicated inference: how Together's DMI gave engineering teams direct control over scaling, models, and testing.",
-      "summary": "Inside a global bank's shift to self-serve dedicated inference: how Together's DMI gave engineering teams direct control over scaling, models, and testing.",
-      "regionTags": [
-        "open-models"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "coding"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "inference",
-          "label": "Speed & Cost",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "inference"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.72,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.57,
       "whyThisMatters": ""
     }
   ]
