@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T07:26:24.769Z",
+  "generatedAt": "2026-12-18T00:31:14.395Z",
   "slug": "fine-tuning",
   "label": "Custom AI",
   "items": [
     {
       "id": "cecf5a5c42e4333d",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -44,14 +44,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.7,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.8,
+      "digestScore": 0.56,
       "whyThisMatters": ""
     },
     {
       "id": "fc3128e147812203",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -99,14 +99,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.78,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.86,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.61,
       "whyThisMatters": ""
     },
     {
       "id": "ea544d233898af6b",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -136,14 +136,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.64,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.77,
+      "digestScore": 0.52,
       "whyThisMatters": ""
     },
     {
       "id": "b0ab4ebf30856817",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -182,14 +182,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.7,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.8,
+      "digestScore": 0.56,
       "whyThisMatters": ""
     },
     {
       "id": "da32fb37e3e8ad3d",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "OpenAI News",
@@ -232,43 +232,8 @@
       "whyThisMatters": ""
     },
     {
-      "id": "ab6710edba107802",
-      "date": "2026-12-17",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "Google AI Blog",
-      "sourceKey": "official:Google AI Blog",
-      "builderOrOrg": "Google",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "content": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
       "id": "36f9706e750bd97e",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Microsoft Research Blog",
@@ -322,7 +287,7 @@
     },
     {
       "id": "c479d0b8c3a428c5",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Together AI Blog",
@@ -370,69 +335,64 @@
       "section": "Chinese Models",
       "importanceScore": 0.73,
       "noveltyScore": 0.3,
-      "previouslySelected": false,
+      "previouslySelected": true,
       "digestScore": 0.58,
       "whyThisMatters": ""
     },
     {
-      "id": "e3f1aa7b9e323c8a",
-      "date": "2026-12-17",
+      "id": "d8c9563133b78bdb",
+      "date": "2026-12-18",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "url": "https://latent.space/p/harbor/",
-      "publishedAt": "2026-12-15T21:51:03.000Z",
-      "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest ’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira . Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters…",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "The LARP Gap",
+      "url": "https://www.chinatalk.media/p/the-larp-gap",
+      "publishedAt": "2026-12-17T10:58:27.000Z",
+      "content": "I recently caught up with a friend who, after a decade in technology and policy analysis, just finished a stint as a senior advisor to a Western head of state. Their takeaway: &#8220;80% of the job is manipulating people to manipulate other people.&#8221; The last time they&#8217;d gotten so many reps at that was on the playground. Call it the LARP (live-action role-playing) gap: the distance between knowing what government should do and knowing how to make things happen through other people. Contrast this with the modern-day CCP. The Chinese system selects leaders who have honed their Wolf Hall , LBJ-haranguing-a-senator-from-the-toilet, Torigian-style &#8220; knife fight with weird rules &#8220; interpersonal skills over decades. Learning to read rooms, build allies, work people and undermine rivals is as core a competency as cutting viral shorts are in U.S. politics today. Though viral short-cutting can help you win elections, it leaves you stunted when faced with the sort of high stakes interpersonal scenarios and decisions that shape the global order. Xi brutally mogging Trudeau The trauma of the Cultural Revolution taught a generation of leaders, early and brutally, what power is and what losing it costs. As Xi told an interviewer in 2000, &#8220;People who have little experience with power, those who have been far away from it, tend to regard these things as mysterious and novel. But I look past the superficial things: the power and the flowers and the glory and the applause. I see the detention houses, the fickleness of human relationships. I understand politics on a deeper level.&#8221; Learning how to play politics through national trauma is not my preferred path for Western politicos to up their game. But we can take baby steps by improving the games we play. Today, politically inclined high schoolers aim to win legible contests like debate, and continuing professional education consists almost entirely of essay-writing. The Pentagon&#8217;s wargames do…",
+      "summary": "Chinese leaders learn to knife-fight. Ours write memos.",
       "regionTags": [],
       "metrics": {},
       "topics": [
         {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.81,
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
           "rationale": [
-            "coding",
-            "swe-bench",
-            "terminal-bench"
+            "gui"
           ],
-          "score": 3
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.81,
-          "rationale": [
-            "benchmark",
-            "swe-bench",
-            "eval"
-          ],
-          "score": 3
+          "score": 1
         },
         {
           "slug": "fine-tuning",
           "label": "Custom AI",
-          "confidence": 0.69,
+          "confidence": 0.5700000000000001,
           "rationale": [
-            "post-training",
             "rl"
           ],
-          "score": 2
+          "score": 1
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "policy"
+          ],
+          "score": 1
         }
       ],
       "section": "Podcasts & Newsletters",
       "importanceScore": 0.4,
-      "noveltyScore": 0.3,
+      "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.36,
+      "digestScore": 0.61,
       "whyThisMatters": ""
     },
     {
       "id": "93f7b2f8849493a7",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "ChinaTalk",
@@ -483,7 +443,7 @@
     },
     {
       "id": "8b3b87056a5425aa",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "ChinaTalk",
@@ -514,6 +474,97 @@
             "rl"
           ],
           "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.36,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "ab6710edba107802",
+      "date": "2026-12-17",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Google AI Blog",
+      "sourceKey": "official:Google AI Blog",
+      "builderOrOrg": "Google",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "content": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.48,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "e3f1aa7b9e323c8a",
+      "date": "2026-12-17",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest ’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira . Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters…",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.81,
+          "rationale": [
+            "coding",
+            "swe-bench",
+            "terminal-bench"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.81,
+          "rationale": [
+            "benchmark",
+            "swe-bench",
+            "eval"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.69,
+          "rationale": [
+            "post-training",
+            "rl"
+          ],
+          "score": 2
         }
       ],
       "section": "Podcasts & Newsletters",
@@ -2237,61 +2288,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "73adb55fb1b76be0",
-      "date": "2026-11-14",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:levie",
-      "builderOrOrg": "Aaron Levie",
-      "title": "Ok this is a big deal. We’ve been testing Gemini 4 Hydrogen in early access with the Box AI Com…",
-      "url": "https://x.com/levie/status/2120947988143198302",
-      "publishedAt": "2026-11-12T18:33:00.000Z",
-      "content": "Ok this is a big deal. We’ve been testing Gemini 4 Hydrogen in early access with the Box AI Complex Work Eval, and it’s a serious jump for fast models. Hydrogen is 5 percentage points better in accuracy than Gemini 3.8 Flash. That alone would be a great boost in capability, but possibly more importantly it did the tasks in less than half the time with about 12% fewer tokens on a typical task. For this eval, we give the Box Agent Hydrogen as a model for a series of complex tasks that represent r…",
-      "summary": "Ok this is a big deal. We’ve been testing Gemini 4 Hydrogen in early access with the Box AI Complex Work Eval, and it’s a serious jump for fast models. Hydrogen is 5 percentage points better in accuracy than Gemini 3.8…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 619,
-        "retweets": 39,
-        "replies": 82
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "eval"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.65,
       "whyThisMatters": ""
     }
   ]

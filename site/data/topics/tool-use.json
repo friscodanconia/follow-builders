@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T07:26:24.769Z",
+  "generatedAt": "2026-12-18T00:31:14.395Z",
   "slug": "tool-use",
   "label": "AI Using Tools",
   "items": [
     {
       "id": "3bdc11bfd5fd6337",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -35,9 +35,99 @@
       ],
       "section": "Builders",
       "importanceScore": 0.7,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.56,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "f984c81c5e961537",
+      "date": "2026-12-18",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Google AI Blog",
+      "sourceKey": "official:Google AI Blog",
+      "builderOrOrg": "Google",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "content": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tools"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
       "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.8,
+      "digestScore": 0.73,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "222046593cdacfa5",
+      "date": "2026-12-18",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "content": "Since we began documenting the rise of the AI engineer in 2023 , software development has continued to undergo a dramatic transformation. To very broadly summarize: we went from prompting LLMs in 2023, to AI coding tools like Cursor and Windsurf in 2024, to agentic development in the terminal in 2025. This year, agent harnesses like Claude Code and Codex took on much more of the background grunt work of coding, shifting the focus of AI engineers toward planning, code review and evals. We also saw the rise of ‘software factories’ , allowing individual developers to control multiple agents at once. The increasing autonomy of agents in 2026 made engineers more ambitious , including attempting to rebuild certain SaaS products from scratch. But it also resulted in token-maxxing , which eventually led companies to rein in AI costs over the second half of the year — even as net spend per engineer kept climbing . Let’s dive into the five biggest AI development trends of the year, as we saw it. We welcome your own nominations on social media . 1. Coding Agents Moved Into Background \"Dim Factories\" Can you believe it was just months ago that most of us were carrying around laptops with the lid cracked open, so that our agents could run while we were taking a break? View post on X ↗ Now, though, we have the ability to offload an entire workload to an agent , which it then runs on its own isolated computer rather than yours. In other words, no more having to keep your laptop open. This is thanks in large part to OpenAI introducing cloud Codex in May 2025 , and Anthropic bringing Claude Code to the web in October 2025 . When this approach is scaled to multiple agents, the term “software factory” applies — which became one of the catchphrases of the year. An autonomous software factory that runs with minimal or no human input has been termed a “ dark factory ,” but over 2026 it became clear we’re not there yet. The current reality for many organizations is what’s called a “dim f…",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.81,
+          "rationale": [
+            "agent",
+            "agentic",
+            "autonomous"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.81,
+          "rationale": [
+            "coding",
+            "code",
+            "developer"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tools"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.7,
       "whyThisMatters": ""
     },
     {
@@ -2299,103 +2389,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": true,
       "digestScore": 0.66,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "309f3f8d5633fb29",
-      "date": "2026-10-10",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:claudeai",
-      "builderOrOrg": "Claude",
-      "title": "When a question needs deeper analysis, send the dashboard to your analytics tool. When an anima…",
-      "url": "https://x.com/claudeai/status/2108271561337606300",
-      "publishedAt": "2026-10-08T19:01:24.000Z",
-      "content": "When a question needs deeper analysis, send the dashboard to your analytics tool. When an animation needs finishing touches, open it in your video editor. See the full list of supported tools: https://t.co/9PSMNUDtDg",
-      "summary": "When a question needs deeper analysis, send the dashboard to your analytics tool. When an animation needs finishing touches, open it in your video editor. See the full list of supported tools: https://t.co/9PSMNUDtDg",
-      "regionTags": [],
-      "metrics": {
-        "likes": 584,
-        "retweets": 19,
-        "replies": 17
-      },
-      "topics": [
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "video"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tools"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "4b3375efc702eb5a",
-      "date": "2026-10-08",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "Inside-Out AI: Rebuilding Airbnb Behind the Scenes and Across the Guest Experience",
-      "url": "https://www.latent.space/p/airbnb",
-      "publishedAt": "2026-10-02T14:04:49.000Z",
-      "content": "Prior to joining Airbnb as CTO in January, Ahmad Al-Dahle was head of generative AI at Meta and led the launch of its open source Llama models over 2023-2025. Now Al-Dahle is in charge of turning Airbnb into an &#8220;AI-native company&#8221;. What that means in practice is using AI internally to speed up product development, then using those same capabilities to transform the customer experience . We&#8217;re calling this an &#8220;inside-out AI&#8221; approach and in this article we&#8217;ll dig into the details. An example of inside-out AI: Airbnb used a custom internal tool called Everest to help accelerate the launch of a new external service. (Diagram by Latent Space) Al-Dahle spoke with Latent Space about Airbnb&#8217;s AI transformation. We began by asking him why he made the shift from building frontier models at Meta to deploying them at Airbnb . &#8220;Fundamentally, I like to chase where I believe the hard frontiers live ,&#8221; he replied, pun perhaps intended. &#8220;We kind of knew [at Meta] what the flywheel looks like, we understood how to improve the model capabilities, generation on generation.&#8221; Al-Dahle&#8217;s tweet in January on joining Airbnb from Meta The next challenge, Al-Dahle thinks, is deploying models at scale. At Airbnb, his goals are to &#8220; push people to work differently , because these tools are transforming how you work,&#8221; and to &#8220; take these systems and deploy them in production , in creative ways that actually add value to a core user experience.&#8221; Jumping to prototypes, code is the artifact From its launch in 2008, Airbnb has been considered a technology company operating in the hospitality industry. The company went public in 2020 and now has a market capitalization of approximately $93 billion (at time of writing). So it&#8217;s a big operation to try and make &#8220;AI-native.&#8221; Al-Dahle reeled off a few statistics to show that Airbnb is AI-pilled now: 60% of its code is now AI-authored , it h…",
-      "summary": "After leading Meta&#8217;s Llama models, Ahmad Al-Dahle is now transforming Airbnb with AI &#8212; from how its teams develop products to how it serves guests.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "code"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "open source"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tools"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
       "whyThisMatters": ""
     }
   ]
