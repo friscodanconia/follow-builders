@@ -1,11 +1,63 @@
 {
-  "generatedAt": "2026-12-18T06:49:21.157Z",
+  "generatedAt": "2026-12-19T00:31:14.763Z",
   "slug": "open-source",
   "label": "Open Source",
   "items": [
     {
+      "id": "cd1f276b9e14be03",
+      "date": "2026-12-19",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "content": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie , the company’s “always-on, autonomous agent for enterprise work.” Databricks also announced $4 billion in strategic funding at a $236B valuation . For a company that initially began in the big data era of the 2010s, it has been growing remarkably well in the AI era — it’s surpassed an $8 billion revenue run-rate , an increase of more than 70% year-over-year. Crucially, Databricks says the latest funding will be used to advance Genie and Unity Ontology , an indication that Databricks is going all-in on enterprise agents. This is no longer just a data lakes company!&nbsp; Unity Ontology architecture; diagram by Databricks To understand how Genie and Unity Ontology work together, we spoke with Genie product lead, Ken Wong . Using Genie and Unity Ontology When Wong starts every work day, he does a “vibe check” with his agent. Because Genie is connected to Databricks’ product usage data and Slack, it will correlate business data with Slack conversations — across both internal channels and external discussions with customers. “Over the last…let’s call it three months, [Genie] has developed this understanding of how these conversations map to individuals and topics that I care about,” he explained. “And it'll actually draft up emails and Slacks for me to go ping different groups inside the organization about these different hot topics.” He joked that Genie is more articulate than him, but more importantly “has a much more complete view of the business than I do.” That wider view is courtesy of Unity Ontology. The Databricks “Data + AI Platform”; diagram via Databricks website Databricks describes Unity Ontology as “an open, governed context layer that every business can own.” On the open sourcing, Databricks stated that an initial implementation of Unity Ontology has b…",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.69,
+          "rationale": [
+            "agent",
+            "autonomous"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "enterprise"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "open-source"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.62,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.75,
+      "whyThisMatters": ""
+    },
+    {
       "id": "989ac3b85c78bc40",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "ChinaTalk",
@@ -2430,57 +2482,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "4b3375efc702eb5a",
-      "date": "2026-10-08",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "Inside-Out AI: Rebuilding Airbnb Behind the Scenes and Across the Guest Experience",
-      "url": "https://www.latent.space/p/airbnb",
-      "publishedAt": "2026-10-02T14:04:49.000Z",
-      "content": "Prior to joining Airbnb as CTO in January, Ahmad Al-Dahle was head of generative AI at Meta and led the launch of its open source Llama models over 2023-2025. Now Al-Dahle is in charge of turning Airbnb into an &#8220;AI-native company&#8221;. What that means in practice is using AI internally to speed up product development, then using those same capabilities to transform the customer experience . We&#8217;re calling this an &#8220;inside-out AI&#8221; approach and in this article we&#8217;ll dig into the details. An example of inside-out AI: Airbnb used a custom internal tool called Everest to help accelerate the launch of a new external service. (Diagram by Latent Space) Al-Dahle spoke with Latent Space about Airbnb&#8217;s AI transformation. We began by asking him why he made the shift from building frontier models at Meta to deploying them at Airbnb . &#8220;Fundamentally, I like to chase where I believe the hard frontiers live ,&#8221; he replied, pun perhaps intended. &#8220;We kind of knew [at Meta] what the flywheel looks like, we understood how to improve the model capabilities, generation on generation.&#8221; Al-Dahle&#8217;s tweet in January on joining Airbnb from Meta The next challenge, Al-Dahle thinks, is deploying models at scale. At Airbnb, his goals are to &#8220; push people to work differently , because these tools are transforming how you work,&#8221; and to &#8220; take these systems and deploy them in production , in creative ways that actually add value to a core user experience.&#8221; Jumping to prototypes, code is the artifact From its launch in 2008, Airbnb has been considered a technology company operating in the hospitality industry. The company went public in 2020 and now has a market capitalization of approximately $93 billion (at time of writing). So it&#8217;s a big operation to try and make &#8220;AI-native.&#8221; Al-Dahle reeled off a few statistics to show that Airbnb is AI-pilled now: 60% of its code is now AI-authored , it h…",
-      "summary": "After leading Meta&#8217;s Llama models, Ahmad Al-Dahle is now transforming Airbnb with AI &#8212; from how its teams develop products to how it serves guests.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "code"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "open source"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tools"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
       "whyThisMatters": ""
     }
   ]
