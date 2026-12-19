@@ -1,57 +1,43 @@
 {
-  "generatedAt": "2026-12-19T05:31:10.061Z",
+  "generatedAt": "2026-12-19T06:33:00.370Z",
   "slug": "tool-use",
   "label": "AI Using Tools",
   "items": [
     {
-      "id": "b53d06f96872e9b7",
+      "id": "faf999c2c11d02c4",
       "date": "2026-12-19",
-      "sourceType": "podcast",
+      "sourceType": "x",
       "sourceGroup": "mirrored",
-      "sourceName": "Latent Space",
-      "sourceKey": "podcast:Latent Space",
-      "builderOrOrg": "Latent Space",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "url": "https://www.youtube.com/@LatentSpacePod",
-      "publishedAt": "2026-12-17T14:07:52.000Z",
-      "content": "You could imagine giving an agent a goal of, like, eliminate all bugs in the code base, and it goes and just deletes the code base. It's, like, factually true. It's optimized that, but it's obviously not what you'd want it to do. Well, if you had Einstein and your Einstein was an intern who had very limited access to tools and didn't have context for how to behave, like, probably wouldn't be all that impressed with Einstein at your company. The hard part is actually tuning it to surface interesting things, because if it's surfacing them too frequently or too infrequently, then that becomes annoying and a terrible user experience. Workday is a huge user and customer of ours. They now do, like, six hundred million revenue all powered through agents. It's the fastest part of their entire business. I mean, the point of all this is communication. Yeah. And I think, like, AI is adding a lot of fluff that actually harms communication in a lot of cases. We're experimenting a bunch with these ideas of, like, employee in a box, which is again, this, like, proactive, intelligent agent that goes beyond just what I tell the thing to do. Hey, listeners. Today, I'm excited to bring to you our LangChain episode. This is basically what's become an annual tradition check-in with Harrison. It was originally recorded on the occasion of their Series C fundraise announcement, uh, three billion dollar valuation, four hundred teammates, seven thousand customers, uh, and a lot of really, really good blog posts [chuckles] and content and product. And something-- There's something we go over in terms of, like, the, the what modern LangChain and LangSmith and LangGraph and, uh, all the stuff that they're building with engines, uh, is today. Uh, but the thing they're specifically launching today is quite interesting and very on topic for the type of things that we've been covering recently on the pod. Uh, they're launching Raven One, which is a trajectory model, uh, and we're showing some, uh, screens, uh, from here. Uh, it's basically the-- another form of take on the system one decision model. In fact, they created kind of like a two-step model process for projections and then decisions, uh, over very, very long context. Uh, you know, tr- basically what LangSmith does is try to help you analyze your traces, and here is a custom model that is designed to do that, up to five million tokens of traces. And if you can see on the Pareto frontier, uh, it performs much better than Jev and Liquid D One and all the other Jev likes that are out there in the market. Uh, and I think it's, it's very tuned for ana-analyzing from lots of logs, right? Like, um, if you've listened to me in some of the unsupervised learning crossover podcasts that we've done, we've talked a little bit about my skepticism on the AI SRE type of angle, where LLMs, uh, are being applied to look at a lot of logs and trajectories where there's a lot of needle in the haystack type tasks that are looking at a lot of, like, very similar things and trying to pull out, um, massive amounts of information. And really that is a form of, uh, attention as well, right? So this is a very interesting podcast in the sense of, like, how they distill from, uh, larger models into something that is fast and cheap and accurate, uh, roughly like four hundred and fifty times, uh, cheaper than Opus. [lip smacks] And I think that is something that's, uh, gonna-- you're gonna see more of, right? Like, there's a general thesis that we've been pushing on the podcast called the Agent Lab, and I'm really excited for LangChain to finally become an agent lab. What is an agent lab? Well, you build all the UI interfaces. You don't train models, but eventually you have enough, uh, an opinion on how work should be done that you start to fine-tune and train your own models. And here is LangChain's take on a trajectory model, which I believe is a market first and something that it probably would encourage. Like, I even have alre…",
-      "summary": "You could imagine giving an agent a goal of, like, eliminate all bugs in the code base, and it goes and just deletes the code base. It's, like, factually true. It's optimized that, but it's obviously not what you'd want it to do. Well, if…",
+      "sourceName": "X",
+      "sourceKey": "x:adityaag",
+      "builderOrOrg": "Aditya Agarwal",
+      "title": "My 10-year old decided to solve P=NP last week (this is not a joke). This is obviously insane a…",
+      "url": "https://x.com/adityaag/status/2134088547909210272",
+      "publishedAt": "2026-12-19T00:48:53.000Z",
+      "content": "My 10-year old decided to solve P=NP last week (this is not a joke). This is obviously insane and silly....but at the same time, kinda awesome? I found out when I noticed that my browser would keep on opening a new tab called \"P = NP Relay\". When I harassed him about it, he said that he needed to access \"all the accounts he could\". His motivation? If that \"Anthropic dude\" could solve the Riemann Hypothesis (which his math teacher had told him about), then why couldn't he also solve a big proble…",
+      "summary": "My 10-year old decided to solve P=NP last week (this is not a joke). This is obviously insane and silly....but at the same time, kinda awesome? I found out when I noticed that my browser would keep on opening a new tab…",
       "regionTags": [],
-      "metrics": {},
+      "metrics": {
+        "likes": 161,
+        "retweets": 4,
+        "replies": 17
+      },
       "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "code"
-          ],
-          "score": 1
-        },
         {
           "slug": "tool-use",
           "label": "AI Using Tools",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "tools"
+            "browser"
           ],
           "score": 1
         }
       ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.53,
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.8,
       "whyThisMatters": ""
     },
     {
@@ -102,9 +88,9 @@
       ],
       "section": "Official Sources",
       "importanceScore": 0.58,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.73,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.48,
       "whyThisMatters": ""
     },
     {
@@ -190,7 +176,7 @@
       "section": "Podcasts & Newsletters",
       "importanceScore": 0.54,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.46,
       "whyThisMatters": ""
     },
@@ -247,6 +233,57 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "b53d06f96872e9b7",
+      "date": "2026-12-19",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Latent Space",
+      "sourceKey": "podcast:Latent Space",
+      "builderOrOrg": "Latent Space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-17T14:07:52.000Z",
+      "content": "You could imagine giving an agent a goal of, like, eliminate all bugs in the code base, and it goes and just deletes the code base. It's, like, factually true. It's optimized that, but it's obviously not what you'd want it to do. Well, if you had Einstein and your Einstein was an intern who had very limited access to tools and didn't have context for how to behave, like, probably wouldn't be all that impressed with Einstein at your company. The hard part is actually tuning it to surface interesting things, because if it's surfacing them too frequently or too infrequently, then that becomes annoying and a terrible user experience. Workday is a huge user and customer of ours. They now do, like, six hundred million revenue all powered through agents. It's the fastest part of their entire business. I mean, the point of all this is communication. Yeah. And I think, like, AI is adding a lot of fluff that actually harms communication in a lot of cases. We're experimenting a bunch with these ideas of, like, employee in a box, which is again, this, like, proactive, intelligent agent that goes beyond just what I tell the thing to do. Hey, listeners. Today, I'm excited to bring to you our LangChain episode. This is basically what's become an annual tradition check-in with Harrison. It was originally recorded on the occasion of their Series C fundraise announcement, uh, three billion dollar valuation, four hundred teammates, seven thousand customers, uh, and a lot of really, really good blog posts [chuckles] and content and product. And something-- There's something we go over in terms of, like, the, the what modern LangChain and LangSmith and LangGraph and, uh, all the stuff that they're building with engines, uh, is today. Uh, but the thing they're specifically launching today is quite interesting and very on topic for the type of things that we've been covering recently on the pod. Uh, they're launching Raven One, which is a trajectory model, uh, and we're showing some, uh, screens, uh, from here. Uh, it's basically the-- another form of take on the system one decision model. In fact, they created kind of like a two-step model process for projections and then decisions, uh, over very, very long context. Uh, you know, tr- basically what LangSmith does is try to help you analyze your traces, and here is a custom model that is designed to do that, up to five million tokens of traces. And if you can see on the Pareto frontier, uh, it performs much better than Jev and Liquid D One and all the other Jev likes that are out there in the market. Uh, and I think it's, it's very tuned for ana-analyzing from lots of logs, right? Like, um, if you've listened to me in some of the unsupervised learning crossover podcasts that we've done, we've talked a little bit about my skepticism on the AI SRE type of angle, where LLMs, uh, are being applied to look at a lot of logs and trajectories where there's a lot of needle in the haystack type tasks that are looking at a lot of, like, very similar things and trying to pull out, um, massive amounts of information. And really that is a form of, uh, attention as well, right? So this is a very interesting podcast in the sense of, like, how they distill from, uh, larger models into something that is fast and cheap and accurate, uh, roughly like four hundred and fifty times, uh, cheaper than Opus. [lip smacks] And I think that is something that's, uh, gonna-- you're gonna see more of, right? Like, there's a general thesis that we've been pushing on the podcast called the Agent Lab, and I'm really excited for LangChain to finally become an agent lab. What is an agent lab? Well, you build all the UI interfaces. You don't train models, but eventually you have enough, uh, an opinion on how work should be done that you start to fine-tune and train your own models. And here is LangChain's take on a trajectory model, which I believe is a market first and something that it probably would encourage. Like, I even have alre…",
+      "summary": "You could imagine giving an agent a goal of, like, eliminate all bugs in the code base, and it goes and just deletes the code base. It's, like, factually true. It's optimized that, but it's obviously not what you'd want it to do. Well, if…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "code"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tools"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.66,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.53,
       "whyThisMatters": ""
     },
     {
@@ -2348,57 +2385,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "b7a5135607c89ea1",
-      "date": "2026-10-18",
-      "sourceType": "podcast",
-      "sourceGroup": "mirrored",
-      "sourceName": "No Priors",
-      "sourceKey": "podcast:No Priors",
-      "builderOrOrg": "No Priors",
-      "title": "The Changing Physics of Cybersecurity and Drug Development with OpenAI President Greg Brockman",
-      "url": "https://www.youtube.com/@NoPriorsPodcast",
-      "publishedAt": "2026-10-15T10:00:00.000Z",
-      "content": "Speaker 1 | 00:00 - 00:19 To ensure AGI benefits all of humanity, we think that humans should be firmly in the driver's seat, should have control over the future, and this technology should amplify human agency. When I look at the world we're going to be in, where software in some ways is becoming like the barrier to entry, it's becoming so cheap. You don't just want software. Right? You want software that is reliable, that is secure, that you can believe in. Speaker 1 | 00:19 - 00:32 And so cyber spend, security spend should actually vastly outstrip software spend. I think that people have not yet really internalized how much the physics around cybersecurity are going to change. I think there's to end up with a much more secure world. Speaker 2 | 00:39 - 01:02 Hi, listeners. Welcome back to No Priors. Today, Elad and I talk with Greg Brockman, the cofounder and president of OpenAI. We discuss OpenAI's latest math results, Astra, and why Greg believes AI can now generate genuinely new knowledge. We get into drug discovery dots and his case for why security spending should actually vastly outstrip software spending, which is quite a claim. Speaker 2 | 01:02 - 01:06 Here's our conversation with Greg Brockmiff. Greg, thanks so much for doing this. Speaker 1 | 01:06 - 01:08 Thanks, Regina. Thank you for having me. Speaker 3 | 01:08 - 01:25 So every week in AI feels like a year. And a lot's happened this week for OpenAI. You rolled out GPT-six to over a billion people, which is pretty amazing. There's some really exciting news that you have on the math side. There's all sorts of things that undoubtedly that are happening internally. Speaker 3 | 01:25 - 01:29 What are you most excited about that's happening right now, both at OpenAI and in the broader AI world? Look, I Speaker 1 | 01:29 - 02:36 think that in AI, like I have this belief about how OpenAI operates, that there's this cycling quote of it never gets easier, you just go faster, and I think that's very much what happens is that there's just so much activity and that every time you think you're at peak impact and how things are happening, realize that there's actually another level that's possible and it's not just about any one company, it's not just about any one technology, it's really we as a world and society are all coming together to adopt this technology, get the most out of it, to improve everyone's lives. And so I think to me, the math results this week represent a real milestone, right? It's a real moment where if you think about the fundamental driver of human quality of life improving over the past thousand years is technology, right? It's scientific advancement and I think that we now have the ability to massively accelerate scientific discovery and there has always been this question of is AI actually able to come up with new knowledge and at this point, it's just impossible to deny, right? It is definitively, yes, possible. Speaker 1 | 02:36 - 03:17 Now there is still more to go. I think we not yet coming up with whole, brand new theories, but we are able to resolve these 100 year old math problems and to me, the thing that is very exciting is it is not just about the machine just sort of gives you an answer, right? It's really what can a human equipped with these tools achieve that was unthinkable before and I think it's almost like the leverage of humans to do whatever you want to do, it's going way, way up, right? It's now that you can, if you have a math problem you want go solve, you can solve it, but what about taking that same capability and applying it to biology? What about if you're a small business owner and you want to be able to operate your business well? Speaker 1 | 03:17 - 03:32 Like that level of intelligence that's tuned for that domain, it's just going to mean that almost this sort of unthinkable results that are aligned with your goals, with your desires, is now going to be within the breach of everyone and that to me is so exciting. Spea…",
-      "summary": "Speaker 1 | 00:00 - 00:19 To ensure AGI benefits all of humanity, we think that humans should be firmly in the driver's seat, should have control over the future, and this technology should amplify human agency. When I look at the world we…",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "security"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tools"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.6,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.49,
       "whyThisMatters": ""
     }
   ]
