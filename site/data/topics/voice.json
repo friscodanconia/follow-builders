@@ -1,8 +1,117 @@
 {
-  "generatedAt": "2026-12-20T05:26:20.134Z",
+  "generatedAt": "2026-12-20T06:41:42.000Z",
   "slug": "voice",
   "label": "Voice",
   "items": [
+    {
+      "id": "e51aaafc45727a11",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:ryolu_",
+      "builderOrOrg": "Ryo Lu",
+      "title": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats…",
+      "url": "https://x.com/ryolu_/status/2134499713105920390",
+      "publishedAt": "2026-12-20T04:02:43.000Z",
+      "content": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 astra https://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
+      "summary": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 ast…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 126,
+        "retweets": 4,
+        "replies": 14
+      },
+      "topics": [
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "voice"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "browser"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.8,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "ed7de18eb2294991",
+      "date": "2026-12-20",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "content": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [ AINews Dec 2 ] Dec 16 — Gemini Live Duplex 1 and Live 1 . Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [ AINews Dec 16 ] Dec 17 — Inkling Interaction . Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [ AINews Dec 17 ] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conv…",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.81,
+          "rationale": [
+            "voice",
+            "speech",
+            "audio"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "developer",
+            "repo"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
     {
       "id": "55b303148c2ffaa1",
       "date": "2026-12-20",
@@ -94,60 +203,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": true,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "ed7de18eb2294991",
-      "date": "2026-12-20",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "publishedAt": "2026-12-19T06:17:33.000Z",
-      "content": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [ AINews Dec 2 ] Dec 16 — Gemini Live Duplex 1 and Live 1 . Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [ AINews Dec 16 ] Dec 17 — Inkling Interaction . Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [ AINews Dec 17 ] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conv…",
-      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.81,
-          "rationale": [
-            "voice",
-            "speech",
-            "audio"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "developer",
-            "repo"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
       "whyThisMatters": ""
     },
     {
@@ -2258,43 +2313,6 @@
           "confidence": 0.5700000000000001,
           "rationale": [
             "video"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "a159065fe6bc173c",
-      "date": "2026-09-17",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:joshwoodward",
-      "builderOrOrg": "Josh Woodward",
-      "title": "New updates in @Gemini_Notebook for students, my 2 favorites: 1) Have a live, spoken Q&A with y…",
-      "url": "https://x.com/joshwoodward/status/2099921866014306633",
-      "publishedAt": "2026-09-15T18:02:42.000Z",
-      "content": "New updates in @Gemini_Notebook for students, my 2 favorites: 1) Have a live, spoken Q&A with your class materials in ~100 languages 2) Record lectures and notes on the go, the audio notes save automatically into your chosen notebook As a university student, you can also still get a free Google AI Plan in 140+ countries for bigger limits and access to more Google products!",
-      "summary": "New updates in @Gemini_Notebook for students, my 2 favorites: 1) Have a live, spoken Q&A with your class materials in ~100 languages 2) Record lectures and notes on the go, the audio notes save automatically into your c…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 329,
-        "retweets": 19,
-        "replies": 22
-      },
-      "topics": [
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "audio"
           ],
           "score": 1
         }

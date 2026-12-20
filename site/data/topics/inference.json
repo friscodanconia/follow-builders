@@ -1,8 +1,59 @@
 {
-  "generatedAt": "2026-12-19T00:31:14.763Z",
+  "generatedAt": "2026-12-20T06:41:42.000Z",
   "slug": "inference",
   "label": "Speed & Cost",
   "items": [
+    {
+      "id": "d32c13db8d411e70",
+      "date": "2026-12-20",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Unsupervised Learning",
+      "sourceKey": "podcast:Unsupervised Learning",
+      "builderOrOrg": "Unsupervised Learning",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "url": "https://www.youtube.com/@RedpointAI",
+      "publishedAt": "2026-12-17T13:55:47.000Z",
+      "content": "Speaker 1 | 00:00 - 00:25 This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated more and more computes to the long tail. Speaker 1 | 00:25 - 00:32 Maybe only half of the compute goes to the large concentrated players, and that's why you have all these small neo clouds popping up with a thousand chips here and there. Speaker 2 | 00:36 - 01:05 Neil from Sale Research is one of my favorite Redpoint founders to ask literally any question I have about what's happening in AI. Today on unsupervised learning, I was joined by my colleague Renee Shah to give Neil a laundry list of the top questions in the landscape today. We hit on what's happening in the compute markets post the election and NVIDIA scandal. We talked about his take on Leopold's letter, and and that NVIDIA is challenged by a lot of these better AI chip design models. We talked about how the neocloud market actually evolved and where Neil thinks it's headed over time. Speaker 2 | 01:05 - 01:20 And we hit on a bunch of anything else that was really, top of mind. I I hope you guys have as much fun as I did hearing from Neil on all these topics. I think you'll really enjoy the conversation. Without further ado, curious. So, Neil, I've been excited to have you on unsupervised learning for a while. Speaker 2 | 01:20 - 01:47 I mean, addition to obviously being a a Redpoint portfolio company, you are, like, one of the smartest thinkers, I think, out there on the inference market, on everything happening in the hardware world, on just, like, where this whole ecosystem's going. I feel like things have been especially volatile these these past weeks and months. And so as I was thinking about where to start, I figured... I I think our listeners would just love to get your kind of, like, state of the union today with the midterm elections and a lot of fears around what that means. And then, you know, these rumors that like, wait. Speaker 2 | 01:47 - 01:50 Is... Our compute prices starting to go down? So what is happening in compute today? Speaker 1 | 01:50 - 01:57 Wonderful way to start. Well, delight to be here. Thank you for having me. Yeah. Let's start with the the midterms and what they mean for data centers. Speaker 1 | 01:57 - 02:19 So data centers are changing for sure. It is very unpopular to build a large hulking facility in the middle of a population center. It's gonna be very difficult to get new approvals on that. So a lot of the designs we've had or people have basically gotten approval for in 2027 are gonna proceed as planned. But any net new supply looking a little bit dicey, especially for the larger sizes. Speaker 1 | 02:19 - 02:50 And I think the industry has reacted by trying to become less obtrusive with the data centers. And so one way we've seen this happen is there's a lot of discussion of modular data centers now. This is something that, you know, we've been excited about for quite some time for other reasons, actually. But modular data centers offer this promise that maybe you can just push the data center out to the fringes of of land and and society that people don't actually wanna live near anyway. And so that's one way that we're seeing industry adapt is like, let's just push the data centers out and and deal with the power challenges and networking challenges. Speaker 1 | 02:50 - 03:14 It's easier than getting political approval at this point. Beyond that, I I do think that there is a concern around... Well, all overnight, it seems like 20% of the demand for NVIDIA chips has has gone away. As in we won't be able to sell to a certain class of…",
+      "summary": "Speaker 1 | 00:00 - 00:25 This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, j…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "inference",
+          "label": "Speed & Cost",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "inference"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.52,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.44,
+      "whyThisMatters": ""
+    },
     {
       "id": "9f357905cf693562",
       "date": "2026-12-19",
@@ -2344,58 +2395,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.36,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "0f4a76aea7389c1d",
-      "date": "2026-09-26",
-      "sourceType": "podcast",
-      "sourceGroup": "mirrored",
-      "sourceName": "The MAD Podcast with Matt Turck",
-      "sourceKey": "podcast:The MAD Podcast with Matt Turck",
-      "builderOrOrg": "The MAD Podcast with Matt Turck",
-      "title": "Who Feeds the GPUs? Inside AI's Hidden $30B Layer | Renen Hallak, VAST Data",
-      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
-      "publishedAt": "2026-09-24T11:30:00.000Z",
-      "content": "Speaker 1 | 00:00 - 00:17 Sometimes it scares me. We had a customer, one of these AI clouds, they said we're probably going to need about 500 petabytes over the next three years. Last week, came back to us and said, we're gonna need an extra two exabytes on top of that 500 petabytes. I think in the next ten years, we'll see more difference than we did in the last thousand years. Speaker 2 | 00:17 - 00:30 Hi. I'm Matt Turk. Welcome to the MAD podcast. We talk a lot about AI models on this show, and we talk a lot about compute. But today is about the layer in between, the crucial software infrastructure layer that feeds massive amounts of data to all those GPUs. Speaker 2 | 00:30 - 00:52 My guest today is Renan Halleck, founder and CEO of VAST Data, a company that is surprisingly under the radar considering it's been most recently valued at $30,000,000,000 and powers top AI players like xAI and some of the biggest AI neoclass in the world. Please enjoy my conversation with Renan Halleck. Renan, welcome. Thank you. Alright. Speaker 2 | 00:52 - 01:21 So to anchor this whole conversation, I wanted to start with that mental model from Jensen at NVIDIA that I find so helpful, where, when he describes AI, he uses the analogy of a five layer cake, where you have power at the very bottom and then hardware, then software infrastructure, then models, then applications. So where do you sit in that layer cake? Speaker 1 | 01:21 - 01:32 Right in the middle. That software infrastructure layer is the one that we do, in collaboration of course with the hardware vendors underneath us and with the model builders on top of us. Speaker 2 | 01:32 - 01:38 Yep, so at a high level what does that mean, software infrastructure, in the context of AI building? Speaker 1 | 01:38 - 02:28 Yeah, so everything you would imagine from the old stack we need for this new stack. We need to manage the compute, we need to manage the storage, we need to manage the networking, and then as you go up the stack we need to make sense of all of it, make sense of the data through a database, make sense of the compute through training and inference functions, and as you go even higher up the stack and we shift from training predominantly to inference and agents and reinforced learning, we need more and more tools to enable this new world, make it simple, make it safe, make it fast and scalable and resilient. All of that sits in that middle layer. Sometimes I like to call it software infrastructure, and other times I like to call it the operating system for this new era. Speaker 2 | 02:28 - 02:39 There is a related concept to that five layer cake. That thing may have originated from NVIDIA again, but, like, keeps coming back in conversation, is this idea of AI factory. Speaker 1 | 02:39 - 02:40 Mhmm. Speaker 2 | 02:40 - 02:50 What does that mean? So if you start with a bunch of GPUs, what do you need to add to create an AI factory? Speaker 1 | 02:50 - 04:07 I think even below the GPUs the data centers are looking very different today than they did five years ago. The old stack you had 10 kilowatt racks, today you need 500 kilowatt racks And so you need more power, you need more power density. You need GPUs of course versus CPUs. You need extremely fast networks and very large SSDs rather than 10 gig ethernet and old hard drives. And so every layer of this cake, needs to be redone and from our perspective you need much more data and much faster access to that data because we're no longer analyzing numbers and columns of a database the way you did with big data in the old stack, we're doing pictures and video and sound and natural language and that takes a lot more space and that's before new generative AI data that gets generated and of course all of this compute, all of these GPUs need very fast access to this information whether they're training on it or whether they're running low latency inference functions and so the entirety of the stack is new, and I think the culminatio…",
-      "summary": "Speaker 1 | 00:00 - 00:17 Sometimes it scares me. We had a customer, one of these AI clouds, they said we're probably going to need about 500 petabytes over the next three years. Last week, came back to us and said, we're gonna need an ext…",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "inference",
-          "label": "Speed & Cost",
-          "confidence": 0.69,
-          "rationale": [
-            "inference",
-            "latency"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "video"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.53,
       "whyThisMatters": ""
     }
   ]
