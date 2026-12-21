@@ -1,34 +1,43 @@
 {
-  "generatedAt": "2026-12-21T05:59:00.683Z",
+  "generatedAt": "2026-12-21T07:26:30.201Z",
   "slug": "tool-use",
   "label": "AI Using Tools",
   "items": [
     {
-      "id": "e51aaafc45727a11",
+      "id": "c98f335043fa1021",
       "date": "2026-12-21",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
-      "sourceKey": "x:ryolu_",
-      "builderOrOrg": "Ryo Lu",
-      "title": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats…",
-      "url": "https://x.com/ryolu_/status/2134499713105920390",
-      "publishedAt": "2026-12-20T04:02:43.000Z",
-      "content": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 astra https://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
-      "summary": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 ast…",
+      "sourceKey": "x:levie",
+      "builderOrOrg": "Aaron Levie",
+      "title": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from hav…",
+      "url": "https://x.com/levie/status/2134856154924863991",
+      "publishedAt": "2026-12-21T03:39:05.000Z",
+      "content": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. In a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interactions are bespoke. But in a world of background agents that are kicked off inside of business processes, you can actually figure out how agents are performing for your workflows over time. How well the a…",
+      "summary": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. In a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, becau…",
       "regionTags": [],
       "metrics": {
-        "likes": 126,
-        "retweets": 4,
-        "replies": 14
+        "likes": 311,
+        "retweets": 28,
+        "replies": 80
       },
       "topics": [
         {
-          "slug": "voice",
-          "label": "Voice",
+          "slug": "agents",
+          "label": "AI Assistants",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "voice"
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "enterprise"
           ],
           "score": 1
         },
@@ -37,25 +46,16 @@
           "label": "AI Using Tools",
           "confidence": 0.5700000000000001,
           "rationale": [
-            "browser"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
+            "tools"
           ],
           "score": 1
         }
       ],
       "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
+      "importanceScore": 0.92,
+      "noveltyScore": 1,
       "previouslySelected": false,
-      "digestScore": 0.56,
+      "digestScore": 0.95,
       "whyThisMatters": ""
     },
     {
@@ -251,6 +251,61 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "e51aaafc45727a11",
+      "date": "2026-12-21",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:ryolu_",
+      "builderOrOrg": "Ryo Lu",
+      "title": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats…",
+      "url": "https://x.com/ryolu_/status/2134499713105920390",
+      "publishedAt": "2026-12-20T04:02:43.000Z",
+      "content": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 astra https://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
+      "summary": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 ast…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 126,
+        "retweets": 4,
+        "replies": 14
+      },
+      "topics": [
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "voice"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "browser"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.7,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.56,
       "whyThisMatters": ""
     },
     {
@@ -2330,61 +2385,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "abf726ac4b9e87c9",
-      "date": "2026-10-19",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:levie",
-      "builderOrOrg": "Aaron Levie",
-      "title": "The biggest misread of anyone predicting the end of software engineering was imagining that the…",
-      "url": "https://x.com/levie/status/2111525362446520466",
-      "publishedAt": "2026-10-17T18:30:51.000Z",
-      "content": "The biggest misread of anyone predicting the end of software engineering was imagining that the world only needed a certain amount of software, and bringing automation to the field would reduce the need for labor. Exactly the opposite is happening where essentially most things are actually turning into software. Because agents can use tools, work with computers, write software on the fly, and process data like humans (but far faster), we can now throw “software” at problems that never could rea…",
-      "summary": "The biggest misread of anyone predicting the end of software engineering was imagining that the world only needed a certain amount of software, and bringing automation to the field would reduce the need for labor. Exact…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 806,
-        "retweets": 92,
-        "replies": 116
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tools"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.65,
       "whyThisMatters": ""
     }
   ]
