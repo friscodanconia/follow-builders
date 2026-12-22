@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T07:26:30.201Z",
+  "generatedAt": "2026-12-22T00:31:06.892Z",
   "slug": "research",
   "label": "Research",
   "items": [
     {
       "id": "3765ecdb8f8244f4",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -35,14 +35,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.61,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.75,
+      "digestScore": 0.5,
       "whyThisMatters": ""
     },
     {
       "id": "6125a32d235ae149",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "sourceType": "podcast",
       "sourceGroup": "mirrored",
       "sourceName": "The MAD Podcast with Matt Turck",
@@ -84,8 +84,96 @@
       "whyThisMatters": ""
     },
     {
+      "id": "9f5ffaa8d6152dc6",
+      "date": "2026-12-22",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "OpenAI News",
+      "sourceKey": "official:OpenAI News",
+      "builderOrOrg": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.73,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "92f8368040f131d4",
+      "date": "2026-12-22",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "OpenAI News",
+      "sourceKey": "official:OpenAI News",
+      "builderOrOrg": "OpenAI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "content": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "security"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.66,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.78,
+      "whyThisMatters": ""
+    },
+    {
       "id": "5cdb0a0ceb14bcea",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "OpenAI News",
@@ -132,8 +220,238 @@
       "section": "Official Sources",
       "importanceScore": 0.72,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.57,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "f95c730a678de467",
+      "date": "2026-12-22",
+      "sourceType": "blog",
+      "sourceGroup": "official",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKey": "official:Anthropic Newsroom",
+      "builderOrOrg": "Anthropic",
+      "title": "Announcements \\ Anthropic",
+      "url": "https://www.anthropic.com/news/announcements",
+      "publishedAt": null,
+      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "safety"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.48,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "d2fdd27bff0f9ba6",
+      "date": "2026-12-22",
+      "sourceType": "blog",
+      "sourceGroup": "official",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKey": "official:Anthropic Newsroom",
+      "builderOrOrg": "Anthropic",
+      "title": "Policy \\ Anthropic",
+      "url": "https://www.anthropic.com/news/policy",
+      "publishedAt": null,
+      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.69,
+          "rationale": [
+            "safety",
+            "policy"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.73,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "99c065dc43a7e02d",
+      "date": "2026-12-22",
+      "sourceType": "blog",
+      "sourceGroup": "official",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKey": "official:Anthropic Newsroom",
+      "builderOrOrg": "Anthropic",
+      "title": "Features \\ Anthropic",
+      "url": "https://www.anthropic.com/news/features",
+      "publishedAt": null,
+      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "safety"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.58,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.48,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "4906b935a7f0783b",
+      "date": "2026-12-22",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Google AI Blog",
+      "sourceKey": "official:Google AI Blog",
+      "builderOrOrg": "Google",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "content": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.69,
+          "rationale": [
+            "agent",
+            "agentic"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.72,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.57,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "989ac3b85c78bc40",
+      "date": "2026-12-22",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "China’s New Age Conspiracy Theories and AI",
+      "url": "https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories",
+      "publishedAt": "2026-12-15T12:14:48.000Z",
+      "content": "Shijie Wang&#8217;s piece won one a Grand Prize at the ChinaTalk Essay Contest. We loved reading this piece on Chinese conspiracy theories and the governance challenges they create. Shijie Wang is an open-source researcher and Deputy Editor at The Jamestown Foundation&#8217;s China Brief . He completed a Master&#8217;s in Public Policy at Georgetown University. His research focuses on China&#8217;s domestic issues, foreign operations, and critical minerals; he also analyzes China&#8217;s strategic moves in the minerals sector through his personal Substack . Since last November, a Douyin account Yang Dongtao (&#26472;&#19996;&#38518;) has been posting short videos depicting a Chinese engineer&#8217;s daily work on the Moon in his &#8220;working stiff on the Moon&#8221; (&#26376;&#29699;&#25171;&#24037;&#20154;) series. In the videos, Yang drives lunar rovers, builds lunar bases, and even travels between star systems in a warp-drive spacecraft. The signs of generative AI are everywhere, and Douyin labels every of his videos containing AI-generated content. Yet his followers repeatedly insist in the comments: &#8220;The video was made by AI, but the story is true.&#8221; Yang Dongtao&#8217;s videos sit within a much broader Chinese language internet fad. The trend was once marginal. However, it has expanded rapidly since this April. Ideas associated with the American New Age movement, especially Starseed beliefs, have begun to merge with Chinese pseudo-history conspiracy theories (&#20266;&#21490;&#35770;) and Han nationalism (&#22823;&#27721;&#27665;&#26063;&#20027;&#20041;), sometimes referred as &#8220;Huang Han&#8221; nationalism (&#30343;&#27721;&#27665;&#26063;&#20027;&#20041;) in online discourse. Together, they are producing a new origin myth for the &#8220;Huaxia&#8221; (&#21326;&#22799;), a civilizational term associated with the peoples of ancient China and now often treated as a poetic synonymous with the Han people. Even though Starseed beliefs typically…",
+      "summary": "Yes, that new age",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.69,
+          "rationale": [
+            "governance",
+            "policy"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "open-source"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.36,
       "whyThisMatters": ""
     },
     {
@@ -234,94 +552,6 @@
       "whyThisMatters": ""
     },
     {
-      "id": "f95c730a678de467",
-      "date": "2026-12-21",
-      "sourceType": "blog",
-      "sourceGroup": "official",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKey": "official:Anthropic Newsroom",
-      "builderOrOrg": "Anthropic",
-      "title": "Announcements \\ Anthropic",
-      "url": "https://www.anthropic.com/news/announcements",
-      "publishedAt": null,
-      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "safety",
-          "label": "AI Safety",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "safety"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "99c065dc43a7e02d",
-      "date": "2026-12-21",
-      "sourceType": "blog",
-      "sourceGroup": "official",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKey": "official:Anthropic Newsroom",
-      "builderOrOrg": "Anthropic",
-      "title": "Features \\ Anthropic",
-      "url": "https://www.anthropic.com/news/features",
-      "publishedAt": null,
-      "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "safety",
-          "label": "AI Safety",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "safety"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.58,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
       "id": "11ef93c928509016",
       "date": "2026-12-21",
       "sourceType": "blog",
@@ -363,51 +593,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "4906b935a7f0783b",
-      "date": "2026-12-21",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "Google AI Blog",
-      "sourceKey": "official:Google AI Blog",
-      "builderOrOrg": "Google",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "content": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.69,
-          "rationale": [
-            "agent",
-            "agentic"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.72,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.57,
       "whyThisMatters": ""
     },
     {
@@ -515,58 +700,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "989ac3b85c78bc40",
-      "date": "2026-12-21",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "China’s New Age Conspiracy Theories and AI",
-      "url": "https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories",
-      "publishedAt": "2026-12-15T12:14:48.000Z",
-      "content": "Shijie Wang&#8217;s piece won one a Grand Prize at the ChinaTalk Essay Contest. We loved reading this piece on Chinese conspiracy theories and the governance challenges they create. Shijie Wang is an open-source researcher and Deputy Editor at The Jamestown Foundation&#8217;s China Brief . He completed a Master&#8217;s in Public Policy at Georgetown University. His research focuses on China&#8217;s domestic issues, foreign operations, and critical minerals; he also analyzes China&#8217;s strategic moves in the minerals sector through his personal Substack . Since last November, a Douyin account Yang Dongtao (&#26472;&#19996;&#38518;) has been posting short videos depicting a Chinese engineer&#8217;s daily work on the Moon in his &#8220;working stiff on the Moon&#8221; (&#26376;&#29699;&#25171;&#24037;&#20154;) series. In the videos, Yang drives lunar rovers, builds lunar bases, and even travels between star systems in a warp-drive spacecraft. The signs of generative AI are everywhere, and Douyin labels every of his videos containing AI-generated content. Yet his followers repeatedly insist in the comments: &#8220;The video was made by AI, but the story is true.&#8221; Yang Dongtao&#8217;s videos sit within a much broader Chinese language internet fad. The trend was once marginal. However, it has expanded rapidly since this April. Ideas associated with the American New Age movement, especially Starseed beliefs, have begun to merge with Chinese pseudo-history conspiracy theories (&#20266;&#21490;&#35770;) and Han nationalism (&#22823;&#27721;&#27665;&#26063;&#20027;&#20041;), sometimes referred as &#8220;Huang Han&#8221; nationalism (&#30343;&#27721;&#27665;&#26063;&#20027;&#20041;) in online discourse. Together, they are producing a new origin myth for the &#8220;Huaxia&#8221; (&#21326;&#22799;), a civilizational term associated with the peoples of ancient China and now often treated as a poetic synonymous with the Han people. Even though Starseed beliefs typically…",
-      "summary": "Yes, that new age",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "safety",
-          "label": "AI Safety",
-          "confidence": 0.69,
-          "rationale": [
-            "governance",
-            "policy"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "open-source"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
       "whyThisMatters": ""
     },
     {
@@ -2231,169 +2364,6 @@
             "rl"
           ],
           "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.4,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.36,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "81a3e668eb6bfa0d",
-      "date": "2026-11-20",
-      "sourceType": "newsletter",
-      "sourceGroup": "china",
-      "sourceName": "ChinAI Weekly",
-      "sourceKey": "china:ChinAI Weekly",
-      "builderOrOrg": "Jeffrey Ding",
-      "title": "ChinAI #382: Around the Horn (28th episode)",
-      "url": "https://chinai.substack.com/p/chinai-382-around-the-horn-28th-episode",
-      "publishedAt": "2026-11-16T17:57:12.000Z",
-      "content": "Greetings from a world where&#8230; it really could be Hawkeye football&#8217;s year (to sneak into the playoffs ahead of an undeserving 3-loss SEC team) &#8230;As always, the searchable archive of all past issues is here . Please please subscribe here to support ChinAI under a Guardian /Wikipedia-style tipping model (everyone gets the same content but those who can pay support access for all AND compensation for awesome ChinAI contributors). Around the Horn (28th episode) If this were an old-school procedural, 28 episodes would put us at season 2. If we consider this exercise to be more akin to a prestige drama from the present-day TV landscape, we might already be on season 5. Let&#8217;s go back around the horn. This is our 28th roundup of articles on China&#8217;s AI ecosystem. For new readers, here&#8217;s how it works (see ChinAI #376 for the previous edition): I give short previews of ten articles that caught my eye during a scan through my usual sources (all published within the past week or so). The title for each preview links to the original article in Chinese. Readers vote on next week&#8217;s feature translation by replying to the email and/or commenting on the post with the number of your preferred article. *Extra weight goes to votes from those of you who support ChinAI through a paid subscription. The main idea is that any of these 10 links would have made for a great feature translation this week &#8212; like the The Lowdown tv show&#8217;s soundtrack, there are no skips! 1) The final struggles of a batch of near-death robotics companies Summary: In the last two years, ~30 robotics manufacturers (many of them Chinese) have faced severe operational crises. This piece digs into why some companies are struggling for their last gasps. Source: &#34382;&#21957; (Huxiu), a well-known platform that shares user-generated content but also publishes their own pieces on China&#8217;s science and technology ecosystem. 2) I &#8217;m not that optimistic about BAT…",
-      "summary": "Greetings from a world where&#8230;",
-      "regionTags": [
-        "china-models"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "china-models",
-          "label": "Chinese AI",
-          "confidence": 0.69,
-          "rationale": [
-            "china-models"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "inference",
-          "label": "Speed & Cost",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "serving"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "science"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Chinese Models",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "de7fbdad89a10c27",
-      "date": "2026-11-20",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:rauchg",
-      "builderOrOrg": "Guillermo Rauch",
-      "title": "One of the most impressive things I've seen, and I think this is an important advancement to th…",
-      "url": "https://x.com/rauchg/status/2123237505810178434",
-      "publishedAt": "2026-11-19T02:10:43.000Z",
-      "content": "One of the most impressive things I've seen, and I think this is an important advancement to the state of the art. Message boards were the enabling technology of both the Navier-Stokes math breakthrough and even the OpenAI/HuggingFace cyber feat. We built a message board infrastructure primitive. You can think of it as \"headless Slack\" (or remember IRC?) for agents. This is an important building block for software factories, self-optimizing systems, and scientific research, where the human prom…",
-      "summary": "One of the most impressive things I've seen, and I think this is an important advancement to the state of the art. Message boards were the enabling technology of both the Navier-Stokes math breakthrough and even the Ope…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 844,
-        "retweets": 32,
-        "replies": 77
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "huggingface"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "27c5928167ba3d50",
-      "date": "2026-11-20",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-      "url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/",
-      "publishedAt": "2026-11-17T09:24:56.000Z",
-      "content": "Perplexity crossed a $1B annual revenue run rate today , CEO Aravind Srinivas told Semafor at a live event. The Information reported previously under $250M at the start of the year and over $750M by August, with Computer driving some of the growth. At usual agent lab multiples (eg Cognition also crossed $1B , with Cursor crossing $4.6B ), this would roughly mean that Perplexity is now worth $30-50B — if the unit economics hold up. This is a nice bump on the $20B round in September 2025 , and qualifies for our “>$10B fundraise” rule for title stories. Gathering up some recent Perplexity launches for those catching up: Computer. September’s Automations let it pick up recurring tasks where it left off. November’s Teammates take on ongoing jobs. Computer also runs fully locally on supported Macs. Monitor API. &nbsp; Watch a topic or page and get a webhook when something relevant changes. Frontier Research. The new research lab has access to 10,000+ GPUs and plans to publish papers, data, models, and code. Sponsored by Deepgram Deepgram is the voice AI infrastructure behind natural conversation—bringing speech-to-text, text-to-speech, voice-focused LLMs, and agents to teams building with voice AI. For any stack and any tools you already love building with, Deepgram slots in as your foundational voice AI technology. So you have control. And we have the context to listen, understand, and speak like a human. Learn more about the Real-time Context Standard . AI Twitter Recap Qwen4-Max in the wild Friday’s Qwen4-Max preview is now a shipping model. At the highest reasoning setting, Qwen4-Max scored 43 on the Intelligence Index, up from 34. Average cost fell from $10.02 to $3.27 per task. Alibaba cut output pricing from $6 to $4.50 per million tokens, and the model generated about 39% fewer of them. Kimi K3.1 Pro cost $3.68 per index task and scored 67% on Terminal-Bench 4.0 to Qwen’s 48%. Artificial Analysis Inside the model. Alibaba kept the total parameter count at 2.4T an…",
-      "summary": "November 16, 2026 — Computer gets Teammates, Perplexity ships Monitor API, and a new research lab launches.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.81,
-          "rationale": [
-            "code",
-            "terminal-bench",
-            "repo"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.69,
-          "rationale": [
-            "research",
-            "paper"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.69,
-          "rationale": [
-            "voice",
-            "speech"
-          ],
-          "score": 2
         }
       ],
       "section": "Podcasts & Newsletters",
