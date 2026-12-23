@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T07:39:30.102Z",
+  "generatedAt": "2026-12-23T00:31:12.893Z",
   "slug": "agents",
   "label": "AI Assistants",
   "items": [
     {
       "id": "5ce6243a398ddcb1",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -36,13 +36,13 @@
       "section": "Builders",
       "importanceScore": 0.84,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.65,
       "whyThisMatters": ""
     },
     {
       "id": "d5685d34675c2240",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -82,13 +82,13 @@
       "section": "Builders",
       "importanceScore": 0.84,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.65,
       "whyThisMatters": ""
     },
     {
       "id": "1992d0d971b364a4",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -139,13 +139,13 @@
       "section": "Builders",
       "importanceScore": 0.84,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.65,
       "whyThisMatters": ""
     },
     {
       "id": "728da87278622fdd",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "podcast",
       "sourceGroup": "mirrored",
       "sourceName": "Latent Space",
@@ -195,8 +195,61 @@
       "whyThisMatters": ""
     },
     {
+      "id": "ee2f9ed2b736d0d8",
+      "date": "2026-12-23",
+      "sourceType": "newsletter",
+      "sourceGroup": "official",
+      "sourceName": "Google DeepMind Blog",
+      "sourceKey": "official:Google DeepMind Blog",
+      "builderOrOrg": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "security"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Official Sources",
+      "importanceScore": 0.8,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.87,
+      "whyThisMatters": ""
+    },
+    {
       "id": "4906b935a7f0783b",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Google AI Blog",
@@ -235,8 +288,220 @@
       "section": "Official Sources",
       "importanceScore": 0.72,
       "noveltyScore": 0.3,
-      "previouslySelected": false,
+      "previouslySelected": true,
       "digestScore": 0.57,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "77fced2657df4cc9",
+      "date": "2026-12-23",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "publishedAt": "2026-12-21T19:58:55.000Z",
+      "content": "Open video on YouTube ↗ Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies. A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth. Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats. The 4-million-line chart the internet made fun of A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written…",
+      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.81,
+          "rationale": [
+            "post-training",
+            "rl",
+            "reinforcement learning"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "coding",
+            "code"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "c7a95ff4a7617476",
+      "date": "2026-12-23",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "content": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are writing code again YC becoming an early customer of its own startups Building AI avatars of YC partners GPU access for YC startups and data centers in space How founders can go from zero to $2M ARR during a YC batch Why founders can now pivot several times in one batch Hard tech’s growing share of YC startups Chapters 0:00 Cold open 0:48 Introducing Jared Friedman 1:45 The viral YC codebase chart 4:49 How YC built its internal software 6:03 Inside Bookface 12:43 Software tools for founders 17:28 YC partners writing code 20:57 YC as a customer 24:38 AI avatars of YC partners 36:37 GPU access 43:19 StarCloud 46:10 AI-native startup batches 49:11 Faster pivots 57:48 Agent Phone 1:01:46 Hard tech’s rise Jared Friedman · Y Combinator",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI cod…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "coding",
+            "code"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "tool-use",
+          "label": "AI Using Tools",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "tools"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "ed7de18eb2294991",
+      "date": "2026-12-23",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "content": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [ AINews Dec 2 ] Dec 16 — Gemini Live Duplex 1 and Live 1 . Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [ AINews Dec 16 ] Dec 17 — Inkling Interaction . Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [ AINews Dec 17 ] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conv…",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.81,
+          "rationale": [
+            "voice",
+            "speech",
+            "audio"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "developer",
+            "repo"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "cd1f276b9e14be03",
+      "date": "2026-12-23",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "content": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie , the company’s “always-on, autonomous agent for enterprise work.” Databricks also announced $4 billion in strategic funding at a $236B valuation . For a company that initially began in the big data era of the 2010s, it has been growing remarkably well in the AI era — it’s surpassed an $8 billion revenue run-rate , an increase of more than 70% year-over-year. Crucially, Databricks says the latest funding will be used to advance Genie and Unity Ontology , an indication that Databricks is going all-in on enterprise agents. This is no longer just a data lakes company!&nbsp; Unity Ontology architecture; diagram by Databricks To understand how Genie and Unity Ontology work together, we spoke with Genie product lead, Ken Wong . Using Genie and Unity Ontology When Wong starts every work day, he does a “vibe check” with his agent. Because Genie is connected to Databricks’ product usage data and Slack, it will correlate business data with Slack conversations — across both internal channels and external discussions with customers. “Over the last…let’s call it three months, [Genie] has developed this understanding of how these conversations map to individuals and topics that I care about,” he explained. “And it'll actually draft up emails and Slacks for me to go ping different groups inside the organization about these different hot topics.” He joked that Genie is more articulate than him, but more importantly “has a much more complete view of the business than I do.” That wider view is courtesy of Unity Ontology. The Databricks “Data + AI Platform”; diagram via Databricks website Databricks describes Unity Ontology as “an open, governed context layer that every business can own.” On the open sourcing, Databricks stated that an initial implementation of Unity Ontology has b…",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.69,
+          "rationale": [
+            "agent",
+            "autonomous"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "enterprise"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "open-source"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.62,
+      "noveltyScore": 0.3,
+      "previouslySelected": false,
+      "digestScore": 0.51,
       "whyThisMatters": ""
     },
     {
@@ -291,218 +556,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.63,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "77fced2657df4cc9",
-      "date": "2026-12-22",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "publishedAt": "2026-12-21T19:58:55.000Z",
-      "content": "Open video on YouTube ↗ Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies. A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth. Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats. The 4-million-line chart the internet made fun of A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written…",
-      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.81,
-          "rationale": [
-            "post-training",
-            "rl",
-            "reinforcement learning"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "coding",
-            "code"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "c7a95ff4a7617476",
-      "date": "2026-12-22",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "url": "https://latent.space/p/yc-ai/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "content": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are writing code again YC becoming an early customer of its own startups Building AI avatars of YC partners GPU access for YC startups and data centers in space How founders can go from zero to $2M ARR during a YC batch Why founders can now pivot several times in one batch Hard tech’s growing share of YC startups Chapters 0:00 Cold open 0:48 Introducing Jared Friedman 1:45 The viral YC codebase chart 4:49 How YC built its internal software 6:03 Inside Bookface 12:43 Software tools for founders 17:28 YC partners writing code 20:57 YC as a customer 24:38 AI avatars of YC partners 36:37 GPU access 43:19 StarCloud 46:10 AI-native startup batches 49:11 Faster pivots 57:48 Agent Phone 1:01:46 Hard tech’s rise Jared Friedman · Y Combinator",
-      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI cod…",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "coding",
-            "code"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "tool-use",
-          "label": "AI Using Tools",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "tools"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "ed7de18eb2294991",
-      "date": "2026-12-22",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "publishedAt": "2026-12-19T06:17:33.000Z",
-      "content": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [ AINews Dec 2 ] Dec 16 — Gemini Live Duplex 1 and Live 1 . Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [ AINews Dec 16 ] Dec 17 — Inkling Interaction . Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [ AINews Dec 17 ] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conv…",
-      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.81,
-          "rationale": [
-            "voice",
-            "speech",
-            "audio"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "developer",
-            "repo"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.54,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.46,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "cd1f276b9e14be03",
-      "date": "2026-12-22",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "Latent Space Newsletter",
-      "sourceKey": "editorial:Latent Space Newsletter",
-      "builderOrOrg": "Latent Space",
-      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "url": "https://latent.space/p/databricks-unity-ontology/",
-      "publishedAt": "2026-12-18T17:59:00.000Z",
-      "content": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie , the company’s “always-on, autonomous agent for enterprise work.” Databricks also announced $4 billion in strategic funding at a $236B valuation . For a company that initially began in the big data era of the 2010s, it has been growing remarkably well in the AI era — it’s surpassed an $8 billion revenue run-rate , an increase of more than 70% year-over-year. Crucially, Databricks says the latest funding will be used to advance Genie and Unity Ontology , an indication that Databricks is going all-in on enterprise agents. This is no longer just a data lakes company!&nbsp; Unity Ontology architecture; diagram by Databricks To understand how Genie and Unity Ontology work together, we spoke with Genie product lead, Ken Wong . Using Genie and Unity Ontology When Wong starts every work day, he does a “vibe check” with his agent. Because Genie is connected to Databricks’ product usage data and Slack, it will correlate business data with Slack conversations — across both internal channels and external discussions with customers. “Over the last…let’s call it three months, [Genie] has developed this understanding of how these conversations map to individuals and topics that I care about,” he explained. “And it'll actually draft up emails and Slacks for me to go ping different groups inside the organization about these different hot topics.” He joked that Genie is more articulate than him, but more importantly “has a much more complete view of the business than I do.” That wider view is courtesy of Unity Ontology. The Databricks “Data + AI Platform”; diagram via Databricks website Databricks describes Unity Ontology as “an open, governed context layer that every business can own.” On the open sourcing, Databricks stated that an initial implementation of Unity Ontology has b…",
-      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.69,
-          "rationale": [
-            "agent",
-            "autonomous"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "enterprise"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "open-source"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.62,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.51,
       "whyThisMatters": ""
     },
     {
@@ -2361,43 +2414,6 @@
       "importanceScore": 0.84,
       "noveltyScore": 0.3,
       "previouslySelected": true,
-      "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "af1866c3295fbb5c",
-      "date": "2026-11-20",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:amasad",
-      "builderOrOrg": "Amjad Masad",
-      "title": "Having a contract with your agent is a paradigm I expect many will copy from us https://t.co/ye…",
-      "url": "https://x.com/amasad/status/2123535362568134894",
-      "publishedAt": "2026-11-19T21:54:18.000Z",
-      "content": "Having a contract with your agent is a paradigm I expect many will copy from us https://t.co/ye6WQLu6Xq",
-      "summary": "Having a contract with your agent is a paradigm I expect many will copy from us https://t.co/ye6WQLu6Xq",
-      "regionTags": [],
-      "metrics": {
-        "likes": 75,
-        "retweets": 4,
-        "replies": 35
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
       "digestScore": 0.65,
       "whyThisMatters": ""
     }
