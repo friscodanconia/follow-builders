@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T07:26:14.459Z",
+  "generatedAt": "2026-12-24T00:31:15.009Z",
   "slug": "agents",
   "label": "AI Assistants",
   "items": [
     {
       "id": "a14b08d95cfc058f",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -44,14 +44,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.84,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.9,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.65,
       "whyThisMatters": ""
     },
     {
       "id": "2588cfd8fc2ec380",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -99,14 +99,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.92,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.95,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.7,
       "whyThisMatters": ""
     },
     {
       "id": "2fed45c89af68045",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -146,14 +146,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.92,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.95,
+      "digestScore": 0.7,
       "whyThisMatters": ""
     },
     {
       "id": "fb0b21eb8383e4b8",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -183,14 +183,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.7,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.8,
+      "digestScore": 0.56,
       "whyThisMatters": ""
     },
     {
       "id": "598fabe568b974bd",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -220,14 +220,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.84,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.9,
+      "digestScore": 0.65,
       "whyThisMatters": ""
     },
     {
       "id": "b1acab9687da546f",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -257,14 +257,14 @@
       ],
       "section": "Builders",
       "importanceScore": 0.84,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.9,
+      "digestScore": 0.65,
       "whyThisMatters": ""
     },
     {
       "id": "ee2f9ed2b736d0d8",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Google DeepMind Blog",
@@ -317,7 +317,7 @@
     },
     {
       "id": "4906b935a7f0783b",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Google AI Blog",
@@ -361,8 +361,115 @@
       "whyThisMatters": ""
     },
     {
+      "id": "2a7ffdd7ad64c8a6",
+      "date": "2026-12-24",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "content": "It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive , and the global spread of dots (its personal agents). In all these products, OpenAI has provided more ways for developers to change their workflows. So we thought who better to talk to than Vaibhav “VB” Srivastav , OpenAI’s Developer Experience and Community Lead for EMEA . We discuss best practices for long-running agentic workloads in GPT-6.3, how Skydive might change how developers create apps in 2027, and how VB uses his dot every day. Sponsored by Union.ai 2027 will be the year of sovereign AI. Are you ready? Build a sovereign AI factory in your own cloud, where you control your agents, models and data. Process data, train models and evaluate performance on infrastructure you own Union.ai ’s infrastructure-aware runtime adapts to available compute resources and enables workflows to recover from failures without re-running completed work. Try Union.ai free for 30 days through Google Cloud or AWS Marketplace. How best to use Persistent Mode The most interesting feature in GPT-6.3 Astra was the new ‘persistent mode’ in Codex (also available in the Responses API). It allows developers to spin up a single task that can “work independently for hours, sometimes for more than a day,” reasoning about the task’s progress while it works. Srivastav argued that ‘persistent mode’ represents a substantial evolution in how agentic coding has been done up till now. “A year back, models had this issue wherein they would — no matter what task you give to them — they would at best spend like half an hour, or 45 minutes, on a particular task, and then just give up…or just sort of early stop,” he said. The “bandaid solution,” he continued, had been goal mode in agentic coding, which involved an agent working towards a pre-defined outcome through turns . But as Srivastav explained, this approach “is qui…",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.81,
+          "rationale": [
+            "coding",
+            "code",
+            "developer"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.69,
+          "rationale": [
+            "agent",
+            "agentic"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "reasoning",
+          "label": "AI Thinking",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "reasoning"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.7,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "d79a56a21ed1e23e",
+      "date": "2026-12-24",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "[AINews] The $100M market for your company&apos;s data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "content": "During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open . However the GTM never quite matched up to Devin/Factory/other agent labs , and so an acquisition was always on the radar as a possible outcome. Yesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages . By our back-of-the-envelope math , that’s over $1,000 per GitHub star and ~$4M per engineer ( 28 people including the founders). micro1 said that they were already one of OpenHands’ largest customers, using real agent runs from OpenHands to build training environments and evals for the labs. But why buy the company? What’s a startup’s history worth? Last month, in Inside the exploding Coding Data Market , we asked G2i’s Gabe Greenberg “if I have a YC startup that is dying, should I just, like, sell my data?” The answer was “probably”, specifically startups with more than 10 people, a few terabytes of data and, crucially, the same project across multiple tools (eg correlated trajectory from Slack to email to HubSpot). Whole-company data purchases are also an interesting environment for RL in that they are human data made without the express intent of being observed - in other words, realistic, messy, yet genuine. While it may seem alarming for those new to the concept, the history of using whole-company data in AI goes back to the Enron emails dataset and is more alive than ever today. In other words, live data happens to be immune to the “Heisenberg principle” that creation of RL tasks is changed by the knowledge that this work is done specifically for creating RL tasks… which of course no real user does. Other similar recent datapoints on startup data: ~$25K for &nbsp; Keelan Miskell’s startup codebase . Another ~$15K for its Google, Notion, Figma and Slac…",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "coding",
+            "code"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.69,
+          "rationale": [
+            "open source",
+            "github"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.54,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.7,
+      "whyThisMatters": ""
+    },
+    {
       "id": "77fced2657df4cc9",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "Latent Space Newsletter",
@@ -416,7 +523,7 @@
     },
     {
       "id": "c7a95ff4a7617476",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sourceType": "newsletter",
       "sourceGroup": "editorial",
       "sourceName": "Latent Space Newsletter",
@@ -2320,80 +2427,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": true,
       "digestScore": 0.59,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "52b1cbbaa9753e9e",
-      "date": "2026-12-15",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:levie",
-      "builderOrOrg": "Aaron Levie",
-      "title": "Gaming, animation, film, architecture, physical product design, marketing, and many other creat…",
-      "url": "https://x.com/levie/status/2132346105824502059",
-      "publishedAt": "2026-12-14T05:25:03.000Z",
-      "content": "Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are about to undergo massive transformation because of what agents can now do. We now have the ability to get the highest quality content, produced at a fraction of the cost, and in a fraction of the time. While some of these categories don’t have the same non-zero sum aspects of software (people can only consume so much media or products per day), there are many lessons from software t…",
-      "summary": "Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are about to undergo massive transformation because of what agents can now do. We now have the ability to get…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 89,
-        "retweets": 12,
-        "replies": 36
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "28f0f6d8ce032155",
-      "date": "2026-12-15",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:garrytan",
-      "builderOrOrg": "Garry Tan",
-      "title": "This is a real thing And also... you still have moats. Your taste. Your agency. Your personal a…",
-      "url": "https://x.com/garrytan/status/2132175412239483178",
-      "publishedAt": "2026-12-13T18:06:46.000Z",
-      "content": "This is a real thing And also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output. You really should be making your own gstack. You should be using gbrain. https://t.co/eiWLn16vv2",
-      "summary": "This is a real thing And also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output. You really should be making your own…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 2400,
-        "retweets": 98,
-        "replies": 180
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.84,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.65,
       "whyThisMatters": ""
     }
   ]
