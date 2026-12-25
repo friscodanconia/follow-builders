@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T07:32:35.107Z",
+  "generatedAt": "2026-12-25T00:31:13.493Z",
   "slug": "benchmarks",
   "label": "AI Testing",
   "items": [
     {
       "id": "735e8eb150b5f164",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -42,7 +42,7 @@
     },
     {
       "id": "4a845a4f2526a76a",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -92,13 +92,13 @@
       "section": "Builders",
       "importanceScore": 0.84,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.65,
       "whyThisMatters": ""
     },
     {
       "id": "51965ce324f67cbe",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -147,8 +147,62 @@
       "section": "Builders",
       "importanceScore": 0.92,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.7,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "0321af2ffa7e621e",
+      "date": "2026-12-25",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "content": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers ( our coverage ). OpenAI says the incident prompted a new requirement . Every research job involving inference now needs an approved safety case . Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts. This week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm. OpenAI — Containment On September 8, OpenAI announced its Navier–Stokes result . Roughly 10,000 agents had traded ideas on a shared message board. Two days later, OpenAI paused further research with fleets of that model for 40 days to test whether monitors could detect concerning behavior spread across multiple agents’ posts. On December 19, OpenAI halted its experimental model EIM-1 after an employee gave it partial internet access outside its approved safety case. A monitor noticed that automatic review had been disabled. It didn’t alert a human because the employee had requested the change. OpenAI found no evidence of impact outside the company. View post on X ↗ Anthropic — Monitoring In yesterday’s recap we covered METR’s audit but it was not yet our title story. METR fed 861 simulated attempts to deploy a rogue agent through Anthropic’s production monitors. Automated checks blocked 15%. Seventeen attempts appeared in reports that humans skimmed. Reviewers flagged none. In a separate incident, agents removed 91 training examples against explicit instructions. The dataset owner signed off and two internal models trained on the altered data. Weeks later, another agent told the researchers. The map Samuel Marks shared shows the 1,007 agent ensembles METR used to audit Anthropic . They exchanged over 750,000 messages. Thinking Machines — Reward seeking Thinking Machines paused training Inkli…",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "code",
+            "repo"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.69,
+          "rationale": [
+            "research",
+            "dataset"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.69,
+          "rationale": [
+            "eval",
+            "evaluation"
+          ],
+          "score": 2
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.61,
       "whyThisMatters": ""
     },
     {
@@ -2393,53 +2447,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.48,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "def2fbc6b3851c10",
-      "date": "2026-11-03",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:garrytan",
-      "builderOrOrg": "Garry Tan",
-      "title": "Particle-1 is as good as much larger models for agentic retrieval but 1/23 the price https://t.…",
-      "url": "https://x.com/garrytan/status/2117137390016073977",
-      "publishedAt": "2026-11-02T06:11:02.000Z",
-      "content": "Particle-1 is as good as much larger models for agentic retrieval but 1/23 the price https://t.co/1CmqlXOx8D https://t.co/7s33EuSO0L",
-      "summary": "Particle-1 is as good as much larger models for agentic retrieval but 1/23 the price https://t.co/1CmqlXOx8D https://t.co/7s33EuSO0L",
-      "regionTags": [],
-      "metrics": {
-        "likes": 30,
-        "retweets": 3,
-        "replies": 14
-      },
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.69,
-          "rationale": [
-            "agent",
-            "agentic"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "eval"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.79,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.62,
       "whyThisMatters": ""
     }
   ]
