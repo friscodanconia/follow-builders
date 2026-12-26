@@ -1,62 +1,8 @@
 {
-  "generatedAt": "2026-12-26T06:21:39.198Z",
+  "generatedAt": "2026-12-26T07:27:20.752Z",
   "slug": "research",
   "label": "Research",
   "items": [
-    {
-      "id": "b30681a3eedf5aee",
-      "date": "2026-12-26",
-      "sourceType": "podcast",
-      "sourceGroup": "mirrored",
-      "sourceName": "Latent Space",
-      "sourceKey": "podcast:Latent Space",
-      "builderOrOrg": "Latent Space",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "url": "https://www.youtube.com/@LatentSpacePod",
-      "publishedAt": "2026-12-24T19:22:22.000Z",
-      "content": "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point. We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scale. I think something like 10% of GDP growth last year was inference. Like, single-digit percentage of GDP growth last year was file read-to-cache write [laughs]. You have to delete the product constantly. Every insight is a depreciating asset. Every time you come up with some way to make your product better, you have three months before it doesn't matter anymore. But if you were to create a validator that was 5% better than Greptyle and, like, it really was consistently 5% better, I, I think you would actually be a real threat to us in a way that- Mm. That you maybe wouldn't be to the labs 'cause we want a large heavily regulated bank to be able to automerge a change to flow of funds. Like, this is how we articulate it. Like, the day that's done, like, validation is solved. Hey, everyone. I am excited to bring to you our Christmas Eve episode. Our team's actually still working. This is the new studio. We're excited to have a more permanent home. Today, we're diving into the story of Greptyle, which has now raised a Series B and launched version 6 as of yesterday, so they also work during the holiday weeks. I think a code review market in general is something that we've never really covered in that much detail. We've maybe mentioned Devin Review. We've mentioned in our first CloudCode episode that you should use CloudCode for code review. Like, if you don't actually know how much people spend on code review and how many tokens are consumed by code review bots, this is one of the most shockingly competitive but also high-volume use cases of coding models. Those of you who subscribe to our newsletter, subscribe please, will remember at the start of the year where we published this thing where we predicted the death of the code review, which is kind of like the next logical conclusion after you increasingly trust more and more agents to do more and more of the software development life cycle. They also announced validation bench with Greptyle v6. Obviously, it's a benchmark that they made, so by sheer coincidence, they look the best on it compared to their competitors. But it is open source, and so anyone can come along and contribute it, extend it, criticize it, and I think that's very important for openness of the field in general. So if you haven't really tried the coding review agents, you might be surprised to learn that some of the more advanced customers have multiple coding review agents. Some of them really believe in the idea that you need a different model or different harness to evaluate the bugs created by the harness or just a specialist harness that is dedicated to code review that is tuned to finding the bugs that normal coding agents produce. So code review bots are increasingly part of the AI engineering toolkit that I expect to be required in 2027, and I'm excited to cover more of that and go into a little bit more detail about how they're built. For this holiday episode, I'm very excited to work with a new sponsor, GiveDirectly, a nonprofit that lets you send cash straight to families in extreme poverty. As we are celebrating and thinking back on our year, we should also be thinking a little bit about those less fortunate than us but also trying to be effective. I think anyone listening, whether you're an engineer, researcher, or founder, cares a lot about effective giving. Not necessarily effective altruism, but just effective giving in all sense of the word. Many charities give out things instead of choice. They decide for people in need what they'll get: a goat, a well, mosquito net, or old shoes. Direct cash hands that decision back to them. Only cash lets families meet their own needs on their own terms. That's GiveDirectly's model. They give families in rural Africa a o…",
-      "summary": "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point. We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scal…",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "coding",
-            "code"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "open-source",
-          "label": "Open Source",
-          "confidence": 0.69,
-          "rationale": [
-            "open source",
-            "github"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.69,
-          "rationale": [
-            "research",
-            "finding"
-          ],
-          "score": 2
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.52,
-      "noveltyScore": 0.3,
-      "previouslySelected": true,
-      "digestScore": 0.44,
-      "whyThisMatters": ""
-    },
     {
       "id": "f95c730a678de467",
       "date": "2026-12-26",
@@ -340,6 +286,60 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.36,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "b30681a3eedf5aee",
+      "date": "2026-12-26",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Latent Space",
+      "sourceKey": "podcast:Latent Space",
+      "builderOrOrg": "Latent Space",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-24T19:22:22.000Z",
+      "content": "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point. We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scale. I think something like 10% of GDP growth last year was inference. Like, single-digit percentage of GDP growth last year was file read-to-cache write [laughs]. You have to delete the product constantly. Every insight is a depreciating asset. Every time you come up with some way to make your product better, you have three months before it doesn't matter anymore. But if you were to create a validator that was 5% better than Greptyle and, like, it really was consistently 5% better, I, I think you would actually be a real threat to us in a way that- Mm. That you maybe wouldn't be to the labs 'cause we want a large heavily regulated bank to be able to automerge a change to flow of funds. Like, this is how we articulate it. Like, the day that's done, like, validation is solved. Hey, everyone. I am excited to bring to you our Christmas Eve episode. Our team's actually still working. This is the new studio. We're excited to have a more permanent home. Today, we're diving into the story of Greptyle, which has now raised a Series B and launched version 6 as of yesterday, so they also work during the holiday weeks. I think a code review market in general is something that we've never really covered in that much detail. We've maybe mentioned Devin Review. We've mentioned in our first CloudCode episode that you should use CloudCode for code review. Like, if you don't actually know how much people spend on code review and how many tokens are consumed by code review bots, this is one of the most shockingly competitive but also high-volume use cases of coding models. Those of you who subscribe to our newsletter, subscribe please, will remember at the start of the year where we published this thing where we predicted the death of the code review, which is kind of like the next logical conclusion after you increasingly trust more and more agents to do more and more of the software development life cycle. They also announced validation bench with Greptyle v6. Obviously, it's a benchmark that they made, so by sheer coincidence, they look the best on it compared to their competitors. But it is open source, and so anyone can come along and contribute it, extend it, criticize it, and I think that's very important for openness of the field in general. So if you haven't really tried the coding review agents, you might be surprised to learn that some of the more advanced customers have multiple coding review agents. Some of them really believe in the idea that you need a different model or different harness to evaluate the bugs created by the harness or just a specialist harness that is dedicated to code review that is tuned to finding the bugs that normal coding agents produce. So code review bots are increasingly part of the AI engineering toolkit that I expect to be required in 2027, and I'm excited to cover more of that and go into a little bit more detail about how they're built. For this holiday episode, I'm very excited to work with a new sponsor, GiveDirectly, a nonprofit that lets you send cash straight to families in extreme poverty. As we are celebrating and thinking back on our year, we should also be thinking a little bit about those less fortunate than us but also trying to be effective. I think anyone listening, whether you're an engineer, researcher, or founder, cares a lot about effective giving. Not necessarily effective altruism, but just effective giving in all sense of the word. Many charities give out things instead of choice. They decide for people in need what they'll get: a goat, a well, mosquito net, or old shoes. Direct cash hands that decision back to them. Only cash lets families meet their own needs on their own terms. That's GiveDirectly's model. They give families in rural Africa a o…",
+      "summary": "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point. We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scal…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.69,
+          "rationale": [
+            "coding",
+            "code"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "open-source",
+          "label": "Open Source",
+          "confidence": 0.69,
+          "rationale": [
+            "open source",
+            "github"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.69,
+          "rationale": [
+            "research",
+            "finding"
+          ],
+          "score": 2
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.52,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.44,
       "whyThisMatters": ""
     },
     {
