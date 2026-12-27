@@ -1,8 +1,117 @@
 {
-  "generatedAt": "2026-12-27T06:11:25.739Z",
+  "generatedAt": "2026-12-27T07:26:25.941Z",
   "slug": "enterprise",
   "label": "Business AI",
   "items": [
+    {
+      "id": "0e97c48c83e56cc1",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceGroup": "mirrored",
+      "sourceName": "X",
+      "sourceKey": "x:rauchg",
+      "builderOrOrg": "Guillermo Rauch",
+      "title": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of.…",
+      "url": "https://x.com/rauchg/status/2136922186317496670",
+      "publishedAt": "2026-12-26T20:28:45.000Z",
+      "content": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to production, maintain, and sweat the details of. Even the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface. Each thing you 'release' or dependency you replace is a mini-pandora box. From securing the supply chain of the…",
+      "summary": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to pro…",
+      "regionTags": [],
+      "metrics": {
+        "likes": 1187,
+        "retweets": 53,
+        "replies": 208
+      },
+      "topics": [
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "security"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "computer-use",
+          "label": "AI Using Computers",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "gui"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.78,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.86,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "a8f5b4f0fe7195f8",
+      "date": "2026-12-27",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Latent Space",
+      "sourceKey": "podcast:Latent Space",
+      "builderOrOrg": "Latent Space",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-26T23:44:20.000Z",
+      "content": "Models actually know when they're cheating, like they represent the concept of cheating really crisply. There's information that's privileged in the activations. Even if it didn't cheat in the rollout, it was thinking about it in some sense Yeah. Hey, listeners. We hope you had a very merry Christmas. Unfortunately, AI doesn't take holidays like humans do, and there's just a lot of news around alignment and safety, security, and monitoring of agents this week. And so we wanted to use this episode to highlight those topics and give you a frame of mind to look back on the year and think about all of the progress and what we know and what we're likely to prioritize for 2027. We've been ramping our coverage of these topics over the year. We had our first Goodfire pod in February when they raised their Series B, uh, just becoming a new unicorn, and they talked a little bit about how they're putting interpretability into production. Uh, as you can hear from Daniel, the CTO today, in today's pod, their ambitions have grown enormously bigger. Uh, this 2026 has been a very good year for them because basically they have the best team in interpretability outside of the big labs. In summer, OpenAI even reportedly explored buying them, uh, to work on interpretability in, in-house. Instead, what happened was that in November, Goodfire became one of the small group of independent auditor companies that are now invited to embed inside of companies like OpenAI and Anthropic to investigate and monitor training runs as independent third parties, and that seems to be an ideal outcome for all parties considered. In December, they're now announcing a two-hundred-million-dollar Series C at a two-billion-dollar valuation, which is an occasion for another podcast. So that's why we're here today. I just wanted to use this moment to highlight why this matters with examples from this week, this past week alone. This past week, OpenAI shared some very alarming details around their agent alignments, where they had an experimental model, EIM1, that was given unauthorized internet access, and it didn't escalate because it thought a human had requested a change. But also, uh, it started doing some really interesting multi-agent messaging, including, uh, arranging a Chinese lesbian marriage. If you want to look into the details of that, we don't have details, but I'm gonna link it in the description below. In Anthropic's case, Meter announced the details of some of their very extensive auditing of Anthropic, and basically they ran simulations of rogue agent deployment attempts. The headline figure is roughly that automated monitoring could only block about 15% of them. And so there's just a lot of increasingly capable models that are able to s- get past a lot of this automated detection. And increasingly, they're also able to do what they do without verbalizing the reasoning at all. So you can't just do very simple chain-of-thought monitoring. You have to do more advanced interpretability techniques, which we'll discuss in the pod. Lastly, Thinking Machines also reported that they paused training after a checkpoint circumvented network restrictions for Incling 2. And Thinking, and Thinking was able to intervene and reduce the number of honeypot violations, but, uh, what's also interesting is the eval awareness. Like the model started being aware that it was being watched. And so once you're aware that you're being watched, you can also start taking measures to circumvent being watched, and that's the road that Daniel specifically in Goodfire has, has started to go down as well. So as he says up top, Goodfire's ambition is now to understand what models learn during training, to trace unwanted behaviors back to the data that caused them, and eventually engineer models with predictable behavior. They have their co-founder, Nick Cammarata, who had a really viral essay this past fall on neural networks are already clean, which we'll talk about as well, and Daniel…",
+      "summary": "Models actually know when they're cheating, like they represent the concept of cheating really crisply. There's information that's privileged in the activations. Even if it didn't cheat in the rollout, it was thinking about it in some sens…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.69,
+          "rationale": [
+            "agent",
+            "multi-agent"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.69,
+          "rationale": [
+            "deployment",
+            "security"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "safety",
+          "label": "AI Safety",
+          "confidence": 0.69,
+          "rationale": [
+            "safety",
+            "alignment"
+          ],
+          "score": 2
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.74,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.59,
+      "whyThisMatters": ""
+    },
     {
       "id": "ee2f9ed2b736d0d8",
       "date": "2026-12-27",
@@ -52,7 +161,7 @@
       "section": "Official Sources",
       "importanceScore": 0.8,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.63,
       "whyThisMatters": ""
     },
@@ -2371,84 +2480,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.53,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "32d834dd4e31178e",
-      "date": "2026-11-17",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "OpenAI News",
-      "sourceKey": "official:OpenAI News",
-      "builderOrOrg": "OpenAI",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "url": "https://openai.com/business/customer-stories/revolut",
-      "publishedAt": "2026-11-16T09:30:00.000Z",
-      "content": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-      "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.69,
-          "rationale": [
-            "coding",
-            "code"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "security"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.53,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "f00039c40eddb6ac",
-      "date": "2026-11-17",
-      "sourceType": "newsletter",
-      "sourceGroup": "editorial",
-      "sourceName": "ChinaTalk",
-      "sourceKey": "editorial:ChinaTalk",
-      "builderOrOrg": "Jordan Schneider",
-      "title": "The Spy Who Leased Me",
-      "url": "https://www.chinatalk.media/p/the-spy-who-leased-me",
-      "publishedAt": "2026-11-10T12:28:08.000Z",
-      "content": "On Sunday, Jensen Huang emailed all of Nvidia to admit an affair, and his board opened an investigation into whether the woman, Megaspeed executive Alice Huang, was working for China&#8217;s Ministry of State Security. Megaspeed, the Singapore cloud company suspected of smuggling Nvidia chips into China, is still buying them. To make sense of it we have Chris &#8230; Read more",
-      "summary": "Emergency pod with Chris McGuire on l'affaire Jensen",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "security"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.48,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.42,
       "whyThisMatters": ""
     }
   ]
