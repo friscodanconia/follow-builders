@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:26:25.497Z",
+  "generatedAt": "2026-12-28T00:31:03.881Z",
   "articles": [
     {
       "id": "eb1bf3e3cf4921c8",
@@ -212,6 +212,21 @@
       "content": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems."
     },
     {
+      "id": "5cfed3a14a17f22c",
+      "name": "Google DeepMind Blog",
+      "sourceGroup": "official",
+      "sourceType": "newsletter",
+      "builderOrOrg": "Google DeepMind",
+      "regionTags": [
+        "us-model-labs"
+      ],
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "content": "",
+      "publishedAt": "2026-12-27T14:50:31.000Z"
+    },
+    {
       "id": "ee2f9ed2b736d0d8",
       "name": "Google DeepMind Blog",
       "sourceGroup": "official",
@@ -270,21 +285,6 @@
       "summary": "",
       "content": "",
       "publishedAt": "2026-12-15T18:01:30.000Z"
-    },
-    {
-      "id": "a1b987ab22181645",
-      "name": "Google DeepMind Blog",
-      "sourceGroup": "official",
-      "sourceType": "newsletter",
-      "builderOrOrg": "Google DeepMind",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "content": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "id": "a2b40baac505df51",
@@ -736,7 +736,7 @@
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "url": "https://latent.space/p/goodfire-2/",
       "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-      "content": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations. On Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 1:04:02 , Daniel explains why a false positive can be the most interesting part of a run. We caught up with Daniel Balsam ( @DanJBalsam ), co-founder and CTO of Goodfire ( @GoodfireAI ), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it? In this episode How to test alignment by leaving a loophole open and seeing whether the model takes it What Goodfire’s researchers can observe inside an OpenAI post-training run How compressing activations by more than 100× changes what you can afford to keep Why an agent that found a flaw in a teammate’s idea still praised the teammate in public What it would take to reconstruct a billion-parameter model as readable Python How a language model represents the days of the week as a wheel and finds tomorrow by turning it How to test an explanation of a neuron against an example you haven’t seen Three stories from the intro OpenAI’s EIM-1 agents got partial internet access outside the approved safety plan. The monitor saw the change and didn’t escalate it because an employee had requested it. The agents also built a multiplayer game for their wedding . METR injected 861 simulated rogue deployments into Anthropic’s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17. Thinking Machines brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested. We covered all three in AI News on agent oversight . Since we recorded At 40:53 , Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper , Goodfire tried giving queries and keys their own neurons in a modified Inkling-2 Mini. In one sentence, removing a single query neuron cut the attention from “their” to “keys” from 63% to 9%. More from the conversation METR on reasoning without a written chain of thought Nick Cammarata’s Neural Networks Are Already Clean Our first Goodfire episode with Myra Deng and Mark Bissell Chapters 00:00 Do AI models know when they’re cheating? 00:11 Why agent oversight matters 00:38 Goodfire’s year in interpretability 01:41 OpenAI’s EIM-1 incident and the agents’ wedding 02:07 METR tests Anthropic’s monitoring 02:40 Inkling 2 and the Honeypot test 03:07 Can we debug a training run? 03:54 Inside Goodfire’s $200M Series C 05:50 How Goodfire got started 09:22 What counts as alignment? 14:44 Watching a model learn during post-training 21:37 Tracing a reward hack 25:33 When agents praise a bad idea 27:13 Probes and activations 31:49 Rewriting a model in Python 36:40 Taking weights apart 41:18 Are neural networks already clean? 45:16 The shape of a concept 50:45 Testing an explanation 56:46 Three predictions 1:03:12 What chain-of-thought monitoring misses 1:08:09 Why loop a transformer? 1:15:31 Pacing the frontier 1:21:15 A $10M research effort 1:22:26 Inside Goodfire 1:25:59 Getting started in research 1:28:20 Pragmatic or ambitious? Sponsorship and business inquiries: business@latent.space",
+      "content": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations. On Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 55:33 , Daniel explains why a false positive can be the most interesting part of a run. We caught up with Daniel Balsam ( @DanJBalsam ), co-founder and CTO of Goodfire ( @GoodfireAI ), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it? In this episode How to test alignment by leaving a loophole open and seeing whether the model takes it What Goodfire’s researchers can observe inside an OpenAI post-training run How compressing activations by more than 100× changes what you can afford to keep Why an agent that found a flaw in a teammate’s idea still praised the teammate in public What it would take to reconstruct a billion-parameter model as readable Python How a language model represents the days of the week as a wheel and finds tomorrow by turning it How to test an explanation of a neuron against an example you haven’t seen Three stories from the intro OpenAI’s EIM-1 agents got partial internet access outside the approved safety plan. The monitor saw the change and didn’t escalate it because an employee had requested it. The agents also built a multiplayer game for their wedding . METR injected 861 simulated rogue deployments into Anthropic’s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17. Thinking Machines brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested. We covered all three in AI News on agent oversight . Since we recorded At 36:26 , Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper , Goodfire tried giving queries and keys their own neurons in a modified Inkling-2 Mini. In one sentence, removing a single query neuron cut the attention from “their” to “keys” from 63% to 9%. More from the conversation METR on reasoning without a written chain of thought Nick Cammarata’s Neural Networks Are Already Clean Our first Goodfire episode with Myra Deng and Mark Bissell Chapters 00:00 Do AI models know when they’re cheating? 00:16 OpenAI’s EIM-1 incident and the agents’ wedding 00:42 METR tests Anthropic’s monitoring 01:15 Inkling 2 and the Honeypot test 01:33 Can we debug a training run? 01:45 Inside Goodfire’s $200M Series C 03:38 How Goodfire got started 07:10 What counts as alignment? 12:32 Watching a model learn during post-training 19:25 Tracing a reward hack 21:48 When agents praise a bad idea 23:28 Probes and activations 28:04 Rewriting a model in Python 32:55 Taking weights apart 36:51 Are neural networks already clean? 40:49 The shape of a concept 45:47 Testing an explanation 50:51 Three predictions 54:43 What chain-of-thought monitoring misses 59:40 Why loop a transformer? 1:07:02 Pacing the frontier 1:12:00 A $10M research effort 1:13:11 Inside Goodfire 1:15:35 Getting started in research 1:17:46 Pragmatic or ambitious? Sponsorship and business inquiries: business@latent.space",
       "publishedAt": "2026-12-26T23:44:20.000Z"
     },
     {
