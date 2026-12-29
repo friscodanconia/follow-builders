@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:31:13.255Z",
+  "generatedAt": "2026-12-29T07:30:19.359Z",
   "slug": "enterprise",
   "label": "Business AI",
   "items": [
@@ -54,6 +54,60 @@
       "noveltyScore": 0.3,
       "previouslySelected": true,
       "digestScore": 0.63,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "6a33bbf025bd9ba1",
+      "date": "2026-12-29",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "Latent Space Newsletter",
+      "sourceKey": "editorial:Latent Space Newsletter",
+      "builderOrOrg": "Latent Space",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "content": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO ) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story. This is a difficult editorial decision because we try to filter out the noise for subscribers, and social media is notoriously fickle and often irrelevant for those with attention spans over 15 minutes. But the last time social media flipped from notably negative to notably positive on Anthropic in end 2025 , it presaged an epic run from $180B to $1.5T valuation in one year, so one must necessarily take it somewhat seriously when the vibe shift goes the other way. The #deClaude movement started well before this weekend. We filtered out, for example, the outrage over their decision to block LLM pretraining for everyone else but themselves, which caused many to write about the concerns about pulling up the ladder . Even though we are big fans of open research , open weights , and open science , we also curate for practical industry needs. Recent events have tipped over our threshold to put you on alert. What happened over the weekend? On Saturday, @WildVariable01 reported that an encrypted module in Claude Desktop called Umber Finch made 153 system queries and produced a 136-field report in an offline Windows test. This was acknowledged by Anthropic MTS Addy Osmani (see related popular reactions from Alexey Fateev and Geiger Capital ) and officially by Anthropic’s disclosure that it was a small test ran on December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop . A personal account on a work laptop could qualify. Team, Enterprise, API accounts and Claude Code in the terminal were excluded. The check collected device identifiers, antivirus status and whether you used a VPN or proxy. Anthropic says it didn’t read chats, docu…",
+      "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "coding",
+          "label": "Coding",
+          "confidence": 0.81,
+          "rationale": [
+            "code",
+            "developer",
+            "repo"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.69,
+          "rationale": [
+            "research",
+            "science"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "enterprise",
+          "label": "Business AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "enterprise"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.48,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.66,
       "whyThisMatters": ""
     },
     {
@@ -2426,51 +2480,6 @@
           "confidence": 0.5700000000000001,
           "rationale": [
             "research"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.53,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "3504dc0f79d21193",
-      "date": "2026-11-18",
-      "sourceType": "newsletter",
-      "sourceGroup": "official",
-      "sourceName": "OpenAI News",
-      "sourceKey": "official:OpenAI News",
-      "builderOrOrg": "OpenAI",
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "content": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "regionTags": [
-        "us-model-labs"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "benchmarks",
-          "label": "AI Testing",
-          "confidence": 0.69,
-          "rationale": [
-            "eval",
-            "evaluation"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "enterprise"
           ],
           "score": 1
         }
