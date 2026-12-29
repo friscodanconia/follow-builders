@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T08:23:21.687Z",
+  "generatedAt": "2026-12-29T00:31:13.255Z",
   "slug": "fine-tuning",
   "label": "Custom AI",
   "items": [
     {
       "id": "21cb1b6fdbcee649",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "sourceType": "x",
       "sourceGroup": "mirrored",
       "sourceName": "X",
@@ -36,13 +36,13 @@
       "section": "Builders",
       "importanceScore": 0.7,
       "noveltyScore": 0.3,
-      "previouslySelected": true,
+      "previouslySelected": false,
       "digestScore": 0.56,
       "whyThisMatters": ""
     },
     {
       "id": "eb1bf3e3cf4921c8",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "OpenAI News",
@@ -77,7 +77,7 @@
     },
     {
       "id": "ee2f9ed2b736d0d8",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "sourceType": "newsletter",
       "sourceGroup": "official",
       "sourceName": "Google DeepMind Blog",
@@ -124,8 +124,41 @@
       "section": "Official Sources",
       "importanceScore": 0.8,
       "noveltyScore": 0.3,
-      "previouslySelected": false,
+      "previouslySelected": true,
       "digestScore": 0.63,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "5e3f3bde7fab8bf1",
+      "date": "2026-12-29",
+      "sourceType": "newsletter",
+      "sourceGroup": "editorial",
+      "sourceName": "ChinaTalk",
+      "sourceKey": "editorial:ChinaTalk",
+      "builderOrOrg": "Jordan Schneider",
+      "title": "52 Fun Facts We Learned Making ChinaTalk in 2026",
+      "url": "https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk",
+      "publishedAt": "2026-12-28T16:04:30.000Z",
+      "content": "Every ChinaTalk interview begins with an introduction of our guest, usually someone with a fairly intimidating set of credentials. In keeping with tradition: To wrap up 2026, we have ChinaTalk editor Phoebe Chow, a mom who works on transcripts whenever she&#8217;s not doing laundry or pestering her children to practice piano. She has a PhD in International His&#8230; Read more",
+      "summary": "!",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.4,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.61,
       "whyThisMatters": ""
     },
     {
@@ -2297,61 +2330,6 @@
           "confidence": 0.5700000000000001,
           "rationale": [
             "gui"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Builders",
-      "importanceScore": 0.7,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.56,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "6486c7b7b606d895",
-      "date": "2026-12-19",
-      "sourceType": "x",
-      "sourceGroup": "mirrored",
-      "sourceName": "X",
-      "sourceKey": "x:adityaag",
-      "builderOrOrg": "Aditya Agarwal",
-      "title": "What’s holding robotics back? @gupta_abhinav_ (co-founder at @SkildAI) and I discuss how far th…",
-      "url": "https://x.com/adityaag/status/2133637520151744539",
-      "publishedAt": "2026-12-17T18:56:40.000Z",
-      "content": "What’s holding robotics back? @gupta_abhinav_ (co-founder at @SkildAI) and I discuss how far the technology has come, and how far we still have to go. Minus One episode at @spc out now. (01:31) From Computer Vision Researcher to Robotics Pioneer (07:10) Recognizing the Turning Point in Robotics and Founding Skild AI (10:55) Skild AI’s Early Days, Fundraising, and First Humanoid Breakthrough (15:03) The Challenges of Deploying Robots in the Real World (16:34) Training Generalizable Robotics Mode…",
-      "summary": "What’s holding robotics back? @gupta_abhinav_ (co-founder at @SkildAI) and I discuss how far the technology has come, and how far we still have to go. Minus One episode at @spc out now. (01:31) From Computer Vision Rese…",
-      "regionTags": [],
-      "metrics": {
-        "likes": 112,
-        "retweets": 14,
-        "replies": 3
-      },
-      "topics": [
-        {
-          "slug": "research",
-          "label": "Research",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "research"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "vision"
           ],
           "score": 1
         },
