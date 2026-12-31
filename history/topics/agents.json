@@ -1,51 +1,94 @@
 {
-  "generatedAt": "2026-12-31T00:31:05.383Z",
+  "generatedAt": "2026-12-31T06:58:53.489Z",
   "slug": "agents",
   "label": "AI Assistants",
   "items": [
     {
-      "id": "37ee65de34c82900",
+      "id": "3b8604c4b73ba952",
       "date": "2026-12-31",
-      "sourceType": "podcast",
+      "sourceType": "x",
       "sourceGroup": "mirrored",
-      "sourceName": "Latent Space",
-      "sourceKey": "podcast:Latent Space",
-      "builderOrOrg": "Latent Space",
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "url": "https://www.youtube.com/@LatentSpacePod",
-      "publishedAt": "2026-12-29T21:57:06.000Z",
-      "content": "Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped. And that's basically the, uh, API version of OpenAI Skydive, which is a really mind-blowing way of interacting with your computer live with your voice and just doing computer use all at the same time. And I've basically been struggling in my entire Late in Space and AIE work to try to accurately cover multimodality. People usually have a multimodality track in their conferences, and mostly I've stopped. I, I had one in 2024. Really, people have just, like, really different things when they mean multimodality. They, they mean voice, they mean image gen, they mean, uh, world models sometimes, um, and they mean all sorts of different things. And actually, those problems are quite different usually. I feel like the return of multimodality is here [laughs] because Astra now has native video and audio encoders. Uh, for a long time Gemini was the only frontier model that had native video understanding, still underrated for doing things like editing this video podcast. And I just think, like, this, this sort of real-time multimodal interaction AI race is on now, uh, in a, in a way that was very, very not on at, let's say, at the start of this year. And I think that's a really good thing. Um, the world has been trending towards very long-running, more reasoning, multi-day, ten-thousand-agent type, uninterpretable, very inhuman behavior-type models for a long time. And to see this swing back towards system one, towards live interaction real time is very promising. There are trade-offs. Um, I didn't know until I read the fine print, and maybe some of you don't know, that OpenAI Skydive is actually a GPT 6.1 tera model. Uh, so you are running a dumber model, but usually if you're watching the screen and just telling your computer what to do, probably you don't need a super smart model. Would it be nice? Yeah, it would be. We've done episodes on computer use. Uh, definitely check out our Dev Day episode with Ari Weinstein, uh, who eventually ended up leading OpenAI Skydive. So, uh, we'll link it in the description here. Uh, but today's guest is Quinla Cramer, who we've known for a long time, and he's been a big supporter of AIE, uh, and now Late in Space with, uh, Daily. There's a super interesting story here, and super timely story here because they just got acquired by Deepgram. Deepgram, who sponsored the podcast before, but this is, uh, a separate episode. And, um, we find a lot of interesting s- uh, overlaps in the conversation here. Um, Daily and Deepgram started in the same YC batch. Uh, they're both committed to voice AI, but they worked on different pieces of the infrastructure. And I think something that Daily is super known for now is the Pipecat framework, which is an open source, vendor-neutral orchestration framework for anything from cascaded workflows to end-to-end workflows, which I think is very underrated in terms of the approach or future-proofing the code that you use to bui- build your voice agents. Uh, and I think the whole point, and, and I keep saying voice agents, is actually not what Quinla's actual message is. Yes, his main business is voice, but that's where AI used to be, that it was primarily voice. But really, uh, he's talking about real-time interaction, like, ways of working with computers. Uh, and that's why he, in his AI engineer talk this year, he talked about the new primitives of building AI-native software. He talked about his demo, Gradient Bank, but he's also,…",
-      "summary": "Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watchi…",
+      "sourceName": "X",
+      "sourceKey": "x:danshipper",
+      "builderOrOrg": "Dan Shipper",
+      "title": "One year ago, I made a bunch of predictions for 2026 in AI. We graded what I got right and what…",
+      "url": "https://x.com/danshipper/status/2138273921585774879",
+      "publishedAt": "2026-12-30T14:00:04.000Z",
+      "content": "One year ago, I made a bunch of predictions for 2026 in AI. We graded what I got right and what I got wrong: 0:00 Introduction 1:32 Dan's case for 2026 as the year of agent-native software 9:22 AI subscriptions as the new phone data plan 11:24 The Cursor prediction Dan got wrong 15:49 Knowledge workers leave the terminal behind 22:33 Proof goes viral, crashes, and becomes an Every benchmark 30:09 The two-slice team: one pirate and one architect 34:13 One company agent beats a personal agent for…",
+      "summary": "One year ago, I made a bunch of predictions for 2026 in AI. We graded what I got right and what I got wrong: 0:00 Introduction 1:32 Dan's case for 2026 as the year of agent-native software 9:22 AI subscriptions as the n…",
       "regionTags": [],
-      "metrics": {},
+      "metrics": {
+        "likes": 46,
+        "retweets": 2,
+        "replies": 42
+      },
       "topics": [
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.81,
-          "rationale": [
-            "multimodal",
-            "image",
-            "video"
-          ],
-          "score": 3
-        },
-        {
-          "slug": "voice",
-          "label": "Voice",
-          "confidence": 0.69,
-          "rationale": [
-            "voice",
-            "audio"
-          ],
-          "score": 2
-        },
         {
           "slug": "agents",
           "label": "AI Assistants",
           "confidence": 0.5700000000000001,
           "rationale": [
             "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "benchmarks",
+          "label": "AI Testing",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "benchmark"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Builders",
+      "importanceScore": 0.84,
+      "noveltyScore": 1,
+      "previouslySelected": false,
+      "digestScore": 0.9,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "bc126a5c2ad42e64",
+      "date": "2026-12-31",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Latent Space",
+      "sourceKey": "podcast:Latent Space",
+      "builderOrOrg": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-30T22:38:12.000Z",
+      "content": "They can tell you like, \"Hey, you know, in my contract, I'm gonna pay you twenty dollars for this service.\" And under the hood, they can just be paying you fifteen dollars, and you just have to find out on your own. You have to litigate against them. You have to basically fight tooth and nail. Let's say there's a hundred dollars to be spent on the life cycle of care for your issue. Maybe you have a, a knee problem. A hospital is always trying to think about, \"How do we get ninety-nine percent of that hundred dollars to be spent within our network versus outside?\" Healthcare debt is one of the biggest problems people face. About fifty percent of personal bankruptcies happen due to healthcare costs. For us, our agents handle most of the billing work now. For instance, seventy percent of appeals are written by an agent, uh, and sent by the agent. Something like ninety percent of determining decisions by going into portal are done by an agent. You can run in a direction, which might be the totally wrong direction, way faster and way more aggressively. So the cost of bad decisions has also gone way, way up. [on-hold music] All right, we have Dhruv Parthasarathy. Uh, you're the CTO of Commure. That's right. Is it Commure? Commure. Yeah. Okay, Commure. That's what we say on the inside. Um, yeah. Thank you for coming. Could you just give, like, a brief, like, intro, like how did you get involved in Commure? Um, why did you guys start the company? Yeah. So I hel-- you know, I'm one of the co-founders at Commure. Um, in terms of why we started the company, we started about now almost nine to ten years ago. Uh, our goal was, you know, think about it, it as like kind of the Obama-era hopefulness of like can technology be a positive force in society? And, um, the goal was like, okay, you know, there's enough apps, there's enough, like, SaaS applications. Can we actually do something in industries that matter a lot to people's daily lives? And health was one of those things where we were like, clearly, if we do something here, there can be a really positive implication on people in a non-controversial way and a net positive way. So our interest was always like, how do we take all this awesome technology that's happening and bring it into people's lives, specifically around their health? If you look at what are the things that have gotten crazy expensive in American society over the last twenty years, healthcare is one of them. The others are education and housing, right? So that was our motivation getting involved in all of this is can technology actually have a positive impact on healthcare, bring down costs, make it more affordable, abundant, et cetera? And yeah, so that, that's how we got started. Cool. So you guys started with, like, blood testing devices. So like- Yeah... maybe we can, like, look at this timeline a little bit. Yeah. You mentioned it's, like, a little bit off, but, you know- Yeah, yeah... we can, we can work with it. Sure. Um, so yeah, you guys started with, like, blood testing devices. So maybe like, yeah, like why, like what was the hypothesis there? And then maybe like- Yeah... um, we can talk about the evolution of that. Yeah. Why don't I just walk you through- Yeah, sure... the full evolution? Yeah. So we started kind of right after the time CNNs were having their big moment, which is CommNet. Um, and we saw a clear opportunity to start applying all this imaging research towards basically the idea of classifying blood cells and counting them. And so we built a device that would essentially take a drop of your blood, turn it into a blood smear, which is what pathologists do, and then do the same things a human pathologist does under a microscope, which is count the number of blood cells, classify them, and by doing so, give you your blood count, specifically your what's called a CBC panel, which is your white blood count, neutrophil count, lymphocyte count, eosinophils, a few other markers. And so yeah, the-- we, w…",
+      "summary": "They can tell you like, \"Hey, you know, in my contract, I'm gonna pay you twenty dollars for this service.\" And under the hood, they can just be paying you fifteen dollars, and you just have to find out on your own. You have to litigate ag…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "research"
+          ],
+          "score": 1
+        },
+        {
+          "slug": "fine-tuning",
+          "label": "Custom AI",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "rl"
           ],
           "score": 1
         }
@@ -104,9 +147,9 @@
       ],
       "section": "Podcasts & Newsletters",
       "importanceScore": 0.54,
-      "noveltyScore": 1,
+      "noveltyScore": 0.3,
       "previouslySelected": false,
-      "digestScore": 0.7,
+      "digestScore": 0.46,
       "whyThisMatters": ""
     },
     {
@@ -156,9 +199,9 @@
       ],
       "section": "Podcasts & Newsletters",
       "importanceScore": 0.62,
-      "noveltyScore": 1,
-      "previouslySelected": false,
-      "digestScore": 0.75,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.51,
       "whyThisMatters": ""
     },
     {
@@ -213,6 +256,60 @@
       "noveltyScore": 0.3,
       "previouslySelected": false,
       "digestScore": 0.46,
+      "whyThisMatters": ""
+    },
+    {
+      "id": "37ee65de34c82900",
+      "date": "2026-12-31",
+      "sourceType": "podcast",
+      "sourceGroup": "mirrored",
+      "sourceName": "Latent Space",
+      "sourceKey": "podcast:Latent Space",
+      "builderOrOrg": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-29T21:57:06.000Z",
+      "content": "Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie. Now, we're talking about real-time AI, and, uh, there's been a lot that's happened in just, like, the last couple weeks. Within the span of three days, Google Gemini Live Duplex 1 shipped, Thinking Machine's interaction models actually shipped, and OpenAI's GPT Live 1.2 shipped. And that's basically the, uh, API version of OpenAI Skydive, which is a really mind-blowing way of interacting with your computer live with your voice and just doing computer use all at the same time. And I've basically been struggling in my entire Late in Space and AIE work to try to accurately cover multimodality. People usually have a multimodality track in their conferences, and mostly I've stopped. I, I had one in 2024. Really, people have just, like, really different things when they mean multimodality. They, they mean voice, they mean image gen, they mean, uh, world models sometimes, um, and they mean all sorts of different things. And actually, those problems are quite different usually. I feel like the return of multimodality is here [laughs] because Astra now has native video and audio encoders. Uh, for a long time Gemini was the only frontier model that had native video understanding, still underrated for doing things like editing this video podcast. And I just think, like, this, this sort of real-time multimodal interaction AI race is on now, uh, in a, in a way that was very, very not on at, let's say, at the start of this year. And I think that's a really good thing. Um, the world has been trending towards very long-running, more reasoning, multi-day, ten-thousand-agent type, uninterpretable, very inhuman behavior-type models for a long time. And to see this swing back towards system one, towards live interaction real time is very promising. There are trade-offs. Um, I didn't know until I read the fine print, and maybe some of you don't know, that OpenAI Skydive is actually a GPT 6.1 tera model. Uh, so you are running a dumber model, but usually if you're watching the screen and just telling your computer what to do, probably you don't need a super smart model. Would it be nice? Yeah, it would be. We've done episodes on computer use. Uh, definitely check out our Dev Day episode with Ari Weinstein, uh, who eventually ended up leading OpenAI Skydive. So, uh, we'll link it in the description here. Uh, but today's guest is Quinla Cramer, who we've known for a long time, and he's been a big supporter of AIE, uh, and now Late in Space with, uh, Daily. There's a super interesting story here, and super timely story here because they just got acquired by Deepgram. Deepgram, who sponsored the podcast before, but this is, uh, a separate episode. And, um, we find a lot of interesting s- uh, overlaps in the conversation here. Um, Daily and Deepgram started in the same YC batch. Uh, they're both committed to voice AI, but they worked on different pieces of the infrastructure. And I think something that Daily is super known for now is the Pipecat framework, which is an open source, vendor-neutral orchestration framework for anything from cascaded workflows to end-to-end workflows, which I think is very underrated in terms of the approach or future-proofing the code that you use to bui- build your voice agents. Uh, and I think the whole point, and, and I keep saying voice agents, is actually not what Quinla's actual message is. Yes, his main business is voice, but that's where AI used to be, that it was primarily voice. But really, uh, he's talking about real-time interaction, like, ways of working with computers. Uh, and that's why he, in his AI engineer talk this year, he talked about the new primitives of building AI-native software. He talked about his demo, Gradient Bank, but he's also,…",
+      "summary": "Welcome back to Late in Space. We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watchi…",
+      "regionTags": [],
+      "metrics": {},
+      "topics": [
+        {
+          "slug": "multimodal",
+          "label": "Images, Audio & Video",
+          "confidence": 0.81,
+          "rationale": [
+            "multimodal",
+            "image",
+            "video"
+          ],
+          "score": 3
+        },
+        {
+          "slug": "voice",
+          "label": "Voice",
+          "confidence": 0.69,
+          "rationale": [
+            "voice",
+            "audio"
+          ],
+          "score": 2
+        },
+        {
+          "slug": "agents",
+          "label": "AI Assistants",
+          "confidence": 0.5700000000000001,
+          "rationale": [
+            "agent"
+          ],
+          "score": 1
+        }
+      ],
+      "section": "Podcasts & Newsletters",
+      "importanceScore": 0.66,
+      "noveltyScore": 0.3,
+      "previouslySelected": true,
+      "digestScore": 0.53,
       "whyThisMatters": ""
     },
     {
@@ -2202,111 +2299,6 @@
       "noveltyScore": 0.3,
       "previouslySelected": true,
       "digestScore": 0.65,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "728da87278622fdd",
-      "date": "2026-12-23",
-      "sourceType": "podcast",
-      "sourceGroup": "mirrored",
-      "sourceName": "Latent Space",
-      "sourceKey": "podcast:Latent Space",
-      "builderOrOrg": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "content": "Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible. From the beginning of this year until now, we've blown past four million lines of code. So we wrote way more code in the last nine months than we wrote in the first twenty years. I actually think that like pretty soon space may be one of the only places where you even can build a AI data center. Two companies in the most recent batch are building like brains in a petri dish that can like actually do compute. Once you start really thinking about the like agent economy and agents being economic actors and like having their own like identities and preferences and their own economy, it gets real weird real fast. [upbeat music] Yeah, we have Jared Friedman. You're the partner at YC and, uh, previously co-founder of Scribd. Did I miss anything? Nope. Those are really the only two jobs I've ever had. [laughs] All right, nice. So you were just telling me before this that YC is now transitioning to becoming an AI native software company. So like I don't think you mentioned that anywhere, so like what is happening? Why? When did that start happening? Yeah. Yeah. I thought it might be interesting to talk about because I think very few people in the world regard YC as a software company. They'd probably be very surprised to hear us use those words to describe ourselves. Most people think about YC as an accelerator, VC, et cetera. But actually internally, we see ourselves as a software company, and so I thought it might be cool to tell people kind of for the first time why, why we're transforming into a software company and what, what we're gonna do with all the software. So yeah, like when did that start happening? I guess like a few weeks ago you posted this tweet. Um, yeah. Yeah. I thought this tweet would be funny to talk about. So this is a tweet that I posted this graph that's just a factual statement about the size of YC's code base over the last fourteen years. Uh, Twitter did not like this tweet. Basically, the Internet just made fun of me for a week. Um, fortunately, I have a thick skin. I don't really care. Um, [laughs] what people were making fun of me about is they were saying like, \"Oh, it's all vibe code. It's slop.\" Like, \"It's not real code,\" um, et cetera, et cetera. I think, I think that sentiment in general is gonna age poorly because almost all software in the future is gonna be written by AI and the people who are like say that, you know, it's not real software unless it's like typed by humans with their like chubby fingers. Yeah. I don't, I don't think that sentiment is gonna seem to make sense in a few years. But anyway, the reason that I tweeted about it is I think it's pretty cool how much software it's possible to write with a relatively small team like YC has. Um, so to go to your question like what is going on here, well, I think it's a very fair question to ask what is all the software doing? Like, um, I think a lot of people read this tweet, and they were like, \"What the hell do you need four million lines of code for to like run an accelerator?\" [laughs] Yeah. It seems, it seems totally goofy. So I, I, I ended up posting a clarification, but that, that clarification is really just kinda the tip of the iceberg. If you go back to the beginning, you, you're asking like when did this get started? When would you- Yeah... say that, hey, like, uh, like from this point on, like from this date on- Yeah... we became an AI native software company? Probably the beginning of this year. Okay. It's around the same-- It's basically around the time that this graph like takes off and goes- Yeah... exponential, right? So if you go back to the beginning, this graph only goes back to two thousand and twelve, but actually YC began writing software in late two thousand and six, early two thousand and seven. Mm-hmm. So w…",
-      "summary": "Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible. From the beginning of thi…",
-      "regionTags": [],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "agent"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "coding",
-          "label": "Coding",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "code"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "fine-tuning",
-          "label": "Custom AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "rl"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Podcasts & Newsletters",
-      "importanceScore": 0.66,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.53,
-      "whyThisMatters": ""
-    },
-    {
-      "id": "5b01c7ac4a77dacb",
-      "date": "2026-12-22",
-      "sourceType": "blog",
-      "sourceGroup": "official",
-      "sourceName": "Mistral AI Blog",
-      "sourceKey": "official:Mistral AI Blog",
-      "builderOrOrg": "Mistral AI",
-      "title": "Mistral 5. Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "publishedAt": "2026-12-17T12:00:06.000Z",
-      "content": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
-      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
-      "regionTags": [
-        "open-models"
-      ],
-      "metrics": {},
-      "topics": [
-        {
-          "slug": "agents",
-          "label": "AI Assistants",
-          "confidence": 0.69,
-          "rationale": [
-            "agent",
-            "autonomous"
-          ],
-          "score": 2
-        },
-        {
-          "slug": "enterprise",
-          "label": "Business AI",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "enterprise"
-          ],
-          "score": 1
-        },
-        {
-          "slug": "multimodal",
-          "label": "Images, Audio & Video",
-          "confidence": 0.5700000000000001,
-          "rationale": [
-            "multimodal"
-          ],
-          "score": 1
-        }
-      ],
-      "section": "Official Sources",
-      "importanceScore": 0.8,
-      "noveltyScore": 0.3,
-      "previouslySelected": false,
-      "digestScore": 0.63,
       "whyThisMatters": ""
     }
   ]
